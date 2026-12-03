@@ -1,3 +1,4 @@
+import editorial from './archive-editorial.json';
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
 import { november11BlogPosts } from './november11-blog';
@@ -56,7 +57,7 @@ import { october27ResearchPosts as oct27r } from './october27-research';
 import { october28BlogPosts } from './october28-blog';
 import { october28ResearchPosts } from './october28-research';
 
-export const blogPosts: BlogPost[] = [
+const allBlogPosts: BlogPost[] = [
   ...november11BlogPosts,
   ...november10BlogPosts,
   ...november09BlogPosts,
@@ -538,11 +539,11 @@ export const blogPosts: BlogPost[] = [
     }
   }
 ];
-blogPosts.unshift(...october12BlogPosts);
-blogPosts.unshift(...october13BlogPosts);
-blogPosts.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+allBlogPosts.unshift(...october12BlogPosts);
+allBlogPosts.unshift(...october13BlogPosts);
+allBlogPosts.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
-export const researchPosts: ResearchPost[] = [
+const allResearchPosts: ResearchPost[] = [
   ...november11ResearchPosts,
   ...november10ResearchPosts,
   ...november09ResearchPosts,
@@ -1000,9 +1001,9 @@ export const researchPosts: ResearchPost[] = [
   }
 ];
 
-researchPosts.unshift(...october12ResearchPosts);
-researchPosts.unshift(...october13ResearchPosts);
-researchPosts.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+allResearchPosts.unshift(...october12ResearchPosts);
+allResearchPosts.unshift(...october13ResearchPosts);
+allResearchPosts.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 const protocolSections = (post: ResearchPost): NonNullable<ResearchPost['sections']> => [
   { heading: 'Protocol status and question', paragraphs: [`This is a proposed research protocol, not a report of completed findings. It asks how a team could examine ${post.title.toLowerCase()} without turning an operational observation into an account decision.`, 'Before collection begins, the sponsor should document the decision this protocol may inform and the decisions it cannot make.'] },
@@ -1015,8 +1016,8 @@ const protocolSections = (post: ResearchPost): NonNullable<ResearchPost['section
 ];
 
 const defaultArticleImage = '/article-ledger.svg';
-for (const post of blogPosts) post.thumbnail ||= defaultArticleImage;
-for (const post of researchPosts) {
+for (const post of allBlogPosts) post.thumbnail ||= defaultArticleImage;
+for (const post of allResearchPosts) {
   post.thumbnail ||= defaultArticleImage;
   // Every record in this collection is a study design, including the original
   // records that already provide their own detailed protocol sections.
@@ -1034,6 +1035,24 @@ export const nav = [
   { href: '/contact-us', label: 'Contact Us' }
 ];
 
+
+const articleEdits: Record<string, { title?: string; description?: string; summary?: string }> = editorial.edits;
+const hiddenEditions: Record<string, string> = { ...editorial.earlier, ...editorial.redirects };
+
+function archiveIndex<T extends { slug: string; title: string }>(posts: T[], section: string) {
+  const seen = new Set<string>();
+  return posts.filter(post => {
+    const path = '/' + section + '/' + post.slug;
+    Object.assign(post, articleEdits[path]);
+    if (seen.has(path) || hiddenEditions[path]) return false;
+    seen.add(path);
+    return true;
+  });
+}
+
+export const blogPosts = archiveIndex(allBlogPosts, 'blog');
+export const researchPosts = archiveIndex(allResearchPosts, 'research');
+
 export function serviceBySlug(slug: string) { return site.services.find((service) => service.slug === slug); }
-export function blogBySlug(slug: string) { return blogPosts.find((post) => post.slug === slug); }
-export function researchBySlug(slug: string) { return researchPosts.find((post) => post.slug === slug); }
+export function blogBySlug(slug: string) { return allBlogPosts.find((post) => post.slug === slug); }
+export function researchBySlug(slug: string) { return allResearchPosts.find((post) => post.slug === slug); }

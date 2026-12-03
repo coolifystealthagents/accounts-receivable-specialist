@@ -43,32 +43,17 @@ export default function ServicesPage() {
     </header>
     <ServiceCatalog directory notes={Object.fromEntries(site.services.map(s => [s.slug, s.problem + " " + s.outputs.slice(0, 2).join(". ")]))} />
 
-    <section className="services-argument">
-      <div><p className="eyebrow">Why the system matters</p><h2>A backlog is rarely just a capacity problem.</h2></div>
-      <div><p>Receivables work slows when source records, ownership, communication, and decision rights are mixed together. Adding help without separating those elements can create faster activity and weaker control.</p><p data-motion-copy>The service system separates preparation and coordination from authority. A specialist can organize the record, apply approved rules, surface what is missing, and leave a clear next action. Your finance team keeps the decisions that change money, policy, customer commitments, or accounting treatment.</p></div>
-    </section>
-
-
-
-    <section className="service-decision-support">
-      <div className="decision-copy"><p className="eyebrow">Decision support</p><h2>Start with the queue that can be explained in one page.</h2><p>A practical first lane has a source, owner, completion standard, and exception path that the team already recognizes. If any one of those is missing, define it before increasing access or volume.</p></div>
-      <div className="decision-ledger" aria-label="First workflow decision ledger">
-        <div><span>Source</span><strong>Where does the approved record begin?</strong></div><div><span>Owner</span><strong>Who accepts routine work and exceptions?</strong></div><div><span>Close</span><strong>What proves the handoff is complete?</strong></div><div><span>Stop</span><strong>Which conditions require human review?</strong></div>
-      </div>
-    </section>
-
     <section className="operating-guidance">
-      <div><p className="eyebrow">Operational guidance</p><h2>Build the lane before expanding the role.</h2></div>
+      <div><p className="eyebrow">A customer payment example</p><h2>The customer paid. Why is the invoice still open?</h2><p>A customer sends one deposit for two invoices. The remittance names both, but the deposit falls short by a bank fee.</p></div>
       <ol>
-        <li><div><strong>Name one recurring queue.</strong><p>Document the volume, frequency, source systems, current owner, and service standard.</p></div></li>
-        <li><div><strong>Separate preparation from approval.</strong><p>List permitted actions, protected decisions, access limits, and stop conditions in plain language.</p></div></li>
-        <li><div><strong>Define the evidence of completion.</strong><p>Use required fields, source links, timestamps, owner notes, and a visible disposition for exceptions.</p></div></li>
-        <li><div><strong>Review before scaling.</strong><p>Sample routine work and exceptions, preserve corrections, and update the procedure when patterns appear.</p></div></li>
+        <li><div><strong>Match the references.</strong><p>The cash application specialist compares the bank record, remittance and open invoices, then prepares a proposed split.</p></div></li>
+        <li><div><strong>Hold the reminder.</strong><p>The collections coordinator records the payment advice so the customer does not receive an unnecessary overdue notice.</p></div></li>
+        <li><div><strong>Send the difference to finance.</strong><p>The reviewer gets both invoice numbers, the proposed allocation and the fee amount. Finance decides how to treat the difference before anything is posted.</p></div></li>
       </ol>
     </section>
 
     <section className="services-faq" aria-labelledby="services-faq-title">
-      <div><p className="eyebrow">Useful questions</p><h2 id="services-faq-title">Before you choose a lane</h2></div>
+      <div><p className="eyebrow">Useful questions</p><h2 id="services-faq-title">Choosing receivables support</h2></div>
       <div>{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
     </section>
 

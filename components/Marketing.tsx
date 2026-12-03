@@ -38,7 +38,7 @@ export function HomePage() {
       </div>
       <div className="support-intro-copy">
         <p className="eyebrow">Specialist support, shaped around your work</p>
-        <h2>Build capacity without lowering the bar.</h2>
+        <h2>See which balances need attention today.</h2>
         <p>{site.manifesto} Your assistant works from documented priorities, clear decision rights, and a practical review rhythm.</p>
         <p data-motion-copy>The role is strongest when the source, owner, exception path, and close condition are visible in one place. That keeps routine preparation moving while financial judgment stays with the people authorized to make it.</p>
         <Link className="text-link" href="/services">See how the service system works <ArrowIcon /></Link>
@@ -51,17 +51,17 @@ export function HomePage() {
         <Image src="/images/services-workflow-review.jpg" alt="Two finance professionals reviewing receivables reports together at a laptop" fill sizes="(max-width: 900px) 100vw, 48vw" />
       </div>
       <div>
-        <p className="eyebrow">A useful working model</p><h2 id="home-method-title">Define. Delegate. Improve.</h2>
+        <p className="eyebrow">A useful working model</p><h2 id="home-method-title">From an open balance to the next action</h2>
         <p>Start with the recurring work that already has an owner, a standard, and a clear escalation path. Then create a small review loop that makes the handoff stronger over time.</p>
         <ul className="method-steps">
-          <li><span className="method-step-icon"><DefineIcon /></span><span><strong>Define the boundary.</strong> Separate preparation and coordination from licensed or executive judgment.</span></li>
-          <li><span className="method-step-icon"><DelegateIcon /></span><span><strong>Document the handoff.</strong> Set inputs, output format, review points, and exception rules.</span></li>
-          <li><span className="method-step-icon"><ImproveIcon /></span><span><strong>Improve with evidence.</strong> Review a focused sample and update the process when patterns emerge.</span></li>
+          <li><span className="method-step-icon"><DefineIcon /></span><span><strong>Identify the balance.</strong> Match the invoice to its customer, due date and payment history.</span></li>
+          <li><span className="method-step-icon"><DelegateIcon /></span><span><strong>Record the next action.</strong> Attach the remittance, dispute or reminder and name the person handling it.</span></li>
+          <li><span className="method-step-icon"><ImproveIcon /></span><span><strong>Review exceptions.</strong> Send short payments and disputed amounts to finance before adjusting the account.</span></li>
         </ul>
         <CTA id="cta-home-method-consultation">Plan a free consultation</CTA>
       </div>
     </section>
-    <section className="section journal"><div className="section-heading"><p className="eyebrow">Field notes</p><h2>Practical guidance for better delegation.</h2></div><Latest /></section>
+    <section className="section journal"><div className="section-heading"><p className="eyebrow">Field notes</p><h2>Field notes on collections and cash application</h2></div><Latest /></section>
     <section className="closing role-planning-closing">
       <div className="closing-copy"><p className="eyebrow">Make room for the work only you can do</p><h2>Let us map your first specialist support role.</h2><p>A focused conversation can turn scattered tasks into a clear, reviewable role brief.</p><CTA id="cta-home-closing-schedulecall">Schedule a free call</CTA></div>
       <div className="closing-image" data-motion-image><Image src="/images/blog-receivables-analysis.jpg" alt="A finance professional reviewing a receivables report with a pen" fill sizes="(max-width: 900px) 100vw, 42vw" /></div>
