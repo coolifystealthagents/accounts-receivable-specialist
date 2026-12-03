@@ -19,9 +19,48 @@ export function Header() {
 }
 
 export function Footer() {
-  return <footer data-site-footer="true">
-    <div className="footer-identity"><Link className="brand inverse" href="/"><Image src="/logo.svg" alt="" width={44} height={44} /><span>{site.name}</span></Link><p>Specialist remote staff for {site.audience}.</p><ParentBrand inverse /></div>
-    <div data-footer-menu="true" className="footer-links" aria-label="Footer navigation">{nav.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}<Link href="/about">About</Link><Link href="/blog">Blog</Link><Link href="/research">Research</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
-    <section className="site-parent-company" aria-label="Powered by StealthAgents"><a className="site-parent-logo" href="https://stealthagents.com/" aria-label="Visit StealthAgents"><img src="/stealthagents-parent-logo.png" alt="StealthAgents" width="158" height="53" loading="lazy" /></a><div><h2>Powered by StealthAgents</h2><p>StealthAgents recruits and supports the remote professionals behind our services, from matching and onboarding to ongoing team support.</p><a className="site-parent-link" href="https://stealthagents.com/">Explore StealthAgents ↗</a></div></section><p className="copyright">© {new Date().getFullYear()} {site.name}</p>
+  const exploreLinks = [
+    ...nav.filter((item) => item.href !== '/services'),
+    { href: '/about', label: 'About' },
+    { href: '/blog', label: 'Blog' },
+    { href: '/research', label: 'Research' },
+    { href: '/privacy', label: 'Privacy' },
+    { href: '/terms', label: 'Terms' }
+  ];
+
+  return <footer data-site-footer="true" className="site-footer">
+    <div className="site-footer__inner">
+      <div className="site-footer__main">
+        <div className="site-footer__brand">
+          <Link className="site-footer__identity" href="/" aria-label={`${site.name} home`}>
+            <Image src="/logo.svg" alt="" width={44} height={44} />
+            <span>{site.name}</span>
+          </Link>
+          <p className="site-footer__description">Accounts receivable support for finance teams, from invoice preparation and cash application through collections, disputes, and customer account maintenance.</p>
+        </div>
+
+        <nav className="site-footer__group" aria-label="Services">
+          <h2>Services</h2>
+          <ul>{site.services.map((service) => <li key={service.slug}><Link href={`/services/${service.slug}`}>{service.name}</Link></li>)}</ul>
+        </nav>
+
+        <nav className="site-footer__group" aria-label="Explore">
+          <h2>Explore</h2>
+          <ul>{exploreLinks.map((item) => <li key={item.href}><Link href={item.href}>{item.label}</Link></li>)}</ul>
+        </nav>
+      </div>
+
+      <section className="site-footer__partner" aria-label="Stealth Agents relationship">
+        <div className="site-footer__partner-logo">
+          <Image src="/stealthagents-parent-logo.png" alt="Stealth Agents" width={158} height={53} />
+        </div>
+        <p className="site-footer__relationship">StealthAgents recruits and supports the remote professionals behind our services, from matching and onboarding to ongoing team support.</p>
+        <a className="site-footer__powered-link" href="https://stealthagents.com/" rel="noopener noreferrer">Powered by StealthAgents</a>
+      </section>
+
+      <div className="site-footer__bottom">
+        <p>© {new Date().getFullYear()} {site.name}</p>
+      </div>
+    </div>
   </footer>;
 }
