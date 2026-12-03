@@ -1,3 +1,5 @@
+
+import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
@@ -12,11 +14,12 @@ function Latest() { return <div className="article-grid">{blogPosts.slice(0, 3).
 
 export function HomePage() {
   const design = site.design;
-  return <main className={`home design-${design}`}>
+  return <main data-work-design="accountsreceivablespecialist" className={`home design-${design}`}>
     <section className="hero">
       <div className="hero-copy"><p className="eyebrow">{site.eyebrow}</p><h1>{site.hero} <em>{site.heroAccent}</em></h1><p className="hero-body">{site.heroBody}</p><div className="hero-actions"><CTA id="cta-home-hero-bookcall">Book a free consultation</CTA><Link className="quiet-link" href="/services">See specialist roles</Link></div><Principles /></div>
       <div className="hero-visual" data-motion-image><Image src={site.heroImage} alt={site.heroAlt} fill priority sizes="(max-width: 900px) 100vw, 54vw" /><div className="hero-label"><SparkIcon /><span>{site.manifesto}</span></div></div>
     </section>
+    <WorkSample />
     {design === 'signal' && <section className="signal-strip" aria-label="Inside sales workflow"><span>Prospecting support</span><span>CRM hygiene</span><span>Follow through</span><span>Pipeline visibility</span></section>}
     {design === 'conversation' && <section className="conversation-band"><div className="bubble one">Clear replies</div><div className="bubble two">Useful context</div><div className="bubble three">Thoughtful escalation</div></section>}
     <section className="section intro support-intro">

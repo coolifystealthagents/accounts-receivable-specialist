@@ -1,3 +1,5 @@
+
+import { WorkSample } from '@/components/WorkSample';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -24,7 +26,7 @@ const faqs = [
 ];
 
 export default function ServicesPage() {
-  return <main className="services-overview">
+  return <main data-work-design="accountsreceivablespecialist" className="services-overview">
     <header className="service-hero">
       <div className="service-hero-copy">
         <p className="eyebrow">Accounts receivable support system</p>
@@ -37,6 +39,7 @@ export default function ServicesPage() {
       </div>
       <div className="service-hero-image" data-motion-image><Image src="/images/services-workflow-review.jpg" alt="Two professionals reviewing financial reports beside a laptop" fill priority sizes="(max-width: 800px) 100vw, 42vw" /></div>
     </header>
+    <WorkSample directory />
 
     <section className="services-argument">
       <div><p className="eyebrow">Why the system matters</p><h2>A backlog is rarely just a capacity problem.</h2></div>

@@ -5,6 +5,7 @@ import { Header, Footer } from '@/components/SiteChrome';
 import { TasteMotion } from '@/components/TasteMotion';
 import { site } from '@/lib/site';
 import './globals.css';
+import './work-sample.css';
 
 import "./site-chrome-fixes.css";
 
