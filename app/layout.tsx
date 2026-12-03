@@ -6,6 +6,7 @@ import { TasteMotion } from '@/components/TasteMotion';
 import { site } from '@/lib/site';
 import './globals.css';
 import './work-sample.css';
+import './edition.css';
 
 import "./site-chrome-fixes.css";
 
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en" data-design={site.design} className={GeistSans.variable}><body style={{ '--primary': site.primary, '--secondary': site.secondary, '--accent': site.accent, '--canvas': site.canvas, '--ink': site.ink, '--display': site.displayFont, '--body': 'var(--font-geist-sans)' } as React.CSSProperties}>
+  return <html lang="en" data-design={site.design} className={GeistSans.variable}><body data-edition="accountsreceivablespecialist" style={{ '--primary': site.primary, '--secondary': site.secondary, '--accent': site.accent, '--canvas': site.canvas, '--ink': site.ink, '--display': site.displayFont, '--body': 'var(--font-geist-sans)' } as React.CSSProperties}>
     <a className="skip-link" href="#main-content">Skip to main content</a>
     <Header /><div id="main-content" tabIndex={-1}>{children}</div><Footer /><TasteMotion />
     <Script id="acr-tracker-config" strategy="beforeInteractive">{`window.ACR_TRACKER_CONFIG={siteId:'${site.siteId}',endpoint:'/ingest/track',debug:false};`}</Script>

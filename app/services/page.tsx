@@ -27,8 +27,8 @@ const faqs = [
 
 export default function ServicesPage() {
   return <main data-work-design="accountsreceivablespecialist" className="services-overview">
-    <header className="service-hero">
-      <div className="service-hero-copy">
+    <header className="art-hero">
+      <div className="art-copy">
         <p className="eyebrow">Accounts receivable support system</p>
         <h1>Move receivables <span className="inline-hero-image" aria-hidden="true"><Image src="/images/blog-receivables-analysis.jpg" alt="" fill sizes="120px" /></span> forward. Keep authority clear.</h1>
         <p className="lede">Six focused service lanes help finance teams prepare records, expose exceptions, coordinate approved follow up, and keep evidence ready for the person who owns the decision.</p>
@@ -37,7 +37,9 @@ export default function ServicesPage() {
           <span><b>Input</b> Approved sources</span><span><b>Work</b> Prepare and coordinate</span><span><b>Stop</b> Route exceptions</span><span><b>Decision</b> Finance owner approves</span>
         </div>
       </div>
-      <div className="service-hero-image" data-motion-image><Image src="/images/services-workflow-review.jpg" alt="Two professionals reviewing financial reports beside a laptop" fill priority sizes="(max-width: 800px) 100vw, 42vw" /></div>
+      <figure className="art-photo">
+        <Image src="/brand-studio/services.webp" alt="Jade dividers and account records in daylight" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 100vw" />
+      </figure>
     </header>
     <WorkSample directory />
 
