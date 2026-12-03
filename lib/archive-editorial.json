@@ -1,7 +1,7 @@
 {
   "edits": {
     "/blog/accountsreceivablespecialist-write-a-reviewer-friendly-control-note-for-the-bill-approval": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you write a reviewer-friendly control note for the bill approval? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-triage-the-receipt-queue-when-volume-doubles": {
       "description": "Check the order, invoice and receiving record side by side. Flag a price or quantity difference before sending the bill for approval."
@@ -10,196 +10,196 @@
       "description": "The Accounts Receivable Specialist reviewer records the invoice and cash application record source and the next action in the same queue."
     },
     "/blog/accountsreceivablespecialist-test-the-customer-credit-hold-record-with-a-deliberate-exception": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you test the customer credit hold record with a deliberate exception? Document the current balance, payment history and who has authority to change the account."
     },
     "/blog/accountsreceivablespecialist-set-stop-rules-for-the-cash-application-before-delegating-it": {
-      "description": "The Accounts Receivable Specialist reviewer records the invoice and cash application record source and the next action in the same queue."
+      "description": "How do you set stop rules for the cash application before delegating it? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-run-a-monthly-evidence-review-of-the-dispute-packet": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you run a monthly evidence review of the dispute packet? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-restrict-access-changes-around-the-collections-queue": {
       "description": "Check who requested access, who approved it and which permissions actually changed. Keep exceptions with the authorized owner."
     },
     "/blog/accountsreceivablespecialist-report-bill-approval-workload-with-defensible-counts": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you report bill approval workload with defensible counts? Identify the reporting period, source totals and adjustments a reviewer would need to reproduce the result."
     },
     "/blog/accountsreceivablespecialist-recover-a-stalled-cash-application-handoff-without-rebuilding-the-case": {
       "description": "For the Accounts Receivable Specialist desk, this invoice and cash application record check is dated and routed to the AR manager before the next handoff."
     },
     "/blog/accountsreceivablespecialist-document-the-receipt-escalation-path": {
-      "description": "Check the order, invoice and receiving record side by side. Flag a price or quantity difference before sending the bill for approval."
+      "description": "How do you document the receipt escalation path? Compare the quantity ordered, the quantity received and the quantity billed before approving a difference."
     },
     "/blog/accountsreceivablespecialist-create-a-shared-status-language-for-the-ar-aging-report": {
       "description": "Compare the oldest open item with the rest of the queue. Its last update helps distinguish a missing document from a decision waiting on someone else."
     },
     "/blog/accountsreceivablespecialist-audit-the-invoice-evidence-trail-before-the-next-review": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you audit the invoice evidence trail before the next review? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-protect-customer-account-maintenance-queue-coverage-during-leave-and-turnover-2026-11-01": {
-      "description": "Coverage for customer account maintenance queue during leave depends on whether the process or only one person holds the context."
+      "description": "How do you protect customer account maintenance queue coverage during leave and turnover? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-turn-a-dispute-documentation-queue-backlog-into-a-dated-work-plan-2026-11-01": {
       "title": "Turn a dispute documentation queue backlog into a dated work plan (Nov 1, 2026 edition)",
-      "description": "Verification for dispute documentation queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you turn a dispute documentation queue backlog into a dated work plan? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-decide-what-a-va-may-send-on-collections-coordination-queue-without-a-second-review-2026-11-01": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you decide what a VA may send on collections coordination queue without a second review? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-coach-a-specialist-through-a-aging-report-queue-near-miss-2026-11-01": {
       "title": "Coach a specialist through an aging report queue near miss",
-      "description": "A near miss on aging report queue is cheap evidence when the team writes down what almost went wrong and which check caught it."
+      "description": "How do you coach a specialist through an aging report queue near miss? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-prepare-cash-application-queue-work-for-month-end-without-a-scramble-2026-11-01": {
-      "description": "Verification for cash application queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare cash application queue work for month-end without a scramble? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-keep-invoice-queue-evidence-durable-when-the-systems-change-2026-11-01": {
-      "description": "Durable invoice queue evidence needs a stable link or record identifier, not just a screenshot of a screen that will change."
+      "description": "How do you keep invoice queue evidence durable when the systems change? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-build-an-exception-code-list-the-customer-account-maintenance-team-will-use-2026-11-01": {
-      "description": "An exception code list only helps customer account maintenance when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the customer account maintenance team will use? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-sample-dispute-documentation-quality-weekly-not-only-volume-2026-11-01": {
       "title": "Sample dispute documentation quality weekly, not only volume (Nov 1, 2026 edition)",
-      "description": "A quality sample for dispute documentation has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample dispute documentation quality weekly, not only volume? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-resolve-a-conflicting-collections-coordination-record-without-erasing-history-2026-11-01": {
-      "description": "A conflicting collections coordination record should be preserved with both values labeled, not smoothed into a single tidy answer."
+      "description": "How do you resolve a conflicting collections coordination record without erasing history? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-cut-rework-at-the-aging-report-handoff-with-a-two-field-check-2026-11-01": {
-      "description": "Each aging report shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the aging report handoff with a two-field check? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-write-the-cash-application-intake-note-that-survives-a-later-review-2026-11-01": {
-      "description": "The intake note is the part of cash application that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the cash application intake note that survives a later review? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-map-the-invoice-decision-to-one-accountable-owner-2026-11-01": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice decision to one accountable owner? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-protect-customer-account-maintenance-queue-coverage-during-leave-and-turnover-2026-11-02": {
-      "description": "Coverage for customer account maintenance queue during leave depends on whether the process or only one person holds the context."
+      "description": "How do you protect customer account maintenance queue coverage during leave and turnover? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-turn-a-dispute-documentation-queue-backlog-into-a-dated-work-plan-2026-11-02": {
-      "description": "Verification for dispute documentation queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you turn a dispute documentation queue backlog into a dated work plan? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-decide-what-a-va-may-send-on-collections-coordination-queue-without-a-second-review-2026-11-02": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you decide what a VA may send on collections coordination queue without a second review? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-coach-a-specialist-through-a-aging-report-queue-near-miss-2026-11-02": {
       "title": "Coach a specialist through an aging report queue near miss",
-      "description": "A near miss on aging report queue is cheap evidence when the team writes down what almost went wrong and which check caught it."
+      "description": "How do you coach a specialist through an aging report queue near miss? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-prepare-cash-application-queue-work-for-month-end-without-a-scramble-2026-11-02": {
       "title": "Prepare cash application queue work for month-end without a scramble (Nov 2, 2026 edition)",
-      "description": "Verification for cash application queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare cash application queue work for month-end without a scramble? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-keep-invoice-queue-evidence-durable-when-the-systems-change-2026-11-02": {
       "title": "Keep invoice queue evidence durable when the systems change (Nov 2, 2026 edition)",
-      "description": "Durable invoice queue evidence needs a stable link or record identifier, not just a screenshot of a screen that will change."
+      "description": "How do you keep invoice queue evidence durable when the systems change? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-build-an-exception-code-list-the-customer-account-maintenance-team-will-use-2026-11-02": {
       "title": "Build an exception code list the customer account maintenance team will use (Nov 2, 2026 edition)",
-      "description": "An exception code list only helps customer account maintenance when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the customer account maintenance team will use? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-sample-dispute-documentation-quality-weekly-not-only-volume-2026-11-02": {
       "title": "Sample dispute documentation quality weekly, not only volume (Nov 2, 2026 edition)",
-      "description": "A quality sample for dispute documentation has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample dispute documentation quality weekly, not only volume? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-resolve-a-conflicting-collections-coordination-record-without-erasing-history-2026-11-02": {
       "title": "Resolve a conflicting collections coordination record without erasing history (Nov 2, 2026 edition)",
-      "description": "A conflicting collections coordination record should be preserved with both values labeled, not smoothed into a single tidy answer."
+      "description": "How do you resolve a conflicting collections coordination record without erasing history? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-cut-rework-at-the-aging-report-handoff-with-a-two-field-check-2026-11-02": {
       "title": "Cut rework at the aging report handoff with a two-field check (Nov 2, 2026 edition)",
-      "description": "Each aging report shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the aging report handoff with a two-field check? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-write-the-cash-application-intake-note-that-survives-a-later-review-2026-11-02": {
       "title": "Write the cash application intake note that survives a later review (Nov 2, 2026 edition)",
-      "description": "The intake note is the part of cash application that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the cash application intake note that survives a later review? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-map-the-invoice-decision-to-one-accountable-owner-2026-11-02": {
       "title": "Map the invoice decision to one accountable owner (Nov 2, 2026 edition)",
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice decision to one accountable owner? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-prepare-cash-application-queue-work-for-month-end-without-a-scramble-2026-11-03": {
-      "description": "Verification for cash application queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare cash application queue work for month-end without a scramble? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-keep-invoice-queue-evidence-durable-when-the-systems-change-2026-11-03": {
-      "description": "Durable invoice queue evidence needs a stable link or record identifier, not just a screenshot of a screen that will change."
+      "description": "How do you keep invoice queue evidence durable when the systems change? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-build-an-exception-code-list-the-customer-account-maintenance-team-will-use-2026-11-03": {
-      "description": "An exception code list only helps customer account maintenance when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the customer account maintenance team will use? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-sample-dispute-documentation-quality-weekly-not-only-volume-2026-11-03": {
-      "description": "A quality sample for dispute documentation has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample dispute documentation quality weekly, not only volume? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-resolve-a-conflicting-collections-coordination-record-without-erasing-history-2026-11-03": {
-      "description": "A conflicting collections coordination record should be preserved with both values labeled, not smoothed into a single tidy answer."
+      "description": "How do you resolve a conflicting collections coordination record without erasing history? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-cut-rework-at-the-aging-report-handoff-with-a-two-field-check-2026-11-03": {
-      "description": "Each aging report shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the aging report handoff with a two-field check? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-write-the-cash-application-intake-note-that-survives-a-later-review-2026-11-03": {
-      "description": "The intake note is the part of cash application that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the cash application intake note that survives a later review? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-map-the-invoice-decision-to-one-accountable-owner-2026-11-03": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice decision to one accountable owner? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-prepare-cash-application-queue-work-for-month-end-without-a-scramble": {
-      "description": "Verification for cash application queue means looking at the ledger, schedule, record, or assignment that the work was supposed to affect."
+      "description": "How do you prepare cash application queue work for month-end without a scramble? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-keep-invoice-queue-evidence-durable-when-the-systems-change": {
-      "description": "Durable invoice queue evidence needs a stable link or record identifier, not just a screenshot of a screen that will change."
+      "description": "How do you keep invoice queue evidence durable when the systems change? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-build-an-exception-code-list-the-customer-account-maintenance-team-will-use": {
-      "description": "An exception code list only helps customer account maintenance when two people apply the same code to the same facts."
+      "description": "How do you build an exception code list the customer account maintenance team will use? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-sample-dispute-documentation-quality-weekly-not-only-volume": {
-      "description": "A quality sample for dispute documentation has to test the evidence, not only the count of items that moved."
+      "description": "How do you sample dispute documentation quality weekly, not only volume? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-resolve-a-conflicting-collections-coordination-record-without-erasing-history": {
-      "description": "A conflicting collections coordination record should be preserved with both values labeled, not smoothed into a single tidy answer."
+      "description": "How do you resolve a conflicting collections coordination record without erasing history? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-cut-rework-at-the-aging-report-handoff-with-a-two-field-check": {
-      "description": "Each aging report shift should end with a dated handoff that names what moved, what stalled, and who owns the next check."
+      "description": "How do you cut rework at the aging report handoff with a two-field check? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-write-the-cash-application-intake-note-that-survives-a-later-review": {
-      "description": "The intake note is the part of cash application that later reviewers rely on most, and it is usually the part that gets shortened first."
+      "description": "How do you write the cash application intake note that survives a later review? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-map-the-invoice-decision-to-one-accountable-owner": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you map the invoice decision to one accountable owner? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-run-a-duplicate-invoice-audit-before-the-next-billing-run": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you run a duplicate invoice audit before the next billing run? Trace the billed items to the source order and check whether any line has already been invoiced."
     },
     "/blog/accountsreceivablespecialist-standardize-a-remittance-email-intake-for-the-ar-shared-inbox": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you standardize a remittance email intake for the AR shared inbox? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-prepare-a-bad-debt-reserve-readout-for-the-finance-review": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you prepare a bad debt reserve readout for the finance review? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-write-a-refund-approval-note-that-keeps-the-credit-memo-traceable": {
       "description": "For refund approval note, the working file keeps the original invoice and the credit memo beside the decision note."
     },
     "/blog/accountsreceivablespecialist-track-a-customer-promise-to-pay-across-two-invoices": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you track a customer promise to pay across two invoices? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/blog/accountsreceivablespecialist-build-a-chargeback-response-file-before-the-card-network-deadline": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you build a chargeback response file before the card network deadline? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-set-a-customer-credit-limit-review-that-uses-payment-history": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you set a customer credit limit review that uses payment history? Document the current balance, payment history and who has authority to change the account."
     },
     "/blog/accountsreceivablespecialist-close-the-month-end-ar-ledger-with-a-reconciliation-sign-off": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you close the month-end AR ledger with a reconciliation sign-off? Identify the reporting period, source totals and adjustments a reviewer would need to reproduce the result."
     },
     "/blog/accountsreceivablespecialist-audit-a-customer-account-statement-before-it-leaves-the-ar-desk": {
-      "description": "Write down the next appointment or handoff and name its owner. The incoming colleague should be able to pick up the work from that record."
+      "description": "How do you audit a customer account statement before it leaves the AR desk? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-set-an-e-invoice-delivery-confirmation-standard-before-the-next-run": {
       "description": "The e-invoice delivery confirmation reviewer records the rejection notice, the owner, and the next action in one place."
     },
     "/blog/accountsreceivablespecialist-run-a-customer-portal-payment-exception-queue-each-morning": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you run a customer portal payment exception queue each morning? Keep the customer’s original request, the last action and the next owner together."
     },
     "/blog/accountsreceivablespecialist-prepare-an-ar-aging-commentary-that-explains-every-bucket-movement": {
       "description": "Every AR aging bucket movement commentary handoff names the AR manager and the field in the aging workbook that will confirm the change."
@@ -211,64 +211,64 @@
       "description": "Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-set-a-collections-escalation-ladder-that-pauses-when-a-dispute-opens": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you set a collections escalation ladder that pauses when a dispute opens? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-lockbox-deposit-batch-to-the-daily-cash-report": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you reconcile a lockbox deposit batch to the daily cash report? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-audit-a-refund-request-against-the-original-invoice-and-credit-memo": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you audit a refund request against the original invoice and credit memo? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-merchant-processor-settlement-to-the-ar-subledger": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you reconcile a merchant processor settlement to the AR subledger? Identify the reporting period, source totals and adjustments a reviewer would need to reproduce the result."
     },
     "/blog/accountsreceivablespecialist-set-a-customer-credit-hold-that-releases-only-on-a-dated-payment-plan": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you set a customer credit hold that releases only on a dated payment plan? Document the current balance, payment history and who has authority to change the account."
     },
     "/blog/accountsreceivablespecialist-write-a-short-pay-investigation-note-tied-to-the-deduction-code": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you write a short-pay investigation note tied to the deduction code? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-prepare-a-cash-forecast-that-separates-confirmed-remittances-from-expected-collections": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you prepare a cash forecast that separates confirmed remittances from expected collections? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-set-a-promise-to-pay-calendar-that-releases-the-dunning-step": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you set a promise-to-pay calendar that releases the dunning step? Find the promise in the original conversation and check whether the customer received the agreed follow-up."
     },
     "/blog/accountsreceivablespecialist-build-a-chargeback-rebuttal-packet-from-the-order-to-delivery-trail": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you build a chargeback rebuttal packet from the order-to-delivery trail? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-apply-an-unapplied-cash-sweep-before-the-weekly-cash-forecast": {
       "description": "Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-audit-a-collections-dialer-list-against-the-active-bankruptcy-flag": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you audit a collections dialer list against the active bankruptcy flag? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-set-a-customer-statement-delivery-cutoff-before-the-aging-snapshot": {
       "description": "The statement delivery cutoff record should let a second reviewer rebuild the decision from the delivery log and the aging snapshot time."
     },
     "/blog/accountsreceivablespecialist-run-a-monthly-unapplied-credit-memo-review-with-named-owners": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you run a monthly unapplied credit memo review with named owners? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-write-an-nsf-check-recovery-note-that-preserves-the-original-receipt": {
       "description": "The NSF check recovery note record should let a second reviewer rebuild the decision from the original receipt and the bank fee."
     },
     "/blog/accountsreceivablespecialist-track-a-sales-tax-exemption-certificate-expiry-in-the-customer-master": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you track a sales tax exemption certificate expiry in the customer master? Keep the source transaction, reporting period and supporting calculation together for the finance reviewer."
     },
     "/blog/accountsreceivablespecialist-prepare-a-cash-in-transit-reconciliation-for-checks-mailed-to-the-lockbox": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you prepare a cash-in-transit reconciliation for checks mailed to the lockbox? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-set-a-dunning-pause-rule-for-customers-under-a-payment-plan": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you set a dunning pause rule for customers under a payment plan? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-customer-prepayment-balance-before-the-deposit-is-applied": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you reconcile a customer prepayment balance before the deposit is applied? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-verify-a-cash-application-rule-change-against-the-open-item-report": {
       "description": "The cash application rule change record should let a second reviewer rebuild the decision from the test case and the open item report."
     },
     "/blog/accountsreceivablespecialist-set-a-write-off-approval-threshold-for-small-balances": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you set a write-off approval threshold for small balances? Document the current balance, payment history and who has authority to change the account."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-factor-remittance-to-the-sold-invoice-register": {
       "description": "The factor remittance reconciliation record should let a second reviewer rebuild the decision from the sold invoice register and the reserve ledger."
@@ -277,37 +277,37 @@
       "description": "A reviewer should be able to rebuild duplicate invoice claim review from the customer claim, the credit request, and the invoice register record without asking for a private screenshot."
     },
     "/blog/accountsreceivablespecialist-track-a-customer-credit-limit-breach-through-the-order-hold": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you track a customer credit limit breach through the order hold? Document the current balance, payment history and who has authority to change the account."
     },
     "/blog/accountsreceivablespecialist-prepare-a-lockbox-deposit-correction-for-a-misapplied-payment": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you prepare a lockbox deposit correction for a misapplied payment? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-set-a-chargeback-hold-before-the-credit-is-issued": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you set a chargeback hold before the credit is issued? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-customer-short-pay-deduction-against-the-remittance-advice": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you reconcile a customer short-pay deduction against the remittance advice? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-prepare-a-cash-forecast-variance-note-for-the-weekly-review": {
       "description": "The cash forecast variance note record should let a second reviewer rebuild the decision from the actual receipts and the variance note."
     },
     "/blog/accountsreceivablespecialist-control-a-bank-lockbox-file-rejection-before-reprocessing": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you control a bank lockbox file rejection before reprocessing? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-verify-a-customer-refund-offset-against-an-open-debit-memo": {
       "description": "The refund offset verification record should let a second reviewer rebuild the decision from the debit memo and the customer account."
     },
     "/blog/accountsreceivablespecialist-audit-a-sales-tax-credit-memo-against-the-original-invoice": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you audit a sales tax credit memo against the original invoice? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-track-a-payment-plan-default-through-the-collections-queue": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you track a payment plan default through the collections queue? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-set-a-customer-account-merge-control-before-the-statement-run": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you set a customer account merge control before the statement run? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-reconcile-an-edi-820-remittance-file-to-the-cash-posting-batch": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you reconcile an EDI 820 remittance file to the cash posting batch? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-apply-a-customer-overpayment-to-the-next-open-invoice": {
       "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
@@ -316,106 +316,106 @@
       "description": "The days sales outstanding bridge record should let a second reviewer rebuild the decision from the aging report and the sales ledger."
     },
     "/blog/accountsreceivablespecialist-audit-a-duplicate-invoice-cancellation-in-the-billing-register": {
-      "description": "Check the billing reference against the agreed terms and delivery evidence. Identify the person who can settle a difference before the invoice moves forward."
+      "description": "How do you audit a duplicate invoice cancellation in the billing register? Check the original booking or order, the time of the request and any cutoff that applies."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-factoring-reserve-release-to-the-ledger": {
       "description": "The factoring reserve release reconciliation record should let a second reviewer rebuild the decision from the factoring agreement and the cash ledger."
     },
     "/blog/accountsreceivablespecialist-control-a-customer-statement-suppression-request": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you control a customer statement suppression request? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-verify-a-chargeback-response-package-against-the-dispute-deadline": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you verify a chargeback response package against the dispute deadline? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-audit-a-customer-credit-limit-override-before-order-release": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you audit a customer credit limit override before order release? Document the current balance, payment history and who has authority to change the account."
     },
     "/blog/accountsreceivablespecialist-reconcile-an-unapplied-cash-suspense-balance-at-week-end": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you reconcile an unapplied cash suspense balance at week end? Identify the reporting period, source totals and adjustments a reviewer would need to reproduce the result."
     },
     "/blog/accountsreceivablespecialist-trace-a-partial-customer-short-pay-to-the-deduction-code": {
       "description": "The customer short-pay deduction tracing record should let a second reviewer rebuild the decision from the deduction code list and the open invoice."
     },
     "/blog/accountsreceivablespecialist-prepare-a-collections-call-log-audit-for-the-weekly-review": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you prepare a collections call log audit for the weekly review? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-verify-a-cash-in-transit-deposit-reconciliation-at-day-end": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you verify a cash-in-transit deposit reconciliation at day end? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-audit-a-customer-refund-request-against-the-available-credit-balance": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you audit a customer refund request against the available credit balance? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-credit-memo-issuance-to-the-return-authorization": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you reconcile a credit memo issuance to the return authorization? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-control-a-lockbox-payment-file-exception-queue": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you control a lockbox payment file exception queue? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-verify-a-dunning-sequence-stop-after-a-customer-payment-posts": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you verify a dunning sequence stop after a customer payment posts? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-audit-a-bad-debt-write-off-authorization-against-the-collection-policy": {
       "description": "The bad debt write-off authorization record should let a second reviewer rebuild the decision from the collection policy and the aging report."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-customer-prepayment-application-to-the-sales-order": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you reconcile a customer prepayment application to the sales order? Identify the reporting period, source totals and adjustments a reviewer would need to reproduce the result."
     },
     "/blog/accountsreceivablespecialist-verify-a-sales-tax-exemption-certificate-before-invoice-release": {
       "description": "A sales tax exemption certificate check exception keeps the release note attached and routes the question to the billing manager."
     },
     "/blog/accountsreceivablespecialist-audit-a-collections-call-log-at-the-weekly-review": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you audit a collections call log at the weekly review? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-review-an-unapplied-customer-prepayment-older-than-five-days": {
       "description": "The daily aged unapplied prepayment review pass starts with the oldest item, the unassigned handoff, and the case paused for more than two business days."
     },
     "/blog/accountsreceivablespecialist-check-a-credit-memo-issuance-against-the-return-authorization": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you check a credit memo issuance against the return authorization? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-track-a-lockbox-short-payment-batch-through-the-exception-queue": {
       "description": "The lockbox short-payment batch tracking record should let a second reviewer rebuild the decision from the exception queue and the customer remittance."
     },
     "/blog/accountsreceivablespecialist-verify-a-deposit-in-transit-on-the-day-end-bank-reconciliation": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you verify a deposit in transit on the day-end bank reconciliation? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-audit-a-dunning-letter-sequence-stop-after-a-payment-posts": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you audit a dunning letter sequence stop after a payment posts? Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-customer-refund-request-against-the-open-credit-balance": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you reconcile a customer refund request against the open credit balance? Match the requested amount to the original transaction and check for a refund or credit already in progress."
     },
     "/blog/accountsreceivablespecialist-verify-a-revenue-journal-import-control-total": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you verify a revenue journal import control total? Use one completed case to check the original request, the action taken and the record of approval."
     },
     "/blog/accountsreceivablespecialist-audit-a-customer-refund-check-reissue": {
       "description": "The refund check reissue record should let a second reviewer rebuild the decision from the original check record and the stop payment note."
     },
     "/blog/accountsreceivablespecialist-control-a-collections-agency-placement-file": {
-      "description": "Write down the next appointment or handoff and name its owner. The incoming colleague should be able to pick up the work from that record."
+      "description": "How do you control a collections agency placement file? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-disputed-invoice-adjustment-memo": {
-      "description": "Keep the original charge, the customer’s request and the response together. The record should show who authorized the resolution."
+      "description": "How do you reconcile a disputed invoice adjustment memo? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/blog/accountsreceivablespecialist-verify-a-bank-lockbox-deposit-cutoff": {
-      "description": "Match the payment reference and amount to the open invoice. Leave any difference visible for the reviewer who can resolve it."
+      "description": "How do you verify a bank lockbox deposit cutoff? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/blog/accountsreceivablespecialist-audit-a-cash-discount-taken-outside-terms": {
-      "description": "Keep the reporting period and source records with the result. A second reviewer should be able to reproduce the figures and identify any exclusions."
+      "description": "How do you audit a cash discount taken outside terms? Compare the applied rate or discount with the approved terms and effective date."
     },
     "/blog/accountsreceivablespecialist-control-a-billing-address-change-verification": {
-      "description": "Use one completed case to check the original request, the action taken and the record of approval."
+      "description": "How do you control a billing address change verification? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/blog/accountsreceivablespecialist-reconcile-a-customer-credit-hold-release-request": {
-      "description": "Keep the original record and the correction together. Document the unresolved question and send it to the person authorized to decide."
+      "description": "How do you reconcile a customer credit hold release request? Document the current balance, payment history and who has authority to change the account."
     },
     "/research/dispute-documentation-source-quality-audit-17": {
-      "summary": "Create a versioned data dictionary for each field, permitted source, timestamp, transformation, and reviewer code."
+      "summary": "Which sources can a reviewer trust for dispute documentation? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/aging-report-preparation-handoff-reliability-brief-9": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Where do handoffs break down in aging report preparation? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/research/invoice-preparation-workflow-boundary-review-1": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Which decisions in invoice preparation support need approval? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/customer-account-maintenance-exception-pattern-study-18": {
       "summary": "Sample routine cases and exceptions separately. Check whether each exception has a source, an owner and a recorded decision."
@@ -424,129 +424,129 @@
       "summary": "Rebuild the measure from its source records for a defined period. Document exclusions and test whether another reviewer reaches the same result."
     },
     "/research/cash-application-support-source-quality-audit-2": {
-      "summary": "Create a versioned data dictionary for each field, permitted source, timestamp, transformation, and reviewer code."
+      "summary": "Which sources can a reviewer trust for cash application support? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/research/invoice-preparation-handoff-reliability-brief-19": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Where do handoffs break down in invoice preparation support? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/dispute-documentation-workflow-boundary-review-11": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Which decisions in dispute documentation need approval? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/aging-report-preparation-exception-pattern-study-3": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Which exceptions recur in aging report preparation? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/research/cash-application-support-review-consistency-report-20": {
       "summary": "Compare each receipt with its remittance and invoice references. Count unmatched payments separately from confirmed matches."
     },
     "/research/customer-account-maintenance-source-quality-audit-12": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "Which sources can a reviewer trust for customer account maintenance? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/collections-coordination-handoff-reliability-brief-4": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Where do handoffs break down in collections coordination? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/research/invoice-preparation-exception-pattern-study-13": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Which exceptions recur in invoice preparation support? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/dispute-documentation-review-consistency-report-5": {
-      "summary": "Trace a sample of disputed charges from the original request through review. Distinguish an approved adjustment from one that has actually been applied."
+      "summary": "Do two reviewers reach the same conclusion about dispute documentation? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/cash-application-support-handoff-reliability-brief-14": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Where do handoffs break down in cash application support? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/research/customer-account-maintenance-workflow-boundary-review-6": {
       "summary": "Define the sample and review period first. Record what can be verified from the source and report missing evidence separately."
     },
     "/research/aging-report-preparation-review-consistency-report-15": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Do two reviewers reach the same conclusion about aging report preparation? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/research/invoice-preparation-source-quality-audit-7": {
-      "summary": "Create a versioned data dictionary for each field, permitted source, timestamp, transformation, and reviewer code."
+      "summary": "Which sources can a reviewer trust for invoice preparation support? Use the agreement, billing reference and delivery evidence to account for each charge."
     },
     "/research/collections-coordination-workflow-boundary-review-16": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Which decisions in collections coordination need approval? Use the due date, last customer contact and any payment or dispute already recorded."
     },
     "/research/cash-application-support-exception-pattern-study-8": {
-      "summary": "Minimize customer and payment data, use study keys, restrict exports, define retention, and keep analysis access separate from production authority."
+      "summary": "Which exceptions recur in cash application support? Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible."
     },
     "/research/ars-vendor-cycle": {
       "summary": "Review the same sample before and after training. Record whether staff reach the same decision and where they need more guidance."
     },
     "/research/accountsreceivablespecialist-can-the-dispute-documentation-report-be-reproduced-from-its-sources-2026-11-01": {
-      "summary": "Trace a sample of disputed charges from the original request through review. Distinguish an approved adjustment from one that has actually been applied."
+      "summary": "Can the dispute documentation report be reproduced from its sources? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/accountsreceivablespecialist-what-happens-to-collections-coordination-coverage-when-the-owner-is-away-2026-11-01": {
-      "summary": "Compare scheduled responsibility with the person who handled each case. Record coverage gaps and missing handoff information separately."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-old-are-the-exceptions-in-the-aging-report-queue-2026-11-01": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-where-does-delay-accumulate-in-the-cash-application-handoff-2026-11-01": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-how-complete-is-the-evidence-in-the-invoice-record-2026-11-01": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-can-the-dispute-documentation-report-be-reproduced-from-its-sources-2026-11-02": {
       "title": "Can the dispute documentation report be reproduced from its sources? (Nov 2, 2026 edition)",
-      "summary": "Trace a sample of disputed charges from the original request through review. Distinguish an approved adjustment from one that has actually been applied."
+      "summary": "Can the dispute documentation report be reproduced from its sources? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/accountsreceivablespecialist-what-happens-to-collections-coordination-coverage-when-the-owner-is-away-2026-11-02": {
       "title": "What happens to collections coordination coverage when the owner is away? (Nov 2, 2026 edition)",
-      "summary": "Compare scheduled responsibility with the person who handled each case. Record coverage gaps and missing handoff information separately."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-old-are-the-exceptions-in-the-aging-report-queue-2026-11-02": {
       "title": "How old are the exceptions in the aging report queue? (Nov 2, 2026 edition)",
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-where-does-delay-accumulate-in-the-cash-application-handoff-2026-11-02": {
       "title": "Where does delay accumulate in the cash application handoff? (Nov 2, 2026 edition)",
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-how-complete-is-the-evidence-in-the-invoice-record-2026-11-02": {
       "title": "How complete is the evidence in the invoice record? (Nov 2, 2026 edition)",
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-many-invoice-queue-exceptions-lack-a-reversible-record-2026-11-03": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-reproducible-is-the-customer-account-maintenance-report-from-its-source-extracts-2026-11-03": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "How reproducible is the customer account maintenance report from its source extracts? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/accountsreceivablespecialist-can-the-dispute-documentation-report-be-reproduced-from-its-sources-2026-11-03": {
-      "summary": "Trace a sample of disputed charges from the original request through review. Distinguish an approved adjustment from one that has actually been applied."
+      "summary": "Can the dispute documentation report be reproduced from its sources? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/accountsreceivablespecialist-what-happens-to-collections-coordination-coverage-when-the-owner-is-away-2026-11-03": {
-      "summary": "Compare scheduled responsibility with the person who handled each case. Record coverage gaps and missing handoff information separately."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-old-are-the-exceptions-in-the-aging-report-queue-2026-11-03": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-where-does-delay-accumulate-in-the-cash-application-handoff-2026-11-03": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-how-complete-is-the-evidence-in-the-invoice-record-2026-11-03": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-many-invoice-queue-exceptions-lack-a-reversible-record": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-reproducible-is-the-customer-account-maintenance-report-from-its-source-extracts": {
-      "summary": "Have two reviewers assess the same sample using a shared checklist. Report missing evidence and disagreements alongside the result."
+      "summary": "How reproducible is the customer account maintenance report from its source extracts? Compare the requested customer details with the current account and record who confirmed the change."
     },
     "/research/accountsreceivablespecialist-can-the-dispute-documentation-report-be-reproduced-from-its-sources": {
-      "summary": "Trace a sample of disputed charges from the original request through review. Distinguish an approved adjustment from one that has actually been applied."
+      "summary": "Can the dispute documentation report be reproduced from its sources? Bring together the disputed line, the original agreement and the delivery or payment evidence."
     },
     "/research/accountsreceivablespecialist-what-happens-to-collections-coordination-coverage-when-the-owner-is-away": {
-      "summary": "Compare scheduled responsibility with the person who handled each case. Record coverage gaps and missing handoff information separately."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Count eligible records and show how many meet the stated condition."
     },
     "/research/accountsreceivablespecialist-how-old-are-the-exceptions-in-the-aging-report-queue": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Use the due date, last customer contact and any payment or dispute already recorded. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-where-does-delay-accumulate-in-the-cash-application-handoff": {
-      "summary": "Group open items by the time since their last action. Report unresolved cases separately so the longest waits stay visible."
+      "summary": "Compare the bank reference and amount with the customer’s remittance. Keep any unmatched difference visible. Compare elapsed time by stage and keep open cases in the sample."
     },
     "/research/accountsreceivablespecialist-how-complete-is-the-evidence-in-the-invoice-record": {
-      "summary": "Compare the billing record with its source documents, then count the items that can be verified and those still awaiting evidence."
+      "summary": "Use the agreement, billing reference and delivery evidence to account for each charge. Count eligible records and show how many meet the stated condition."
     }
   },
   "earlier": {
