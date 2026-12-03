@@ -1,5 +1,5 @@
 
-import { WorkSample } from '@/components/WorkSample';
+import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -41,30 +41,14 @@ export default function ServicesPage() {
         <Image src="/brand-studio/services.webp" alt="Jade dividers and account records in daylight" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 100vw" />
       </figure>
     </header>
-    <WorkSample directory />
+    <ServiceCatalog directory notes={Object.fromEntries(site.services.map(s => [s.slug, s.problem + " " + s.outputs.slice(0, 2).join(". ")]))} />
 
     <section className="services-argument">
       <div><p className="eyebrow">Why the system matters</p><h2>A backlog is rarely just a capacity problem.</h2></div>
       <div><p>Receivables work slows when source records, ownership, communication, and decision rights are mixed together. Adding help without separating those elements can create faster activity and weaker control.</p><p data-motion-copy>The service system separates preparation and coordination from authority. A specialist can organize the record, apply approved rules, surface what is missing, and leave a clear next action. Your finance team keeps the decisions that change money, policy, customer commitments, or accounting treatment.</p></div>
     </section>
 
-    <section id="service-directory" className="service-directory" aria-labelledby="service-directory-title">
-      <div className="directory-heading"><p className="eyebrow">The full offering</p><h2 id="service-directory-title">Choose by the point where work loses clarity.</h2><p>Each destination explains the intended audience, inputs, outputs, operating steps, boundaries, quality checks, and common scenarios for that lane.</p></div>
-      <div className="stage-accordion" aria-label="Three parts of the receivables support system">{serviceGroups.map((group) => <article key={group.title}><strong>{group.title}</strong><p>{group.summary}</p></article>)}</div>
-      {serviceGroups.map((group) => <section className="service-group" key={group.title}>
-        <header><div><h3>{group.title}</h3><p>{group.summary}</p></div></header>
-        <div className="service-lane-list">
-          {group.slugs.map((slug) => {
-            const service = site.services.find((item) => item.slug === slug)!;
-            return <article className="service-lane" key={slug}>
-              <div><p className="service-purpose">Purpose</p><h3>{service.name}</h3><p>{service.short}</p></div>
-              <div><p className="service-purpose">Use it when</p><p>{service.problem}</p></div>
-              <div><p className="service-purpose">Review-ready output</p><p>{service.outputs.slice(0, 2).join('. ')}.</p><Link href={`/services/${service.slug}`}>Review scope and boundaries →</Link></div>
-            </article>;
-          })}
-        </div>
-      </section>)}
-    </section>
+
 
     <section className="service-decision-support">
       <div className="decision-copy"><p className="eyebrow">Decision support</p><h2>Start with the queue that can be explained in one page.</h2><p>A practical first lane has a source, owner, completion standard, and exception path that the team already recognizes. If any one of those is missing, define it before increasing access or volume.</p></div>

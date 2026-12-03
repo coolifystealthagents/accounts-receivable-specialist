@@ -1,3 +1,4 @@
+import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -6,12 +7,12 @@ import { site } from '@/lib/site';
 import { serviceBySlug } from '@/lib/content';
 
 const serviceHeroImages: Record<string, { src: string; alt: string }> = {
-  'invoice-preparation': { src: '/images/blog-receivables-analysis.jpg', alt: 'Finance report and receivables chart being reviewed with a pen' },
-  'cash-application-support': { src: '/images/home-receivables-review.jpg', alt: 'Finance colleagues reviewing payment records beside a laptop' },
-  'aging-report-preparation': { src: '/images/services-workflow-review.jpg', alt: 'Two finance professionals reviewing reports together at a laptop' },
-  'collections-coordination': { src: '/images/specialist-support-workflow.jpg', alt: 'Finance support professional reviewing account follow-up documents' },
-  'dispute-documentation': { src: '/images/home-receivables-review.jpg', alt: 'Finance professionals reviewing customer and invoice records together' },
-  'customer-account-maintenance': { src: '/images/specialist-support-workflow.jpg', alt: 'Finance support professional checking customer account documents' },
+  'invoice-preparation': { src: '/service-studio/invoice-preparation-hero.webp', alt: 'Billing clerk checking order and delivery records' },
+  'cash-application-support': { src: '/service-studio/cash-application-support-hero.webp', alt: 'Analyst comparing a deposit with customer remittance' },
+  'aging-report-preparation': { src: '/service-studio/aging-report-preparation-hero.webp', alt: 'Finance colleagues reviewing aging balances' },
+  'collections-coordination': { src: '/service-studio/collections-coordination-hero.webp', alt: 'Collections coordinator documenting a call' },
+  'dispute-documentation': { src: '/service-studio/dispute-documentation-hero.webp', alt: 'Specialist reviewing freight dispute evidence' },
+  'customer-account-maintenance': { src: '/service-studio/customer-account-maintenance-hero.webp', alt: 'Administrator verifying customer billing records' },
 };
 
 export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
@@ -38,6 +39,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div><p className="eyebrow">Managed receivables support</p><h1>{service.name}</h1><p className="lede">{service.short}</p><p><strong>Designed for:</strong> {service.audience}</p><Link className="button primary" href="/contact-us">Discuss this workflow</Link></div>
       <div className="service-hero-image"><Image src={heroImage.src} alt={heroImage.alt} fill priority sizes="(max-width: 800px) 100vw, 42vw" /></div>
     </header>
+      <ServiceExample slug={slug} />
     <div className="detail-layout">
       <article className="service-detail">
         <section id="problem" className="detail-section"><p className="eyebrow">The operating problem</p><h2>{service.problemHeading}</h2><p>{service.problem}</p></section>

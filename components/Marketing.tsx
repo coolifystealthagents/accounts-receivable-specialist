@@ -1,3 +1,4 @@
+import { ServiceCatalog, SelectionGuide } from '@/components/ServiceCatalog';
 
 import { WorkSample } from '@/components/WorkSample';
 import Image from 'next/image';
@@ -8,7 +9,6 @@ import { ArrowIcon, CheckIcon, SparkIcon, DefineIcon, DelegateIcon, ImproveIcon 
 
 const CTA = ({ id, children }: { id: string; children: React.ReactNode }) => <Link id={id} className="button primary" href="/contact-us">{children} <ArrowIcon /></Link>;
 
-function ServiceCards() { return <div className="service-grid">{site.services.map((service) => <Link className="service-card reveal" href={`/services/${service.slug}`} key={service.slug}><h3>{service.name}</h3><p>{service.short}</p><span className="text-link">Explore the role <ArrowIcon /></span></Link>)}</div>; }
 function Principles() { return <div className="principles">{site.principles.map((item) => <div key={item}><CheckIcon /><span>{item}</span></div>)}</div>; }
 function Latest() { return <div className="article-grid">{blogPosts.slice(0, 3).map((post) => <Link href={`/blog/${post.slug}`} className="article-card" key={post.slug}><span className="pill">{post.category}</span><h3>{post.title}</h3><p>{post.description}</p><span className="text-link">Read the guide <ArrowIcon /></span></Link>)}</div>; }
 
@@ -44,7 +44,8 @@ export function HomePage() {
         <Link className="text-link" href="/services">See how the service system works <ArrowIcon /></Link>
       </div>
     </section>
-    <section className="section services"><div className="section-heading"><p className="eyebrow">Roles that fit the work</p><h2>Choose the support your team can actually use.</h2></div><ServiceCards /></section>
+    <ServiceCatalog />
+    <SelectionGuide />
     <section className="section method" aria-labelledby="home-method-title">
       <div className="method-visual" data-motion-image>
         <Image src="/images/services-workflow-review.jpg" alt="Two finance professionals reviewing receivables reports together at a laptop" fill sizes="(max-width: 900px) 100vw, 48vw" />
