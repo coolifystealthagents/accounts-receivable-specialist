@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("/fonts/manrope/latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 body[data-edition="accountsreceivablespecialist"] {
   --brand: #135941;
   --paper: #f0f6ed;
@@ -6,7 +13,7 @@ body[data-edition="accountsreceivablespecialist"] {
   --foot: #143e31;
   --edge: #c4df86;
   --corner: 8px;
-  --headline: Georgia, serif;
+  --headline: "Manrope", Arial, sans-serif;
 }
 body[data-edition] {
   --primary: var(--brand) !important;
@@ -83,3 +90,23 @@ body[data-edition] .art-photo figcaption svg{width:16px;height:16px;vertical-ali
 
 body[data-edition]{--secondary:var(--wash)!important;--accent:var(--edge)!important}
 body[data-edition] main .service-lane {border-left:4px solid #427d53}body[data-edition] main .service-lane-list {background:#fafcf7}body[data-edition] main .service-group, body[data-edition] main .control-ledger {border-color:#a3b698}body[data-edition] main .services-argument, body[data-edition] main .operating-guidance {border-block:1px solid #adc3a4}body[data-edition] main .service-card {box-shadow:none;border-top:3px solid #5d8054}
+
+/* Use the editorial typeface throughout shared navigation and page content. */
+body[data-edition] {
+  --display: var(--headline) !important;
+  --body: var(--headline) !important;
+  font-family: var(--headline);
+}
+body[data-edition] :is(h1,h2,h3,h4,h5,h6,p,a,li,dt,dd,blockquote,figcaption,
+  label,input,button,select,textarea,summary,small,th,td,strong,em,nav span,
+  header span,footer span,.eyebrow,.kicker) {
+  font-family: var(--headline) !important;
+}
+body[data-edition] main[data-work-design] > .art-hero h1 {
+  font-weight: 600;
+  letter-spacing: -.041em;
+}
+body[data-edition] main[data-work-design] .art-copy h1 em {
+  font-style: normal;
+  font-weight: inherit;
+}
