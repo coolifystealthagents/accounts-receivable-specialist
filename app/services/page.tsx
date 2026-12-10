@@ -1,9 +1,8 @@
-
-import { ServiceCatalog } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
+import './receivables-editorial.css';
 
 export const metadata: Metadata = {
   title: 'Services',
@@ -13,9 +12,9 @@ export const metadata: Metadata = {
 };
 
 const serviceGroups = [
-  { title: 'Prepare the record', summary: 'Turn approved source material into review-ready billing and payment records.', slugs: ['invoice-preparation', 'cash-application-support'] },
-  { title: 'Make the queue usable', summary: 'Connect balances to owners, next actions, communication, and bounded escalation.', slugs: ['aging-report-preparation', 'collections-coordination'] },
-  { title: 'Protect the evidence', summary: 'Keep customer questions and approved account changes reconstructable for the next reviewer.', slugs: ['dispute-documentation', 'customer-account-maintenance'] },
+  { id: 'record-preparation', title: 'Prepare the record', summary: 'Turn approved source material into review-ready billing and payment records.', slugs: ['invoice-preparation', 'cash-application-support'] },
+  { id: 'receivable-follow-up', title: 'Prioritize follow-up', summary: 'Connect balances to owners, next actions, communication, and bounded escalation.', slugs: ['aging-report-preparation', 'collections-coordination'] },
+  { id: 'disputes-and-records', title: 'Resolve disputes and protect records', summary: 'Keep customer questions and approved account changes reconstructable for the next reviewer.', slugs: ['dispute-documentation', 'customer-account-maintenance'] },
 ];
 
 const faqs = [
@@ -41,7 +40,20 @@ export default function ServicesPage() {
         <Image src="/brand-studio/services.webp" alt="Jade dividers and account records in daylight" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 100vw" />
       </figure>
     </header>
-    <ServiceCatalog directory notes={Object.fromEntries(site.services.map(s => [s.slug, s.problem + " " + s.outputs.slice(0, 2).join(". ")]))} />
+    <section className="ar-ledger" id="service-directory" aria-labelledby="ar-directory-title">
+      <header><h2 id="ar-directory-title">Receivables support by workflow</h2>
+        <nav aria-label="Service categories">{serviceGroups.map((group) => <a href={`#${group.id}`} key={group.id}>{group.title}</a>)}</nav>
+      </header>
+      {serviceGroups.map((group) => <section id={group.id} key={group.id} aria-labelledby={`${group.id}-title`}>
+        <header><h3 id={`${group.id}-title`}>{group.title}</h3><p>{group.summary}</p></header>
+        <ul>{site.services.filter(({ slug }) => group.slugs.includes(slug)).map((service) => <li key={service.slug}>
+          <Link href={`/services/${service.slug}`} className="ar-ledger-entry">
+            <span><strong>{service.name}</strong><span>{service.short}</span></span>
+            <span className="ar-ledger-photo"><Image src={`/service-studio/${service.slug}-hero.webp`} alt="" fill sizes="(max-width: 600px) 100px, 200px" /></span>
+          </Link>
+        </li>)}</ul>
+      </section>)}
+    </section>
 
     <section className="operating-guidance">
       <div><p className="eyebrow">A customer payment example</p><h2>The customer paid. Why is the invoice still open?</h2><p>A customer sends one deposit for two invoices. The remittance names both, but the deposit falls short by a bank fee.</p></div>
@@ -52,7 +64,7 @@ export default function ServicesPage() {
       </ol>
     </section>
 
-    <section className="services-faq" aria-labelledby="services-faq-title">
+    <section className="services-faq ar-faq" aria-labelledby="services-faq-title">
       <div><p className="eyebrow">Useful questions</p><h2 id="services-faq-title">Choosing receivables support</h2></div>
       <div>{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
     </section>

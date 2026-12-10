@@ -1,0 +1,54 @@
+.ar-ledger,
+.ar-detail-nav {
+  width: min(90%, 1220px);
+  margin-inline: auto;
+}
+
+.ar-ledger {
+  margin-block: clamp(2.5rem, 6vw, 6rem);
+}
+
+.ar-ledger h2 { font-size: clamp(2rem, 4vw, 3.8rem); }
+.ar-ledger h3 { font-size: clamp(1.25rem, 2.6vw, 2.2rem); }
+
+.ar-ledger nav,
+.ar-detail-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.4rem;
+  padding-block: .85rem;
+  border-block: 1px solid currentColor;
+}
+
+.ar-ledger nav a,
+.ar-detail-nav a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+
+.ar-ledger > section { padding-block: clamp(1.5rem, 4vw, 3rem); }
+.ar-ledger > section header p { margin-bottom: 1rem; }
+.ar-ledger ul { list-style: none; margin: 0; padding: 0; }
+
+.ar-ledger-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(5.5rem, 20%);
+  align-items: center;
+  gap: 1rem;
+  color: inherit;
+  border-bottom: 1px solid currentColor;
+  padding-block: .85rem;
+  text-decoration: none;
+}
+
+.ar-ledger-entry strong { display: block; margin-bottom: .3rem; font-size: clamp(1.05rem, 2vw, 1.5rem); }
+.ar-ledger-entry:hover strong { text-decoration: underline; text-underline-offset: .18em; }
+.ar-ledger-entry:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.ar-ledger-photo { position: relative; display: block; aspect-ratio: 16 / 10; }
+.ar-ledger-photo img { object-fit: cover; }
+
+.ar-handoff { padding: clamp(1.25rem, 4vw, 3rem); background: #e8f1ed; color: #16332a; }
+.ar-handoff :is(h2, p) { color: inherit; }
+.ar-faq h2 { text-align: center; }
+.ar-faq details { max-width: 48rem; margin-inline: auto; }
+
+@media (max-width: 760px) {
+  body[data-edition] .service-hero h1 { font-size: clamp(2.1rem, 8vw, 3.7rem); overflow-wrap: anywhere; }
+}
