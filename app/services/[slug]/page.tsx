@@ -1,3 +1,5 @@
+import { ReceivablesOfferingPage } from './receivables-offering';
+import { receivablesOfferings } from '@/lib/receivables-offerings';
 import { ServiceExample } from '@/components/ServiceCatalog';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -17,9 +19,16 @@ const serviceHeroImages: Record<string, { src: string; alt: string }> = {
   'customer-account-maintenance': { src: '/service-studio/customer-account-maintenance-hero.webp', alt: 'Administrator verifying customer billing records' },
 };
 
-export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...site.services.map(({ slug }) => slug), ...Object.keys(receivablesOfferings)].map((slug) => ({ slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const offering = receivablesOfferings[slug];
+  if (offering) return {
+    title: offering.title,
+    description: offering.deliverable,
+    alternates: { canonical: `/services/${slug}` },
+    openGraph: { images: [{ url: offering.image, alt: offering.alt }] },
+  };
   const service = serviceBySlug(slug);
   const image = serviceHeroImages[slug] ?? { src: site.heroImage, alt: site.heroAlt };
   const title = receivablesEditorial[slug]?.title ?? service?.name;
@@ -32,6 +41,8 @@ function ListSection({ title, items }: { title: string; items: string[] }) {
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const offering = receivablesOfferings[slug];
+  if (offering) return <ReceivablesOfferingPage service={offering} />;
   const service = serviceBySlug(slug);
   if (!service) notFound();
   const heroImage = serviceHeroImages[slug] ?? { src: site.heroImage, alt: site.heroAlt };

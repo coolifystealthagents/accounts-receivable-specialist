@@ -1,0 +1,380 @@
+{
+  "outsourced-short-pay-and-deduction-management-services": {
+    "category": "deductions",
+    "title": "Short-Pay and Deduction Management Support",
+    "workflow": [
+      "Deduction Intake and Reason Code Tracking",
+      "Claim Documentation and Dispute Packaging",
+      "Recovery Follow-Up and Aging of Open Deductions"
+    ],
+    "example": "A retailer pays short and sends a freight reason code. Match the remittance to the invoice, capture the amount and attach the carrier proof before routing the disputed deduction.",
+    "deliverable": "A deduction ledger showing reason, evidence, uncovered amount, next owner and aging.",
+    "owner": "Finance decides whether to accept, dispute or write off a deduction.",
+    "image": "/service-offerings/outsourced-short-pay-and-deduction-management-services.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "outsourced-unapplied-cash-cleanup-services": {
+    "category": "posting",
+    "title": "Unapplied Cash Cleanup and Cash Application Support",
+    "workflow": [
+      "Unapplied cash research and matching to open invoices",
+      "Remittance and payment-detail reconciliation",
+      "Ongoing cash application with exception handling and escalation"
+    ],
+    "example": "A deposit remains unapplied because a remittance names an earlier invoice. Trace both invoice versions and send the supported allocation to the posting reviewer.",
+    "deliverable": "A register of unapplied balances, remittance matches, missing references and proposed applications.",
+    "owner": "The controller or authorized posting owner approves the allocation and any adjustment.",
+    "image": "/service-offerings/outsourced-unapplied-cash-cleanup-services.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "ar-reconciliations-support": {
+    "category": "close",
+    "title": "Customer Account Reconciliation and Month-End AR Support",
+    "workflow": [
+      "Account reconciliation procedure",
+      "Month-end close support timeline",
+      "Customer account discrepancy resolution"
+    ],
+    "example": "An account statement and customer ledger differ at close. Adjust the comparison to the same cut-off, list the remaining variances and assign them to their source owners.",
+    "deliverable": "A customer reconciliation bridge with timing items, credits and unresolved differences.",
+    "owner": "The close owner approves corrections and signs off on the reconciliation.",
+    "image": "/service-offerings/ar-reconciliations-support.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "outsourced-collections-call-support-services": {
+    "category": "collections",
+    "title": "Collections Call Support and Follow-Up Coordination",
+    "workflow": [
+      "Customer outreach call scripting and cadence planning",
+      "Call outcome logging and promise-to-pay tracking",
+      "Escalation handoff to your internal team or agency"
+    ],
+    "example": "A customer confirms receipt of the invoice but disputes the due date. Use the approved script, record the call outcome and route the documentation question before changing the next contact date.",
+    "deliverable": "An outreach log with approved cadence, disposition, promise reference and escalation notes.",
+    "owner": "The collections lead approves all material communications and policy exceptions.",
+    "image": "/service-offerings/outsourced-collections-call-support-services.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "payment-plan-administration-service": {
+    "category": "collections",
+    "title": "Payment Plan Administration Support for Accounts Receivable Teams",
+    "workflow": [
+      "Installment schedule setup and monitoring",
+      "Autopay enrollment and failed-payment follow-up",
+      "Daily payment reconciliation and cash application"
+    ],
+    "example": "A scheduled installment has no settlement confirmation. Flag the missing receipt, verify through the approved source and use only the agreed follow-up process.",
+    "deliverable": "An installment tracker with schedule, verified posting, exception status and reconciliation notes.",
+    "owner": "The authorized owner approves changes to payment plan terms and payment methods.",
+    "image": "/service-offerings/payment-plan-administration-service.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "outsourced-debt-collection-agency-liaison-services": {
+    "category": "collections",
+    "title": "Collections Agency Liaison and Placement Tracking Services",
+    "workflow": [
+      "Agency referral packet preparation and account handoff",
+      "Placement log maintenance and agency communication coordination",
+      "Recovery status reporting and follow-up on open placements"
+    ],
+    "example": "A placement needs the signed agreement and most recent statement before the agency can act. Collect the approved file, log when it is sent and track the agency’s acknowledgment.",
+    "deliverable": "A placement log with approved documents, acknowledgment, status and open retrieval requests.",
+    "owner": "The creditor chooses the agency and the authorized agency controls collection activity.",
+    "image": "/service-offerings/outsourced-debt-collection-agency-liaison-services.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "outsourced-ar-system-data-entry-services": {
+    "category": "posting",
+    "title": "AR System Data Entry and Posting Support",
+    "workflow": [
+      "Invoice and Payment Data Entry Scope",
+      "Batch Quality Checks and Error Correction",
+      "Accuracy Reporting and Turnaround Standards"
+    ],
+    "example": "A payment record imports twice with two reference formats. Record the possible duplicate, compare the original batch and leave the excluded item visible for the reviewer.",
+    "deliverable": "A batch control sheet with count, source totals, exceptions, corrections and review status.",
+    "owner": "The posting owner approves entry corrections and any manual accounting treatment.",
+    "image": "/service-offerings/outsourced-ar-system-data-entry-services.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "credit-management-outsourcing": {
+    "category": "controls",
+    "title": "Credit Management for Growing Businesses",
+    "workflow": [
+      "Customer credit review process",
+      "Credit policy and terms support",
+      "Customer relationship protection"
+    ],
+    "example": "A customer requests a larger limit while a trade reference is outstanding. Stage the request with the current terms and mark the missing reference without indicating an approval.",
+    "deliverable": "A credit review packet with requested terms, approved references, unresolved items and review history.",
+    "owner": "The credit manager sets limits and terms. Support prepares the record for that review.",
+    "image": "/service-offerings/credit-management-outsourcing.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "a-r-process-automation-by-accountants": {
+    "category": "controls",
+    "title": "Professional A/R Automation and Process Support",
+    "workflow": [
+      "Automated A/R workflow overview",
+      "Accountant oversight and review steps",
+      "Collection speed and savings results"
+    ],
+    "example": "An aging reminder would include an account with an active dispute. Test the exception path, preserve the approved opt-out and send the new rule and test result for sign-off.",
+    "deliverable": "A process map, exception test evidence and a rollout checklist with open dependencies.",
+    "owner": "The client’s owner approves automation rules, access and launch. No collection result is assumed.",
+    "image": "/service-offerings/a-r-process-automation-by-accountants.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "chargeback-management": {
+    "category": "deductions",
+    "title": "Chargeback and Billing Dispute Handling",
+    "workflow": [
+      "Chargeback management",
+      "Billing dispute resolution",
+      "Escalated complaint handling"
+    ],
+    "example": "A payment processor opens a chargeback and specifies a response deadline. Compare the order and proof of fulfillment, flag missing evidence and route the response packet to the assigned reviewer.",
+    "deliverable": "A dispute register with case deadlines, source files, evidence gaps and decision status.",
+    "owner": "The merchant owner decides how to respond and approves submissions.",
+    "image": "/service-offerings/chargeback-management.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "outsourced-remittance-advice-processing-services": {
+    "category": "posting",
+    "title": "Remittance Advice Processing & Matching Support",
+    "workflow": [
+      "Remittance intake and logging: how emailed advice, portal downloads and lockbox files are captured and recorded",
+      "Matching and exception handling: how payments are matched to open invoices and how unmatched or short-paid items are flagged and escalated",
+      "Reporting and handoff: how the log of matched, unmatched and escalated items is delivered to your AR team and what turnaround to expect"
+    ],
+    "example": "One remittance covers several invoices and references a credit. Match the supported entries, separate the credit question and route the unresolved balance with the original advice attached.",
+    "deliverable": "A remittance-to-invoice log with matching evidence, unapplied exceptions and assigned follow-up.",
+    "owner": "The finance owner approves changes to customer allocation and ledger treatment.",
+    "image": "/service-offerings/outsourced-remittance-advice-processing-services.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "customer-account-discrepancy-resolution": {
+    "category": "deductions",
+    "title": "Discrepancy Detection and Error Resolution",
+    "workflow": [
+      "Types of discrepancies detected (duplicates, missing payments)",
+      "Investigation and correction process",
+      "Escalation and customer communication steps"
+    ],
+    "example": "An order generates an invoice in both the billing system and a manual queue. Preserve both identifiers, compare the billed amounts and escalate the potential duplicate to the billing owner.",
+    "deliverable": "A discrepancy case record with affected transactions, supporting documents and approved resolution.",
+    "owner": "Finance decides which records are corrected and authorizes any customer-facing notice.",
+    "image": "/service-offerings/customer-account-discrepancy-resolution.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "customer-refund-processing-service": {
+    "category": "posting",
+    "title": "Customer Refund Processing Support for Accounts Receivable Teams",
+    "workflow": [
+      "Refund Request Intake and Validation",
+      "Approval Workflow Routing and Documentation",
+      "Refund Transaction Records and Status Reporting"
+    ],
+    "example": "Two requests arrive for the same refund through different channels. Link both to the original payment, compare requested amounts and route one case with the duplicated request documented.",
+    "deliverable": "A refund case log with eligibility evidence, approval status, transaction references and aging.",
+    "owner": "Authorized finance staff approve and release refunds and decide exceptions.",
+    "image": "/service-offerings/customer-refund-processing-service.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "outsourced-sales-tax-exemption-certificate-tracking": {
+    "category": "controls",
+    "title": "Sales Tax Exemption Certificate Tracking for Accounts Receivable Teams",
+    "workflow": [
+      "Certificate Intake and Validation Workflow",
+      "Expiration Monitoring and Missing-Document Follow-Up",
+      "Customer Exemption Register Maintenance and Reporting"
+    ],
+    "example": "An exemption certificate expires before the next billing cycle. Record the expiration and request an updated document through the approved channel.",
+    "deliverable": "A certificate register with status, date, missing information and validation disposition.",
+    "owner": "The tax owner determines whether any sale qualifies and approves changes to billing treatment.",
+    "image": "/service-offerings/outsourced-sales-tax-exemption-certificate-tracking.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "ar-invoice-batching-and-scheduling": {
+    "category": "posting",
+    "title": "AR Invoice Batching and Scheduling Support Services",
+    "workflow": [
+      "Recurring invoice schedule setup by day of month",
+      "Batch invoice preparation and release workflows",
+      "Billing calendar and exception tracking"
+    ],
+    "example": "A recurring customer changes its billing calendar mid-cycle. Preview the affected schedule and flag any overlap with a draft invoice before the batch is released.",
+    "deliverable": "A billing calendar and batch check report with approval status and exceptions.",
+    "owner": "The authorized billing owner approves changes to billing dates, terms and invoice release.",
+    "image": "/service-offerings/ar-invoice-batching-and-scheduling.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "outsourced-ar-clerk-staffing-agency": {
+    "category": "controls",
+    "title": "Remote AR Clerk Staffing and Candidate Vetting",
+    "workflow": [
+      "Role Definition and AR Task Profile",
+      "Candidate Sourcing and Skills Assessment",
+      "Onboarding Support and Performance Check-Ins"
+    ],
+    "example": "A controller needs help with cash posting and exception notes. Define a bounded sample exercise using fictional payment and invoice records and document the review criteria before comparing candidate work.",
+    "deliverable": "A role brief, skills checklist and onboarding tasks matched to the approved workflows.",
+    "owner": "The employer decides staffing selection, system access and supervision.",
+    "image": "/service-offerings/outsourced-ar-clerk-staffing-agency.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "journal-entry-processing": {
+    "category": "close",
+    "title": "Journal Entry and Invoice Entry Processing",
+    "workflow": [
+      "Journal entry processing scope",
+      "Invoice entry workflow",
+      "Financial report extraction outputs"
+    ],
+    "example": "An invoice correction requires a draft entry. Attach the original invoice, reason and affected period to the proposed entry for accounting review.",
+    "deliverable": "A draft posting packet with source documents, affected accounts and review status.",
+    "owner": "Qualified accounting staff determine the entry and authorize final posting.",
+    "image": "/service-offerings/journal-entry-processing.jpg",
+    "alt": "A check before sending something out"
+  },
+  "credit-bureau-reporting": {
+    "category": "controls",
+    "title": "Credit bureau reporting administration",
+    "workflow": [
+      "Reporting Eligibility and Process",
+      "FCRA Compliance Standards",
+      "Dispute Handling Procedures"
+    ],
+    "example": "An account appears on a proposed reporting list while its balance is under review. Mark its disputed status and hold it for the designated reporting owner’s decision.",
+    "deliverable": "A review register identifying status, evidence, missing approvals and unresolved disputes.",
+    "owner": "The authorized reporting and compliance owners determine eligibility, accuracy obligations and any transmission.",
+    "image": "/service-offerings/credit-bureau-reporting.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "monthly-ar-reporting-service": {
+    "category": "close",
+    "title": "Monthly AR Performance Reports & Executive Summaries",
+    "workflow": [
+      "Aging bucket analysis and productivity metrics (DSO, collector activity, cash applied)",
+      "Executive summary with key trends, risk accounts and recommended actions",
+      "Delivery schedule, report format and review call cadence"
+    ],
+    "example": "The month-end aging snapshot uses a different cut-off than the cash activity export. Note that timing difference and prepare an exception line so the controller can compare the views accurately.",
+    "deliverable": "A dated management packet with status definitions, key movements, risk accounts and source references.",
+    "owner": "The controller sets metrics, approves commentary and decides which actions to take.",
+    "image": "/service-offerings/monthly-ar-reporting-service.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "international-collections-agency": {
+    "category": "collections",
+    "title": "International Collections Coordination and Accounts Receivable Support",
+    "workflow": [
+      "Aging Report Preparation",
+      "Collections Coordination Services",
+      "Dispute Documentation Management"
+    ],
+    "example": "A customer in a different time zone replies during your team’s off-hours. Record its approved contact window and route the currency or contract question before sending another reminder.",
+    "deliverable": "An account follow-up log with market, currency, owner, contact window and dispute status.",
+    "owner": "Your authorized team or local provider chooses contact policy and handles legal questions.",
+    "image": "/service-offerings/international-collections-agency.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "commercial-debt-collection": {
+    "category": "collections",
+    "title": "Commercial collections coordination",
+    "workflow": [
+      "B2B Collection Process and Contact Stages",
+      "Contingency Fee Terms",
+      "Compliance and Legal Safeguards"
+    ],
+    "example": "A business customer disputes a delivery receipt and asks for the contract. Prepare the ledger and approved documents and hand them to the authorized collection owner.",
+    "deliverable": "A B2B receivables case file with contact history, dispute notes and placement status.",
+    "owner": "The authorized collector controls customer demands, fee terms and settlement decisions.",
+    "image": "/service-studio/cash-application-support.webp",
+    "alt": "Finance team preparing receivables records"
+  },
+  "contingency-debt-collection": {
+    "category": "collections",
+    "title": "Contingency collections placement support",
+    "workflow": [
+      "Contingency Fee Structure",
+      "Debt Collection Strategy Design",
+      "Account Placement and Remittance Process"
+    ],
+    "example": "A proposed placement has two open credits. Reconcile the placement balance and provide the authorized provider the supporting statement before reviewing engagement terms.",
+    "deliverable": "A placement and remittance record with balance evidence, status and the approved agreement reference.",
+    "owner": "The authorized provider and client approve commercial terms. Fee percentages and recovery outcomes vary by agreement.",
+    "image": "/service-studio/aging-report-preparation.webp",
+    "alt": "Finance team preparing receivables records"
+  },
+  "invoice-printing-and-mailing-outsourcing": {
+    "category": "posting",
+    "title": "Invoice Printing and Mailing Outsourcing",
+    "workflow": [
+      "Printed invoice production and bulk postage",
+      "Industries served (banking, law, medical, real estate)",
+      "Digital vs. printed invoice delivery"
+    ],
+    "example": "A customer opts for paper invoices while its billing address changes. Verify the approved source record, test the destination and keep the batch exception separate from the other invoices.",
+    "deliverable": "A production batch record with approved recipients, delivery method, exceptions and dispatch confirmation.",
+    "owner": "The billing owner approves what leaves the organization and the correct mailing details.",
+    "image": "/service-studio/collections-coordination.webp",
+    "alt": "Finance team preparing receivables records"
+  },
+  "legal-action-collections": {
+    "category": "collections",
+    "title": "Collections escalation and counsel coordination",
+    "workflow": [
+      "Escalation Criteria for Litigation",
+      "Attorney Coordination Workflow",
+      "Colorado Compliance and Cost Terms"
+    ],
+    "example": "An old balance is escalated after a documented dispute. Assemble the agreement, statements, contact timeline and dispute evidence for authorized counsel without making a legal assessment.",
+    "deliverable": "A litigation referral packet and status tracker with a restricted evidence index.",
+    "owner": "The creditor and its attorneys decide whether to pursue legal action and control deadlines, advice and cost terms.",
+    "image": "/service-studio/dispute-documentation.webp",
+    "alt": "Finance team preparing receivables records"
+  },
+  "revenue-leakage-recovery": {
+    "category": "deductions",
+    "title": "Revenue Leakage Detection and Recovery",
+    "workflow": [
+      "Leakage sources identified (duplicate entries, missing payments)",
+      "Recovery workflow and follow-up",
+      "Preventive controls and monitoring"
+    ],
+    "example": "A reporting export shows an open invoice despite matched payment evidence. Trace the deposit and ledger references, highlight the potential leakage and route the discrepancy for independent review.",
+    "deliverable": "An exception register with the suspected source, amount evidence, owner and approved corrective action.",
+    "owner": "Finance approves recovery actions, credits or adjustments. Report suspected differences separately from verified outcomes.",
+    "image": "/service-studio/invoice-preparation.webp",
+    "alt": "Finance team preparing receivables records"
+  },
+  "reconciliation-reporting-and-compliance": {
+    "category": "close",
+    "title": "Reconciliation Reporting and Compliance Support",
+    "workflow": [
+      "Standard report packages and cadence",
+      "Audit-ready documentation and records",
+      "Regulatory compliance alignment"
+    ],
+    "example": "A recurring review requires the same evidence across several entities. Prepare the sign-off packets using one cut-off and document where a source file or approval is missing.",
+    "deliverable": "A reconciliation evidence pack with source index, outstanding checks and sign-off history.",
+    "owner": "The process and compliance owners approve procedures and determine whether controls satisfy their obligations.",
+    "image": "/service-studio/customer-account-maintenance.webp",
+    "alt": "Finance team preparing receivables records"
+  },
+  "payment-reconciliation": {
+    "category": "close",
+    "title": "Payment Processing and Cash Reconciliation Services",
+    "workflow": [
+      "Multi-channel payment tracking",
+      "Real-time discrepancy identification",
+      "Revenue leak prevention controls"
+    ],
+    "example": "Two different payment processors report settlement for the same shopper reference. Compare settlement IDs and ledger postings before the finance owner approves any correction.",
+    "deliverable": "A channel reconciliation view with settled, unmatched, duplicate and unresolved transactions.",
+    "owner": "The authorized finance team determines settlement treatment, approves corrections and controls payment platforms.",
+    "image": "/images/specialist-support-workflow.jpg",
+    "alt": "Finance team preparing receivables records"
+  }
+}

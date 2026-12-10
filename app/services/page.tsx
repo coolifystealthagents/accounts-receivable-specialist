@@ -1,3 +1,4 @@
+import { receivablesCategories, receivablesOfferings } from '@/lib/receivables-offerings';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -30,8 +31,8 @@ export default function ServicesPage() {
       <div className="art-copy">
         <p className="eyebrow">Accounts receivable support system</p>
         <h1>Move receivables <span className="inline-hero-image" aria-hidden="true"><Image src="/images/blog-receivables-analysis.jpg" alt="" fill sizes="120px" /></span> forward. Keep authority clear.</h1>
-        <p className="lede">Six focused service lanes help finance teams prepare records, expose exceptions, coordinate approved follow up, and keep evidence ready for the person who owns the decision.</p>
-        <div className="hero-actions"><Link className="button primary" href="/contact-us">Scope a support lane</Link><a className="quiet-link" href="#service-directory">Compare all services</a></div>
+        <p className="lede">Focused service lanes help finance teams prepare records, expose exceptions, coordinate approved follow up, and keep evidence ready for the person who owns the decision.</p>
+        <div className="hero-actions"><Link className="button primary" href="/contact-us">Scope a support lane</Link><a className="quiet-link" href="#service-directory">Compare the service directory</a></div>
         <div className="service-system" aria-label="How the service system works">
           <span><b>Input</b> Approved sources</span><span><b>Work</b> Prepare and coordinate</span><span><b>Stop</b> Route exceptions</span><span><b>Decision</b> Finance owner approves</span>
         </div>
@@ -52,6 +53,23 @@ export default function ServicesPage() {
             <span className="ar-ledger-photo"><Image src={`/service-studio/${service.slug}-hero.webp`} alt="" fill sizes="(max-width: 600px) 100px, 200px" /></span>
           </Link>
         </li>)}</ul>
+      </section>)}
+    </section>
+
+    <section className="ar-ledger" id="specialty-directory" aria-labelledby="ar-specialty-title">
+      <header><h2 id="ar-specialty-title">Specialist receivables support</h2>
+        <nav aria-label="Receivables categories">
+          {receivablesCategories.map(({ id, label }) => <a key={id} href={`#ar-${id}`}>{label}</a>)}
+        </nav>
+      </header>
+      {receivablesCategories.map(({ id, label }) => <section key={id} id={`ar-${id}`} aria-labelledby={`ar-${id}-title`}>
+        <header><h3 id={`ar-${id}-title`}>{label}</h3></header>
+        <ul>{Object.entries(receivablesOfferings).filter(([, offering]) => offering.category === id).map(([slug, offering]) => (
+          <li key={slug}><Link className="ar-ledger-entry" href={`/services/${slug}`}>
+            <span><strong>{offering.title}</strong><span>{offering.deliverable}</span></span>
+            <span className="ar-ledger-photo"><Image src={offering.image} alt="" fill sizes="(max-width: 600px) 100px, 200px" /></span>
+          </Link></li>
+        ))}</ul>
       </section>)}
     </section>
 
