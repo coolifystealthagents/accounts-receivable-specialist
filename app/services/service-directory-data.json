@@ -1,0 +1,197 @@
+[
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/a-r-process-automation-by-accountants",
+        "title": "Professional A/R Automation and Process Support",
+        "image": "/service-offerings/a-r-process-automation-by-accountants.jpg"
+      },
+      {
+        "path": "/services/outsourced-unapplied-cash-cleanup-services",
+        "title": "Unapplied Cash Cleanup and Cash Application Support",
+        "image": "/service-offerings/outsourced-unapplied-cash-cleanup-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/aging-report-preparation",
+        "title": "Accounts receivable aging and reporting",
+        "image": "/service-studio/aging-report-preparation-hero.webp"
+      },
+      {
+        "path": "/services/ar-invoice-batching-and-scheduling",
+        "title": "AR Invoice Batching and Scheduling Support Services",
+        "image": "/service-offerings/ar-invoice-batching-and-scheduling.jpg"
+      },
+      {
+        "path": "/services/cash-application-support",
+        "title": "Cash application and payment posting support",
+        "image": "/service-studio/cash-application-support-hero.webp"
+      },
+      {
+        "path": "/services/chargeback-management",
+        "title": "Chargeback and Billing Dispute Handling",
+        "image": "/service-offerings/chargeback-management.jpg"
+      },
+      {
+        "path": "/services/outsourced-debt-collection-agency-liaison-services",
+        "title": "Collections Agency Liaison and Placement Tracking Services",
+        "image": "/service-offerings/outsourced-debt-collection-agency-liaison-services.jpg"
+      },
+      {
+        "path": "/services/outsourced-collections-call-support-services",
+        "title": "Collections Call Support and Follow-Up Coordination",
+        "image": "/service-offerings/outsourced-collections-call-support-services.jpg"
+      },
+      {
+        "path": "/services/legal-action-collections",
+        "title": "Collections escalation and counsel coordination",
+        "image": "/service-studio/dispute-documentation.webp"
+      },
+      {
+        "path": "/services/commercial-debt-collection",
+        "title": "Commercial collections coordination",
+        "image": "/service-studio/cash-application-support.webp"
+      },
+      {
+        "path": "/services/contingency-debt-collection",
+        "title": "Contingency collections placement support",
+        "image": "/service-studio/aging-report-preparation.webp"
+      },
+      {
+        "path": "/services/ar-reconciliations-support",
+        "title": "Customer Account Reconciliation and Month-End AR Support",
+        "image": "/service-offerings/ar-reconciliations-support.jpg"
+      },
+      {
+        "path": "/services/customer-refund-processing-service",
+        "title": "Customer Refund Processing",
+        "image": "/service-offerings/customer-refund-processing-service.jpg"
+      },
+      {
+        "path": "/services/international-collections-agency",
+        "title": "International Collections Coordination",
+        "image": "/service-offerings/international-collections-agency.jpg"
+      },
+      {
+        "path": "/services/invoice-preparation",
+        "title": "Invoice preparation and billing support",
+        "image": "/service-studio/invoice-preparation-hero.webp"
+      },
+      {
+        "path": "/services/invoice-printing-and-mailing-outsourcing",
+        "title": "Invoice Printing and Mailing Outsourcing",
+        "image": "/service-studio/collections-coordination.webp"
+      },
+      {
+        "path": "/services/journal-entry-processing",
+        "title": "Journal Entry and Invoice Entry Processing",
+        "image": "/service-offerings/journal-entry-processing.jpg"
+      },
+      {
+        "path": "/services/collections-coordination",
+        "title": "Outsourced collections coordination",
+        "image": "/service-studio/collections-coordination-hero.webp"
+      },
+      {
+        "path": "/services/payment-plan-administration-service",
+        "title": "Payment Plan Administration",
+        "image": "/service-offerings/payment-plan-administration-service.jpg"
+      },
+      {
+        "path": "/services/payment-reconciliation",
+        "title": "Payment Processing and Cash Reconciliation Services",
+        "image": "/images/specialist-support-workflow.jpg"
+      },
+      {
+        "path": "/services/dispute-documentation",
+        "title": "Receivables dispute documentation",
+        "image": "/service-studio/dispute-documentation-hero.webp"
+      },
+      {
+        "path": "/services/reconciliation-reporting-and-compliance",
+        "title": "Reconciliation Reporting and Compliance Support",
+        "image": "/service-studio/customer-account-maintenance.webp"
+      },
+      {
+        "path": "/services/outsourced-sales-tax-exemption-certificate-tracking",
+        "title": "Sales Tax Exemption Certificate Tracking",
+        "image": "/service-offerings/outsourced-sales-tax-exemption-certificate-tracking.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/outsourced-ar-system-data-entry-services",
+        "title": "AR System Data Entry and Posting Support",
+        "image": "/service-offerings/outsourced-ar-system-data-entry-services.jpg"
+      },
+      {
+        "path": "/services/credit-bureau-reporting",
+        "title": "Credit bureau reporting administration",
+        "image": "/service-offerings/credit-bureau-reporting.jpg"
+      },
+      {
+        "path": "/services/monthly-ar-reporting-service",
+        "title": "Monthly AR Performance Reports & Executive Summaries",
+        "image": "/service-offerings/monthly-ar-reporting-service.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/credit-management-outsourcing",
+        "title": "Credit Management for Growing Businesses",
+        "image": "/service-offerings/credit-management-outsourcing.jpg"
+      },
+      {
+        "path": "/services/customer-account-discrepancy-resolution",
+        "title": "Discrepancy Detection and Error Resolution",
+        "image": "/service-offerings/customer-account-discrepancy-resolution.jpg"
+      },
+      {
+        "path": "/services/outsourced-remittance-advice-processing-services",
+        "title": "Remittance Advice Processing & Matching Support",
+        "image": "/service-offerings/outsourced-remittance-advice-processing-services.jpg"
+      },
+      {
+        "path": "/services/revenue-leakage-recovery",
+        "title": "Revenue Leakage Detection and Recovery",
+        "image": "/service-studio/invoice-preparation.webp"
+      },
+      {
+        "path": "/services/outsourced-short-pay-and-deduction-management-services",
+        "title": "Short-Pay and Deduction Management Support",
+        "image": "/service-offerings/outsourced-short-pay-and-deduction-management-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/customer-account-maintenance",
+        "title": "Customer account maintenance",
+        "image": "/service-studio/customer-account-maintenance-hero.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/outsourced-ar-clerk-staffing-agency",
+        "title": "Remote AR Clerk Staffing and Candidate Vetting",
+        "image": "/service-offerings/outsourced-ar-clerk-staffing-agency.jpg"
+      }
+    ]
+  }
+]

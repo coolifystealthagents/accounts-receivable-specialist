@@ -47,7 +47,7 @@ export function ReceivablesOfferingPage({ service }: { service: ReceivablesOffer
             <h3>Decision owner</h3>
             <p>{service.owner}</p>
           </section>
-          <section className="detail-section ar-faq" id="questions">
+          <ScopeExample id={service.editorial?.heading ?? service.title}/><section className="detail-section ar-faq" id="questions">
             <h2>Questions before onboarding</h2>
             <details><summary>What evidence should be visible at handoff?</summary><p>{service.deliverable}</p></details>
             <details><summary>Who approves exceptions and changes?</summary><p>{service.owner}</p></details>
@@ -63,3 +63,4 @@ export function ReceivablesOfferingPage({ service }: { service: ReceivablesOffer
     </main>
   );
 }
+import ScopeExample from "../ScopeExample";

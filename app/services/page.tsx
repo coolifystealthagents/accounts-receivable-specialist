@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { receivablesCategories, receivablesOfferings } from '@/lib/receivables-offerings';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -41,37 +43,9 @@ export default function ServicesPage() {
         <Image src="/brand-studio/services.webp" alt="Jade dividers and account records in daylight" width={1344} height={768} priority sizes="(max-width: 760px) 100vw, 100vw" />
       </figure>
     </header>
-    <section className="ar-ledger" id="service-directory" aria-labelledby="ar-directory-title">
-      <header><h2 id="ar-directory-title">Receivables support by workflow</h2>
-        <nav aria-label="Service categories">{serviceGroups.map((group) => <a href={`#${group.id}`} key={group.id}>{group.title}</a>)}</nav>
-      </header>
-      {serviceGroups.map((group) => <section id={group.id} key={group.id} aria-labelledby={`${group.id}-title`}>
-        <header><h3 id={`${group.id}-title`}>{group.title}</h3><p>{group.summary}</p></header>
-        <ul>{site.services.filter(({ slug }) => group.slugs.includes(slug)).map((service) => <li key={service.slug}>
-          <Link href={`/services/${service.slug}`} className="ar-ledger-entry">
-            <span><strong>{service.name}</strong><span>{service.short}</span></span>
-            <span className="ar-ledger-photo"><Image src={`/service-studio/${service.slug}-hero.webp`} alt="" fill sizes="(max-width: 600px) 100px, 200px" /></span>
-          </Link>
-        </li>)}</ul>
-      </section>)}
-    </section>
+    <UnifiedServicesDirectory/>
 
-    <section className="ar-ledger" id="specialty-directory" aria-labelledby="ar-specialty-title">
-      <header><h2 id="ar-specialty-title">Specialist receivables support</h2>
-        <nav aria-label="Receivables categories">
-          {receivablesCategories.map(({ id, label }) => <a key={id} href={`#ar-${id}`}>{label}</a>)}
-        </nav>
-      </header>
-      {receivablesCategories.map(({ id, label }) => <section key={id} id={`ar-${id}`} aria-labelledby={`ar-${id}-title`}>
-        <header><h3 id={`ar-${id}-title`}>{label}</h3></header>
-        <ul>{Object.entries(receivablesOfferings).filter(([, offering]) => offering.category === id).map(([slug, offering]) => (
-          <li key={slug}><Link className="ar-ledger-entry" href={`/services/${slug}`}>
-            <span><strong>{offering.title}</strong><span>{offering.deliverable}</span></span>
-            <span className="ar-ledger-photo"><Image src={offering.image} alt="" fill sizes="(max-width: 600px) 100px, 200px" /></span>
-          </Link></li>
-        ))}</ul>
-      </section>)}
-    </section>
+    <></>
 
     <section className="operating-guidance">
       <div><p className="eyebrow">A customer payment example</p><h2>The customer paid. Why is the invoice still open?</h2><p>A customer sends one deposit for two invoices. The remittance names both, but the deposit falls short by a bank fee.</p></div>
