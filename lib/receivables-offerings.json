@@ -11,7 +11,39 @@
     "deliverable": "A deduction ledger showing reason, evidence, uncovered amount, next owner and aging.",
     "owner": "Finance decides whether to accept, dispute or write off a deduction.",
     "image": "/service-offerings/outsourced-short-pay-and-deduction-management-services.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Start with invoice lines, remittance references, deduction codes and the documentation needed for each claim type. Record the disputed portion separately from cash received.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Track what balance the customer actually paid and what amount they dispute or withhold. That separation helps the reviewer distinguish a cash application question from a pricing, fulfillment or documentation decision."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Return deduction age, evidence, open value and next decision in one ledger. Preserve the approved settlement or write-off alongside the original reason code.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A retailer deducts a shortage even though shipping records show a split delivery. Attach both shipment references and wait for the designated owner to confirm the claim response.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-unapplied-cash-cleanup-services": {
     "category": "posting",
@@ -25,7 +57,39 @@
     "deliverable": "A register of unapplied balances, remittance matches, missing references and proposed applications.",
     "owner": "The controller or authorized posting owner approves the allocation and any adjustment.",
     "image": "/service-offerings/outsourced-unapplied-cash-cleanup-services.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Export open receipts with payer, currency, date and bank reference. Prioritize cases with a remittance document and group remaining receipts by missing evidence.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Review the totals and the number of accepted records independently. A correctly balanced batch can still contain a misassigned account, a duplicate reference or an exception that needs a correction."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Tie the original suspense balance to proposed matches and still-unresolved receipts. Keep receipts assigned to the proper entity and document reviewer approval before posting.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "One deposit combines payments for two accounts under the same parent. Request the allocation from an authorized contact before suggesting a cross-account application.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "ar-reconciliations-support": {
     "category": "close",
@@ -39,7 +103,39 @@
     "deliverable": "A customer reconciliation bridge with timing items, credits and unresolved differences.",
     "owner": "The close owner approves corrections and signs off on the reconciliation.",
     "image": "/service-offerings/ar-reconciliations-support.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Choose the period and entity, then collect the aged receivables report, cash applications, credits and ledger control balance as of the same cutoff.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Record the as-of dates for subledger and general-ledger reports. A supporting view generated later can help explain a timing item when its date is retained beside the period-end snapshot."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Produce a bridge between the balances with evidence for each difference. Include unresolved cases and the accounting owner who decides whether to adjust or carry them forward.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A credit appears in the subledger after the general ledger is closed. Keep it in the timing category and record the posting dates before suggesting a correction.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-collections-call-support-services": {
     "category": "collections",
@@ -53,7 +149,39 @@
     "deliverable": "An outreach log with approved cadence, disposition, promise reference and escalation notes.",
     "owner": "The collections lead approves all material communications and policy exceptions.",
     "image": "/service-offerings/outsourced-collections-call-support-services.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Provide validated account balances, contact history, approved wording and an escalation matrix. Separate business contacts, disputed accounts and callbacks already scheduled.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "The call log should show disposition, evidence, promised follow-up and next owner. Use the client's approved contact rules and send complaints to the designated team.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A caller says the invoice has been paid and provides a transfer reference. Record the reference and route for verification before adding another follow-up.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "payment-plan-administration-service": {
     "category": "collections",
@@ -67,7 +195,39 @@
     "deliverable": "An installment tracker with schedule, verified posting, exception status and reconciliation notes.",
     "owner": "The authorized owner approves changes to payment plan terms and payment methods.",
     "image": "/service-offerings/payment-plan-administration-service.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Use the approved plan schedule, payment dates and agreed amounts. Set how receipts are matched and identify which status changes need a reviewer.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Return a dated installment history and upcoming actions. The authorized account owner handles terms, exceptions, communications and any revised agreement.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A partial payment arrives just before the next installment. Record the actual receipt and flag the difference for the plan owner instead of changing the agreed schedule.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-debt-collection-agency-liaison-services": {
     "category": "collections",
@@ -81,7 +241,39 @@
     "deliverable": "A placement log with approved documents, acknowledgment, status and open retrieval requests.",
     "owner": "The creditor chooses the agency and the authorized agency controls collection activity.",
     "image": "/service-offerings/outsourced-debt-collection-agency-liaison-services.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Build a referral packet from invoice copies, aging, correspondence and dispute records cleared for the assigned agency. Record the transfer date and communication owner.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Maintain a register covering referrals, acknowledgments, direct payments and disputes. The creditor and authorized provider decide collection strategy and restrictions.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "An account referred last week shows a newly confirmed direct payment. Send the approved status update and reconcile the agency record with the internal balance.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-ar-system-data-entry-services": {
     "category": "posting",
@@ -95,7 +287,39 @@
     "deliverable": "A batch control sheet with count, source totals, exceptions, corrections and review status.",
     "owner": "The posting owner approves entry corrections and any manual accounting treatment.",
     "image": "/service-offerings/outsourced-ar-system-data-entry-services.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Start with approved source documents and system-specific required fields. Record source IDs, entity codes and batch dates so duplicate entries can be reconciled.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Review the totals and the number of accepted records independently. A correctly balanced batch can still contain a misassigned account, a duplicate reference or an exception that needs a correction."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Deliver an entry register, rejection list and comparison totals. Keep corrections tied to the original document and route accounting interpretations to the reviewer.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "An imported row uses a customer name shared by two subsidiaries. Hold the row and obtain the matching account identifier before entry.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "credit-management-outsourcing": {
     "category": "controls",
@@ -109,7 +333,39 @@
     "deliverable": "A credit review packet with requested terms, approved references, unresolved items and review history.",
     "owner": "The credit manager sets limits and terms. Support prepares the record for that review.",
     "image": "/service-offerings/credit-management-outsourcing.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Collect approved onboarding fields, existing account terms and the current credit-review checklist. Separate outstanding documentation from changes that require authority.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Keep account-level identifiers in the approved systems and share the review status at the appropriate access level. Draw an explicit distinction between administrative preparation, reviewer approval and an external submission."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "A reviewer receives a versioned packet, missing inputs and the documented decision. The company's credit team owns approval and account terms.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "An account requests a higher limit while an unresolved balance is disputed. Compile both facts into the review file and route the requested change to the credit owner.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "a-r-process-automation-by-accountants": {
     "category": "controls",
@@ -123,7 +379,39 @@
     "deliverable": "A process map, exception test evidence and a rollout checklist with open dependencies.",
     "owner": "The client’s owner approves automation rules, access and launch. No collection result is assumed.",
     "image": "/service-offerings/a-r-process-automation-by-accountants.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Document the manual workflow with source fields, rule order, validation outcomes and examples of inputs that required human judgment. Define the test cases before rollout.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Keep account-level identifiers in the approved systems and share the review status at the appropriate access level. Draw an explicit distinction between administrative preparation, reviewer approval and an external submission."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Return sample-run results, exceptions and a recovery procedure. Finance approves accounting rules while the system owner signs off on release and access.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "An invoice reprocessing rule encounters a credit memo with the same document reference. Confirm how the reference should be scoped before enabling automated application.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "chargeback-management": {
     "category": "deductions",
@@ -137,7 +425,39 @@
     "deliverable": "A dispute register with case deadlines, source files, evidence gaps and decision status.",
     "owner": "The merchant owner decides how to respond and approves submissions.",
     "image": "/service-offerings/chargeback-management.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Open the case using transaction reference, reason, case deadline and record of order or service fulfillment. Collect only evidence appropriate to the submitted reason.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Track what balance the customer actually paid and what amount they dispute or withhold. That separation helps the reviewer distinguish a cash application question from a pricing, fulfillment or documentation decision."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Maintain a deadline register and an evidence index for each case. The designated dispute owner approves the response and any commercial concession.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "Delivery is documented, but the case concerns a cancellation request. Add the cancellation timeline and policy acknowledgment for the authorized reviewer instead of submitting delivery evidence alone.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-remittance-advice-processing-services": {
     "category": "posting",
@@ -151,7 +471,39 @@
     "deliverable": "A remittance-to-invoice log with matching evidence, unapplied exceptions and assigned follow-up.",
     "owner": "The finance owner approves changes to customer allocation and ledger treatment.",
     "image": "/service-offerings/outsourced-remittance-advice-processing-services.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Capture payer, currency, payment references and per-invoice amounts from remittance notices. Distinguish missing advice, duplicate copies and unreadable detail.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Review the totals and the number of accepted records independently. A correctly balanced batch can still contain a misassigned account, a duplicate reference or an exception that needs a correction."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Give accounting the proposed allocation and remaining unapplied amount. The combined application total should tie to the receipt and preserve the source notice.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A remittance references a consolidated deposit but omits one invoice suffix. Hold the uncertain allocation and request confirmation while retaining the supported matches.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "customer-account-discrepancy-resolution": {
     "category": "deductions",
@@ -165,7 +517,39 @@
     "deliverable": "A discrepancy case record with affected transactions, supporting documents and approved resolution.",
     "owner": "Finance decides which records are corrected and authorizes any customer-facing notice.",
     "image": "/service-offerings/customer-account-discrepancy-resolution.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Set an as-of date and compare invoice, receipt, credit and correspondence records at account level. Log each discrepancy with its source and impacted balance.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Track what balance the customer actually paid and what amount they dispute or withhold. That separation helps the reviewer distinguish a cash application question from a pricing, fulfillment or documentation decision."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Return a reconcilement record with documented facts, open balances and who can resolve each issue. Keep any proposed correction separate from the confirmed account view.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A customer has a credit acknowledgment from a prior month that never appears in the aging. Locate the authorized credit record and route the missing posting for review.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "customer-refund-processing-service": {
     "category": "posting",
@@ -179,7 +563,39 @@
     "deliverable": "A refund case log with eligibility evidence, approval status, transaction references and aging.",
     "owner": "Authorized finance staff approve and release refunds and decide exceptions.",
     "image": "/service-offerings/customer-refund-processing-service.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Record the original payment, approved reason, amount, and whether prior tender or refunds affect the available balance. Use established identity and payment verification steps.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Review the totals and the number of accepted records independently. A correctly balanced batch can still contain a misassigned account, a duplicate reference or an exception that needs a correction."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Tie the refund record to the original transaction, approval and status in the payment system. The refund owner controls release and confirms any exception.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A customer requests a refund to a different destination after paying by card. Flag it for the authorized reviewer and continue only through the approved refund route.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-sales-tax-exemption-certificate-tracking": {
     "category": "controls",
@@ -193,7 +609,39 @@
     "deliverable": "A certificate register with status, date, missing information and validation disposition.",
     "owner": "The tax owner determines whether any sale qualifies and approves changes to billing treatment.",
     "image": "/service-offerings/outsourced-sales-tax-exemption-certificate-tracking.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Use the tax team's approved checklist to log certificate date, entity, common identifiers and any assigned review or renewal dates. Keep document access restricted.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Keep account-level identifiers in the approved systems and share the review status at the appropriate access level. Draw an explicit distinction between administrative preparation, reviewer approval and an external submission."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Provide a restricted register of received documents, gaps and items due for review. Tax owners determine applicability and acceptable documentation.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A customer sends a certificate under a parent company's name while the billed account uses a subsidiary. Capture the mismatch and ask the tax owner to confirm coverage.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "ar-invoice-batching-and-scheduling": {
     "category": "posting",
@@ -207,7 +655,39 @@
     "deliverable": "A billing calendar and batch check report with approval status and exceptions.",
     "owner": "The authorized billing owner approves changes to billing dates, terms and invoice release.",
     "image": "/service-offerings/ar-invoice-batching-and-scheduling.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Group approved invoice drafts by entity, scheduled date, customer delivery preference and batch identifier. Record incomplete cases before queues are locked.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Review the totals and the number of accepted records independently. A correctly balanced batch can still contain a misassigned account, a duplicate reference or an exception that needs a correction."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Give the invoice owner totals and counts before and after release. Include delivery failures, reruns and rejected drafts with their original identifiers.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "The billing address is corrected after a batch is assembled. Pause that invoice until the source is verified and keep original and revised batch counts aligned.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "outsourced-ar-clerk-staffing-agency": {
     "category": "controls",
@@ -221,7 +701,39 @@
     "deliverable": "A role brief, skills checklist and onboarding tasks matched to the approved workflows.",
     "owner": "The employer decides staffing selection, system access and supervision.",
     "image": "/service-offerings/outsourced-ar-clerk-staffing-agency.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "List recurring tasks, systems, operating hours and the review authority for entries, cash application and customer inquiries. Pick a representative work sample for onboarding.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Keep account-level identifiers in the approved systems and share the review status at the appropriate access level. Draw an explicit distinction between administrative preparation, reviewer approval and an external submission."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Leave a work queue with acceptance criteria, training examples and access roles. The account owner confirms what the clerk can prepare, post or send.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A new clerk recognizes a possible duplicate receipt but has only preparer access. Document how to flag the entry and which person approves the resolution.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "journal-entry-processing": {
     "category": "close",
@@ -284,7 +796,39 @@
     "deliverable": "A review register identifying status, evidence, missing approvals and unresolved disputes.",
     "owner": "The authorized reporting and compliance owners determine eligibility, accuracy obligations and any transmission.",
     "image": "/service-offerings/credit-bureau-reporting.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Start with the reporting owner's approved file layout, record inclusion rules and validation process. Record source dates and any exclusions without exposing sensitive identifiers in shared notes.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Keep account-level identifiers in the approved systems and share the review status at the appropriate access level. Draw an explicit distinction between administrative preparation, reviewer approval and an external submission."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Provide validation exceptions, an approval trail and the accepted file version. The authorized team determines participation, reporting treatment and any correction.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A record disagrees with the internal account status after a dispute was raised. Keep it in review and ask the authorized reporting team how to handle the record.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "monthly-ar-reporting-service": {
     "category": "close",
@@ -298,7 +842,39 @@
     "deliverable": "A dated management packet with status definitions, key movements, risk accounts and source references.",
     "owner": "The controller sets metrics, approves commentary and decides which actions to take.",
     "image": "/service-offerings/monthly-ar-reporting-service.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Agree on an as-of date, aging buckets, entities, and the source of adjustments. Tie a fixed report snapshot to cash, credits and unpaid balances.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Record the as-of dates for subledger and general-ledger reports. A supporting view generated later can help explain a timing item when its date is retained beside the period-end snapshot."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Provide aging and movement summaries, open deductions and reproducible source references. Finance reviews classifications and chooses follow-up priorities.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "Receivables rise because recent invoices were issued near cutoff while an old dispute is unchanged. Show current volume and aged risk as separate movements.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "international-collections-agency": {
     "category": "collections",
@@ -312,7 +888,39 @@
     "deliverable": "An account follow-up log with market, currency, owner, contact window and dispute status.",
     "owner": "Your authorized team or local provider chooses contact policy and handles legal questions.",
     "image": "/service-offerings/international-collections-agency.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Identify billing entities, contract currency, approved contact channels and assigned local or agency reviewers. Distinguish jurisdiction-specific decisions from account administration.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Give the authorized provider a dated case pack with balance evidence, payment history and questions. The creditor and qualified provider own legal or jurisdictional decisions.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A remittance arrives in a different currency from the invoice. Record the original amounts and seek authorized guidance on application and foreign exchange differences.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "commercial-debt-collection": {
     "category": "collections",
@@ -326,7 +934,39 @@
     "deliverable": "A B2B receivables case file with contact history, dispute notes and placement status.",
     "owner": "The authorized collector controls customer demands, fee terms and settlement decisions.",
     "image": "/service-studio/cash-application-support.webp",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Compile business invoice references, purchase documentation, aging and the latest customer communications. Separate disputed balances, confirmed receipts and active promises.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Provide an up-to-date account chronology and evidence packet. The creditor or authorized provider chooses communication and resolution actions.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A customer's controller acknowledges one invoice but disputes a second tied to another delivery. Preserve both positions and route the contested portion for review.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "contingency-debt-collection": {
     "category": "collections",
@@ -340,7 +980,39 @@
     "deliverable": "A placement and remittance record with balance evidence, status and the approved agreement reference.",
     "owner": "The authorized provider and client approve commercial terms. Fee percentages and recovery outcomes vary by agreement.",
     "image": "/service-studio/aging-report-preparation.webp",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Use the signed agreement and the creditor's case-entry criteria to identify eligible referrals. Record placement dates, original balances and how direct receipts are reported.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Return a placement and payment register with unresolved balance questions. The parties' approved terms govern fees, eligibility and collections actions.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "The customer pays the creditor after a referral is opened. Reconcile the receipt to the agency account and have the contract owner review any associated fees.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "invoice-printing-and-mailing-outsourcing": {
     "category": "posting",
@@ -354,7 +1026,39 @@
     "deliverable": "A production batch record with approved recipients, delivery method, exceptions and dispatch confirmation.",
     "owner": "The billing owner approves what leaves the organization and the correct mailing details.",
     "image": "/service-studio/collections-coordination.webp",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Confirm final PDF versions, mailing addresses, enclosure rules and expected batch counts. Assign a safe method for transferring files permitted for print.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Review the totals and the number of accepted records independently. A correctly balanced batch can still contain a misassigned account, a duplicate reference or an exception that needs a correction."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Provide batch control totals, dispatch details and returned-mail status. Keep the delivery artifact traceable to the approved invoice version.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "An invoice from a batch returns undelivered after the customer's address changes. Link the return to the original item and route the new address for validation before resending.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "legal-action-collections": {
     "category": "collections",
@@ -368,7 +1072,39 @@
     "deliverable": "A litigation referral packet and status tracker with a restricted evidence index.",
     "owner": "The creditor and its attorneys decide whether to pursue legal action and control deadlines, advice and cost terms.",
     "image": "/service-studio/dispute-documentation.webp",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Assemble an authorized referral chronology with amounts, invoices, notices, payments and disputes. Keep originals and record which documents were provided to counsel.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Use the creditor's approved communication workflow and preserve previous dispositions before follow-up. A disputed amount, a new payment or an unresolved identity question should have separate routing and an explicit owner."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Maintain the restricted referral index and latest open questions. Licensed counsel and the creditor control legal strategy, filings and communication.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A payment clears while counsel is reviewing the referral. Update the balance evidence and flag the change to the named attorney without making a procedural decision.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "revenue-leakage-recovery": {
     "category": "deductions",
@@ -382,7 +1118,39 @@
     "deliverable": "An exception register with the suspected source, amount evidence, owner and approved corrective action.",
     "owner": "Finance approves recovery actions, credits or adjustments. Report suspected differences separately from verified outcomes.",
     "image": "/service-studio/invoice-preparation.webp",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Compare agreed prices or fees, documented delivery and actual billing by transaction. Distinguish missed charges from approved discounts, credits or contractual exceptions.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Track what balance the customer actually paid and what amount they dispute or withhold. That separation helps the reviewer distinguish a cash application question from a pricing, fulfillment or documentation decision."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Deliver a reconciled list of potential gaps with supporting records and approved dispositions. Finance decides whether an adjustment should be billed or recorded.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A shipment has a permitted surcharge in one account agreement and an exclusion in another. Attach the applicable version and ask the commercial owner to verify eligibility.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "reconciliation-reporting-and-compliance": {
     "category": "close",
@@ -396,7 +1164,39 @@
     "deliverable": "A reconciliation evidence pack with source index, outstanding checks and sign-off history.",
     "owner": "The process and compliance owners approve procedures and determine whether controls satisfy their obligations.",
     "image": "/service-studio/customer-account-maintenance.webp",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree on the opening evidence",
+          "paragraphs": [
+            "Agree on the reporting period, approval roles, required control checks and retention process. Use original receipt and ledger references to build the reconciliation trail.",
+            "Fix the effective date and legal entity before comparing balances. Identify which system owns the payment record, which document confirms the customer instruction and which ledger extract the reviewer uses. Use source transaction IDs for working matches so an account name or abbreviated reference cannot accidentally move activity between customers.",
+            "Record the as-of dates for subledger and general-ledger reports. A supporting view generated later can help explain a timing item when its date is retained beside the period-end snapshot."
+          ]
+        },
+        {
+          "heading": "Define a review-ready handoff",
+          "paragraphs": [
+            "Return tied balances, unresolved differences and sign-off history. Authorized finance or compliance owners determine whether evidence satisfies the client's requirements.",
+            "Provide the reviewer with the starting total, approved movements and open items that reconcile back to it. Include the amount, date and underlying evidence for a proposed adjustment. An assigned owner should be able to see which record is confirmed, what remains uncertain and where to find the authorization to act."
+          ]
+        },
+        {
+          "heading": "Handle a realistic account exception",
+          "paragraphs": [
+            "A reviewer finds an adjustment in the summary with no evidence attachment. Put the adjustment in the exception register and ask the assigned preparer for the source.",
+            "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How should unresolved cases carry into the next period?",
+          "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        }
+      ]
+    }
   },
   "payment-reconciliation": {
     "category": "close",
