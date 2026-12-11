@@ -8,7 +8,7 @@ export function ReceivablesOfferingPage({ service }: { service: ReceivablesOffer
       <header className="service-hero">
         <div>
           <Link href="/services#service-directory">All receivables services</Link>
-          <h1>{service.title}</h1>
+          <h1>{service.editorial?.heading ?? service.title}</h1>
           <p className="lede">{service.deliverable}</p>
           <Link className="button primary" href="/contact-us">Discuss this workflow</Link>
         </div>

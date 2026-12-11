@@ -226,7 +226,8 @@
           "question": "How should unresolved cases carry into the next period?",
           "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
         }
-      ]
+      ],
+      "heading": "Payment Plan Administration"
     }
   },
   "outsourced-debt-collection-agency-liaison-services": {
@@ -594,7 +595,8 @@
           "question": "How should unresolved cases carry into the next period?",
           "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
         }
-      ]
+      ],
+      "heading": "Customer Refund Processing"
     }
   },
   "outsourced-sales-tax-exemption-certificate-tracking": {
@@ -640,7 +642,8 @@
           "question": "How should unresolved cases carry into the next period?",
           "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
         }
-      ]
+      ],
+      "heading": "Sales Tax Exemption Certificate Tracking"
     }
   },
   "ar-invoice-batching-and-scheduling": {
@@ -919,7 +922,8 @@
           "question": "How should unresolved cases carry into the next period?",
           "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
         }
-      ]
+      ],
+      "heading": "International Collections Coordination"
     }
   },
   "commercial-debt-collection": {
