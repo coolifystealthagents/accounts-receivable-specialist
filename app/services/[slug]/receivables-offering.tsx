@@ -24,10 +24,22 @@ export function ReceivablesOfferingPage({ service }: { service: ReceivablesOffer
           <section className="detail-section" id="scope">
             <h2>Work in the starting scope</h2>
             <ol className="workflow-list">{service.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
+            {service.editorial?.sections.slice(0, 2).map((section) => (
+              <div key={section.heading}>
+                <h3>{section.heading}</h3>
+                {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              </div>
+            ))}
           </section>
           <section className="detail-section service-outcome" id="working-example">
             <h2>How an exception reaches the right reviewer</h2>
             <p>{service.example}</p>
+            {service.editorial?.sections.slice(2).map((section) => (
+              <div key={section.heading}>
+                <h3>{section.heading}</h3>
+                {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              </div>
+            ))}
           </section>
           <section className="detail-section ar-handoff" id="owner">
             <h2>What your team can review</h2>
@@ -39,6 +51,9 @@ export function ReceivablesOfferingPage({ service }: { service: ReceivablesOffer
             <h2>Questions before onboarding</h2>
             <details><summary>What evidence should be visible at handoff?</summary><p>{service.deliverable}</p></details>
             <details><summary>Who approves exceptions and changes?</summary><p>{service.owner}</p></details>
+            {service.editorial?.questions.map(({ question, answer }) => (
+              <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+            ))}
           </section>
         </article>
       </div>

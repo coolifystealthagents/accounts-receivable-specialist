@@ -235,7 +235,42 @@
     "deliverable": "A draft posting packet with source documents, affected accounts and review status.",
     "owner": "Qualified accounting staff determine the entry and authorize final posting.",
     "image": "/service-offerings/journal-entry-processing.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Prepare a journal batch from approved source records",
+          "paragraphs": [
+            "Start with one entry type and one accounting period. Ask the finance owner for the permitted journal categories, required fields, and supporting records. A recurring receivables reclassification might start with an approved adjustment request, while a batch from invoice records requires the invoice identifiers and the tie-out to the system export.",
+            "Record the entity, effective date, ledger account, cost dimensions, currency, and explanation for each entry. Use the controller’s account map, document the source next to each line, and flag differences between the requested treatment and the approved template. Keep draft, submitted, rejected, approved, and posted states distinct."
+          ]
+        },
+        {
+          "heading": "Validate the batch before it goes to accounting",
+          "paragraphs": [
+            "Compare debits and credits by entity and currency, tie supporting totals to the source export, and check posting periods. Identify a repeat by reference, amount, and date when the source system shows multiple versions. Give the reviewer a batch identifier and explain whether a prior version was withdrawn.",
+            "If the system rejects a line, record the error and source field and hand it to the owner with the relevant evidence. Before resubmission, reconcile the application’s posted and rejected lines so a partial import cannot cause a duplicate."
+          ]
+        },
+        {
+          "heading": "Example of a draft that needs a period decision",
+          "paragraphs": [
+            "An invoice posting extract arrives after cutoff and contains a correction the reviewer asked for during the prior period. The preparer isolates the corrected line, preserves its source invoice number, and compares it with the prior batch. The controller receives a draft showing the prior period, the proposed current-period treatment for review, and the source’s effective date.",
+            "The completed package can include a draft batch, invoice-to-journal trail, rejected-line log, and posting confirmation. A reviewed report ties the approved entries to the ledger so another person can trace which records were entered and which are still waiting."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the specialist post journals directly?",
+          "answer": "The client defines any posting permission. A finance reviewer retains approval over account selection, corrections, reversal treatment, and release of the batch."
+        },
+        {
+          "question": "What happens if the import posts only part of the batch?",
+          "answer": "Compare posted line identifiers against the submitted file and preserve the rejection report. Rebuild only the unresolved lines after the authorized reviewer checks the reconciliation."
+        }
+      ]
+    }
   },
   "credit-bureau-reporting": {
     "category": "controls",
@@ -375,6 +410,41 @@
     "deliverable": "A channel reconciliation view with settled, unmatched, duplicate and unresolved transactions.",
     "owner": "The authorized finance team determines settlement treatment, approves corrections and controls payment platforms.",
     "image": "/images/specialist-support-workflow.jpg",
-    "alt": "Finance team preparing receivables records"
+    "alt": "Finance team preparing receivables records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Choose the channels and cutoff for the first queue",
+          "paragraphs": [
+            "A payment can appear in a bank export, a processor settlement, and a receivables ledger at different times. Those records answer different questions. Start by agreeing which channel and entity are included, which date defines the review window, and which record confirms receipt, settlement, and application.",
+            "Use customer and invoice references, payment IDs, currency, gross amount, fees, and net deposit where supplied. Keep the source records linked and explain any missing identifiers. Confirm with the cash application owner how to treat partial payments, consolidated remittances, credits, and amounts arrived without clear instructions."
+          ]
+        },
+        {
+          "heading": "Match the movement in stages",
+          "paragraphs": [
+            "First trace the channel transaction to the settlement or deposit. Then compare the remittance to the invoice and accounting entry. If a payment covers multiple invoices, retain the proposed split and any unapplied remainder. Keep fee differences, settlement delays, duplicates, short payments, and unapplied cash in separate categories.",
+            "The review queue shows which stage failed, where the supporting record lives, and who can resolve it. Refresh the status of aged items without dropping them from the prior period’s decision history. Confirm with Treasury if the bank movement is unclear and route invoice disputes to the receivables owner."
+          ]
+        },
+        {
+          "heading": "Example of a net processor deposit",
+          "paragraphs": [
+            "A settlement groups multiple customer payments and deducts a fee before deposit. The preparer ties the deposit to the settlement and the individual receipts to their remittances. One receipt has no invoice reference and remains unapplied while the specialist gathers the available customer evidence. The reviewer can approve supported matches and review the remaining item separately.",
+            "The handoff includes a settlement tie-out, matched invoice references, an open-items register, and owner follow-up dates. Reconcile totals at each stage so the reviewer can distinguish cash received from cash fully applied."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "How are payments that cross the cutoff reported?",
+          "answer": "Show the receipt, settlement, and ledger dates separately. Carry the transaction as an identified timing item until the applicable records agree or the finance owner directs another treatment."
+        },
+        {
+          "question": "Who can resolve a disputed or unallocated payment?",
+          "answer": "The designated finance owner decides allocation, write-offs, refunds, or dispute disposition. The specialist gathers payment and invoice evidence and keeps the decision and follow-up status visible."
+        }
+      ]
+    }
   }
 }

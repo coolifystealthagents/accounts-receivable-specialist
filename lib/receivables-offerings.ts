@@ -9,6 +9,10 @@ export type ReceivablesOffering = {
   owner: string;
   image: string;
   alt: string;
+  editorial?: {
+    sections: { heading: string; paragraphs: string[] }[];
+    questions: { question: string; answer: string }[];
+  };
 };
 
 export const receivablesOfferings: Record<string, ReceivablesOffering> = serviceData;
