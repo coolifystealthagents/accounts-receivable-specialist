@@ -6,7 +6,14 @@
       "The pack includes the open-item listing at the stated cutoff, a short note on material movements, and a queue of items needing review. The AR lead confirms the treatment of disputed balances and approves the version shared with stakeholders."
     ],
     "question": "How do you handle different report cutoffs?",
-    "answer": "State both cutoff dates and give the reviewer the transactions between them. Label the comparison as provisional until the dates are aligned."
+    "answer": "State both cutoff dates and give the reviewer the transactions between them. Label the comparison as provisional until the dates are aligned.",
+    "followThrough": {
+      "heading": "Show the effect of a disputed invoice on aging",
+      "paragraphs": [
+        "When an amount is flagged as disputed midweek, verify that the invoice remains in the aging total and identify how the team marks it for follow-up.",
+        "Give the AR lead both the dated balance and the dispute queue. Record any exclusion the owner approves in the report notes so two reviewers can reproduce the same figures."
+      ]
+    }
   },
   "cash-application-support": {
     "heading": "Keep a combined payment traceable to each invoice",
@@ -15,7 +22,14 @@
       "Send the allocation and supporting references in one review item. The cash application owner confirms which invoices receive the funds and how to treat any remaining amount. Capture the posted transaction reference when the owner confirms completion."
     ],
     "question": "What if several accounts could match?",
-    "answer": "Leave the receipt in the approved review queue and document the candidates for the reviewer. Ask for identifying remittance through the agreed contact route."
+    "answer": "Leave the receipt in the approved review queue and document the candidates for the reviewer. Ask for identifying remittance through the agreed contact route.",
+    "followThrough": {
+      "heading": "Record a receipt before identifying its final allocation",
+      "paragraphs": [
+        "A bank entry includes the payer name but lacks invoice references. Capture the receipt ID and date, then compare available remittance against candidate open invoices under the approved matching rules.",
+        "List the proposed allocations and the amount that remains unapplied. An authorized cash application reviewer confirms the posting, and the pending balance remains visible until assigned."
+      ]
+    }
   },
   "collections-coordination": {
     "heading": "Give a promise to pay a clear follow-up date",
@@ -24,7 +38,14 @@
       "At the next queue review, verify any reported receipt against the source your team uses. If Friday passes with the promise unconfirmed, follow the approved reminder cadence and send the AR owner a concise history of the open balance, prior contacts, and next action."
     ],
     "question": "Can the coordinator agree to a revised payment plan?",
-    "answer": "The coordinator records the request and gathers the details. The client’s authorized owner reviews the terms and approves any commitment."
+    "answer": "The coordinator records the request and gathers the details. The client’s authorized owner reviews the terms and approves any commitment.",
+    "followThrough": {
+      "heading": "Reconcile a receipt before the next scheduled reminder",
+      "paragraphs": [
+        "A payment posts after the follow-up queue is prepared. Confirm the invoice reference and settlement status with the authorized record owner before using the updated balance in an approved reminder.",
+        "Return the account history with the changed amount, applicable contact status and next action. Keep disputed invoices and unconfirmed remittance visible to the AR owner."
+      ]
+    }
   },
   "customer-account-maintenance": {
     "heading": "Keep billing contacts aligned across locations",
@@ -33,7 +54,14 @@
       "Give the account owner a field-by-field comparison, including currently valid billing and escalation contacts. After approval, confirm that the next invoice preview picks up the intended address. Record where changes were applied so a reviewer can retrace the rollout."
     ],
     "question": "What if the request conflicts with a contract record?",
-    "answer": "Send the conflicting entries and their source references to the account owner and leave the disputed fields pending a decision."
+    "answer": "Send the conflicting entries and their source references to the account owner and leave the disputed fields pending a decision.",
+    "followThrough": {
+      "heading": "Update a shared contact without losing site-level instructions",
+      "paragraphs": [
+        "A parent account adopts a central billing address while one location still requires local copies. Check the current account setup and confirm the exact scope and effective date with the account owner.",
+        "Give the reviewer a before-and-after field list. After approval, verify the next billing preview uses the appropriate contact for each location."
+      ]
+    }
   },
   "dispute-documentation": {
     "heading": "Separate the disputed line from the rest of the invoice",
@@ -42,7 +70,14 @@
       "The reviewer receives a case summary, dated correspondence, unresolved questions, and the next follow-up date. Keep later correspondence in the same record. The authorized AR owner confirms whether an adjustment is warranted and communicates the approved outcome."
     ],
     "question": "What if the customer raises a second issue later?",
-    "answer": "Create a separate review line with its own amount and owner, then link it to the same invoice and conversation history."
+    "answer": "Create a separate review line with its own amount and owner, then link it to the same invoice and conversation history.",
+    "followThrough": {
+      "heading": "Preserve evidence when the customer supplies a correction",
+      "paragraphs": [
+        "A customer sends a revised order reference after an invoice dispute is logged. Add the new evidence to the existing case and explain which earlier assumption it changes.",
+        "Return the original and updated references together with the disputed amount and outstanding question. The designated reviewer records the approved disposition and the next response owner."
+      ]
+    }
   },
   "invoice-preparation": {
     "heading": "Check a changed purchase order before the invoice goes out",
@@ -51,6 +86,13 @@
       "Keep the draft, source references, and open questions together. A reviewer should be able to verify the billed party, line items, and delivery method in one pass. Once the invoice is issued, use the approved correction process for later changes and retain links between records."
     ],
     "question": "How do you handle a missing purchase order reference?",
-    "answer": "Record it on the draft checklist and request it from the designated contact. The billing owner decides how to proceed under the customer’s terms."
+    "answer": "Record it on the draft checklist and request it from the designated contact. The billing owner decides how to proceed under the customer’s terms.",
+    "followThrough": {
+      "heading": "Reconcile billing instructions before issuing a draft",
+      "paragraphs": [
+        "A service delivery spans two billing periods while the order lists a single authorization. Link the draft to the approved delivery and billing instructions and mark any missing purchase reference.",
+        "The billing owner receives a draft by period, the underlying evidence and a short list of decisions. Update the issued register only after the approved final version is confirmed."
+      ]
+    }
   }
 }

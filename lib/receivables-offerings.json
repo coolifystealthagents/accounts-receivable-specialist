@@ -35,6 +35,13 @@
             "A retailer deducts a shortage even though shipping records show a split delivery. Attach both shipment references and wait for the designated owner to confirm the claim response.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Give a partial payment one deduction record",
+          "paragraphs": [
+            "A customer pays the invoice less a charge it describes in the remittance. Record the difference against the original line and request supporting evidence from the account owner.",
+            "Prepare a deduction queue with the stated reason, open amount and reviewer decision. Keep approved credits and unresolved differences visible as separate events."
+          ]
         }
       ],
       "questions": [
@@ -80,6 +87,13 @@
           "paragraphs": [
             "One deposit combines payments for two accounts under the same parent. Request the allocation from an authorized contact before suggesting a cross-account application.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Rework unallocated receipts without losing their age",
+          "paragraphs": [
+            "Start with an aged unapplied cash report and check for new remittance tied to receipts that were previously unclear. Keep the original date and payment reference when adding the new evidence.",
+            "Show the proposed allocations, duplicates awaiting review and remaining balances. The cash application owner can approve the clean items and assign follow-up for the rest."
           ]
         }
       ],
@@ -127,6 +141,13 @@
             "A credit appears in the subledger after the general ledger is closed. Keep it in the timing category and record the posting dates before suggesting a correction.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Reconcile a statement across billing entities",
+          "paragraphs": [
+            "A customer has two entities under the same commercial account. Compare each ledger line against its own invoice and remittance, keeping intercompany references intact when a payment serves both.",
+            "Give the reviewer a balance bridge by entity and a list of differences that still need supporting records. Link approved corrections to the original entries so they can be checked at close."
+          ]
         }
       ],
       "questions": [
@@ -173,6 +194,13 @@
             "A caller says the invoice has been paid and provides a transfer reference. Record the reference and route for verification before adding another follow-up.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Give the next caller the approved contact context",
+          "paragraphs": [
+            "When a customer agrees to an update window during a call, record the purpose, preferred contact route and any balances still subject to review.",
+            "The next agent should see the last confirmed commitment and the route for exceptions before making another contact. Escalations and proposed terms go to the client’s authorized owner."
+          ]
         }
       ],
       "questions": [
@@ -218,6 +246,13 @@
           "paragraphs": [
             "A partial payment arrives just before the next installment. Record the actual receipt and flag the difference for the plan owner instead of changing the agreed schedule.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Report a missed installment with the current approved schedule",
+          "paragraphs": [
+            "A payment arrives after its scheduled date and covers part of the amount. Match it to the approved plan and note the outstanding scheduled balance and last communication.",
+            "Give the plan owner the approved terms, payment reference and follow-up window. The owner determines whether to revise a commitment and approves any message communicated to the account."
           ]
         }
       ],
@@ -266,6 +301,13 @@
             "An account referred last week shows a newly confirmed direct payment. Send the approved status update and reconcile the agency record with the internal balance.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Reconcile an agency acknowledgment with the placement list",
+          "paragraphs": [
+            "An agency acknowledges most of a placement file but requests evidence for two accounts. Match the response to the individual case IDs and record which entries remain under review.",
+            "Prepare a liaison report with the acknowledged cases, missing records and next request owner. Keep any payment or balance changes visible on the original placement record."
+          ]
         }
       ],
       "questions": [
@@ -311,6 +353,13 @@
           "paragraphs": [
             "An imported row uses a customer name shared by two subsidiaries. Hold the row and obtain the matching account identifier before entry.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Reconcile entered records against the source batch",
+          "paragraphs": [
+            "A data-entry batch contains several customers with similar names. Use the approved customer identifier and transaction reference, and flag ambiguous records for clarification before posting.",
+            "Return the count prepared, accepted and held, plus an exception line for each unmatched item. An authorized reviewer can sample the entries back to the original batch."
           ]
         }
       ],
@@ -358,6 +407,13 @@
             "An account requests a higher limit while an unresolved balance is disputed. Compile both facts into the review file and route the requested change to the credit owner.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Surface a review when account activity changes",
+          "paragraphs": [
+            "An account owner reports a change in purchasing patterns just before a scheduled credit review. Prepare the current balances, approved terms and aged items for the designated reviewer.",
+            "Record the source date and a summary of the relevant change. The authorized owner sets or modifies any terms and confirms what customer-facing update is appropriate."
+          ]
         }
       ],
       "questions": [
@@ -403,6 +459,13 @@
           "paragraphs": [
             "An invoice reprocessing rule encounters a credit memo with the same document reference. Confirm how the reference should be scoped before enabling automated application.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Check an automated exception against its source",
+          "paragraphs": [
+            "Run an approved sample with a duplicate invoice reference and a missing customer ID. Record which entries the workflow completes, flags or sends back to a review queue.",
+            "Give the receivables owner the sample inputs, the observed outcomes and the rule behind each exception. Sign-off stays with the owner who confirms the workflow fits existing posting controls."
           ]
         }
       ],
@@ -450,6 +513,13 @@
             "Delivery is documented, but the case concerns a cancellation request. Add the cancellation timeline and policy acknowledgment for the authorized reviewer instead of submitting delivery evidence alone.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Prepare evidence in the order a reviewer needs it",
+          "paragraphs": [
+            "A payment dispute includes a delivery screenshot and a merchant receipt from different dates. Link both to the transaction and record which evidence addresses the stated dispute reason.",
+            "Give the account owner the evidence index, response deadline and any unresolved question. The authorized team chooses the submission and records what was sent with its confirmation."
+          ]
         }
       ],
       "questions": [
@@ -496,6 +566,13 @@
             "A remittance references a consolidated deposit but omits one invoice suffix. Hold the uncertain allocation and request confirmation while retaining the supported matches.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Match an amended remittance against the same receipt",
+          "paragraphs": [
+            "A customer resends remittance with a corrected allocation after a payment is received. Compare the versions and connect both to the receipt instead of opening a second payment record.",
+            "Give the reviewer the proposed changes, corresponding invoice IDs and any unallocated amount. Confirm which version controls the approved posting."
+          ]
         }
       ],
       "questions": [
@@ -541,6 +618,13 @@
           "paragraphs": [
             "A customer has a credit acknowledgment from a prior month that never appears in the aging. Locate the authorized credit record and route the missing posting for review.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Separate an address error from an open balance difference",
+          "paragraphs": [
+            "A customer disputes both its billing contact and one line on a statement. Record each issue against the approved system and identify whether it belongs to account maintenance or AR review.",
+            "Provide a single case summary with a separate owner and next check for each issue. Retain the original amounts and status until the relevant corrections are approved."
           ]
         }
       ],
@@ -596,6 +680,13 @@
             "After the refund owner authorizes release, add the transaction reference and expected follow-up to the case. Compare the status in the payment system with the support record and note any difference, such as a refund appearing approved internally while the processor still shows it as pending. Route unexplained discrepancies to finance with the source records attached.",
             "At the next queue review, show the total requested, approved, and confirmed as processed for the case. List any amount still under review along with the responsible owner and the customer’s next update window. Close the approved line when the designated reviewer confirms the outcome, and keep the remaining line visible until its own decision is recorded."
           ]
+        },
+        {
+          "heading": "Reconcile two refund actions to one original order",
+          "paragraphs": [
+            "One order is refunded in stages after a customer returns items on different days. Link each approved refund to its relevant line, and compare the payment system with the case history.",
+            "Show what was requested, approved and confirmed as released, along with any amount still open. The finance owner authorizes each release and handles discrepancies in settlement."
+          ]
         }
       ],
       "questions": [
@@ -647,6 +738,13 @@
             "A customer sends a certificate under a parent company's name while the billed account uses a subsidiary. Capture the mismatch and ask the tax owner to confirm coverage.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Connect a replacement certificate to the right customer record",
+          "paragraphs": [
+            "A customer supplies updated documentation for one billing entity while another entity remains unchanged. Link the received file to the appropriate account and record the date and owner for review.",
+            "Return a tracking view with the current document reference, outstanding items and follow-up date. The client’s designated tax reviewer determines how the document applies."
+          ]
         }
       ],
       "questions": [
@@ -694,6 +792,13 @@
             "The billing address is corrected after a batch is assembled. Pause that invoice until the source is verified and keep original and revised batch counts aligned.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Hold one draft without delaying a clean batch",
+          "paragraphs": [
+            "A group of recurring invoices is ready, but one draft uses a billing contact that is awaiting confirmation. Isolate the affected invoice and record what the billing owner needs to verify.",
+            "Return the approved batch dates, drafts released for review and the exception queue. Keep the held invoice visible for the next batch with its assigned owner and deadline."
+          ]
         }
       ],
       "questions": [
@@ -740,6 +845,13 @@
             "A new clerk recognizes a possible duplicate receipt but has only preparer access. Document how to flag the entry and which person approves the resolution.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Define the work sample around an actual AR queue",
+          "paragraphs": [
+            "Use a redacted sample to distinguish posting, reconciliation and follow-up tasks before screening candidates. Document the systems, review expectations and escalation limits for the role.",
+            "Give the hiring owner a role brief and an administrative readiness checklist. The employer validates access and approves candidate decisions under its own process."
+          ]
         }
       ],
       "questions": [
@@ -784,6 +896,13 @@
           "paragraphs": [
             "An invoice posting extract arrives after cutoff and contains a correction the reviewer asked for during the prior period. The preparer isolates the corrected line, preserves its source invoice number, and compares it with the prior batch. The controller receives a draft showing the prior period, the proposed current-period treatment for review, and the source’s effective date.",
             "The completed package can include a draft batch, invoice-to-journal trail, rejected-line log, and posting confirmation. A reviewed report ties the approved entries to the ledger so another person can trace which records were entered and which are still waiting."
+          ]
+        },
+        {
+          "heading": "Prepare a correction that ties back to the original entry",
+          "paragraphs": [
+            "A transaction is recorded in one period while its support points to another. Gather the original entry, source version and approved period reference for accounting review.",
+            "Submit the proposed correction with lines that balance and an explicit reason. The authorized accountant approves the entry and records the posting reference for reconciliation."
           ]
         }
       ],
@@ -835,6 +954,13 @@
             "A record disagrees with the internal account status after a dispute was raised. Keep it in review and ask the authorized reporting team how to handle the record.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Route a corrected source record for review",
+          "paragraphs": [
+            "An authorized owner identifies a source account entry that differs from the current reporting file. Document the reference, source date and exact field difference without circulating restricted information outside approved systems.",
+            "Prepare a record of the issue and the authorized reviewer’s disposition. The client owner decides reportability, submission and communications."
+          ]
         }
       ],
       "questions": [
@@ -881,6 +1007,13 @@
             "Receivables rise because recent invoices were issued near cutoff while an old dispute is unchanged. Show current volume and aged risk as separate movements.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Explain which accounts changed the reporting picture",
+          "paragraphs": [
+            "A month-end dashboard shows higher overdue balances despite a decline in total open items. Compare the snapshots and note the accounts and aging transfers that account for the difference.",
+            "Deliver a short executive summary plus the dated exports and filters. The AR lead can follow the largest movements to their underlying items and assign follow-up."
+          ]
         }
       ],
       "questions": [
@@ -926,6 +1059,13 @@
           "paragraphs": [
             "A remittance arrives in a different currency from the invoice. Record the original amounts and seek authorized guidance on application and foreign exchange differences.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Confirm the facts before a regional handoff",
+          "paragraphs": [
+            "An account file contains balances in different currencies and contact notes from several time zones. Prepare the account record with the currency on each invoice and the approved contact channel for the recipient.",
+            "Give the client’s designated owner a dated handoff and record the instructions they approve. Route any local or contractual question to that owner before follow-up."
           ]
         }
       ],
@@ -974,6 +1114,13 @@
             "A customer's controller acknowledges one invoice but disputes a second tied to another delivery. Preserve both positions and route the contested portion for review.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Give a business account an auditable contact history",
+          "paragraphs": [
+            "A group of invoices is overdue, and the buyer and finance office reply on different threads. Identify the authorized account contact and link each response to the relevant invoice.",
+            "Prepare a summary of acknowledged balances, disputes and scheduled follow-up. The client’s collections owner determines the next approved action and confirms any terms or escalation."
+          ]
         }
       ],
       "questions": [
@@ -1019,6 +1166,13 @@
           "paragraphs": [
             "The customer pays the creditor after a referral is opened. Reconcile the receipt to the agency account and have the contract owner review any associated fees.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Check the placement packet for more than a balance",
+          "paragraphs": [
+            "When the placement owner chooses an account for agency review, confirm the approved packet has the latest invoice detail and the relevant contact and dispute records.",
+            "Log the approved placement reference and the owner receiving it. Keep subsequent adjustments and agency acknowledgments connected to that record so the client can reconcile account status."
           ]
         }
       ],
@@ -1066,6 +1220,13 @@
             "An invoice from a batch returns undelivered after the customer's address changes. Link the return to the original item and route the new address for validation before resending.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Check a failed mailing batch by invoice number",
+          "paragraphs": [
+            "A mail batch returns with an undeliverable address for one customer. Confirm which invoice and envelope reference were affected and keep successful delivery records attached to their original batch.",
+            "Send the account owner the affected records and replacement address question. After approval, log the new dispatch reference and reconcile the delivery status with the billing register."
+          ]
         }
       ],
       "questions": [
@@ -1112,6 +1273,13 @@
             "A payment clears while counsel is reviewing the referral. Update the balance evidence and flag the change to the named attorney without making a procedural decision.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Assemble a record that counsel can review efficiently",
+          "paragraphs": [
+            "When the client escalates an account to counsel, organize approved records by invoice, disputed amount and date, and identify which documents still need to be confirmed.",
+            "The handoff should include the owner’s escalation decision and a record of what was shared through the approved channel. Counsel controls legal judgment and next steps."
+          ]
         }
       ],
       "questions": [
@@ -1157,6 +1325,13 @@
           "paragraphs": [
             "A shipment has a permitted surcharge in one account agreement and an exclusion in another. Attach the applicable version and ask the commercial owner to verify eligibility.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
+          ]
+        },
+        {
+          "heading": "Trace an unbilled item back to its approval trail",
+          "paragraphs": [
+            "A delivery record lists work that does not appear in the current invoice register. Compare the approved scope and billing triggers before presenting the item to the account owner.",
+            "Return the delivery reference, proposed gap and supporting records. The authorized owner determines whether billing is appropriate and confirms any recovery or correction."
           ]
         }
       ],
@@ -1212,6 +1387,13 @@
             "On the opening day of the next cycle, compare the expected clearing entry against the new snapshot. If it appears, note the clearing date and reference against the original register item. If it remains open, show how long it has been outstanding and who needs to confirm the next action. Maintain the record under the original reconciliation reference throughout.",
             "At review, present the opening balance, activity for the period, and closing balance with links to their approved sources. Show how the open items account for the difference between the reports. The finance reviewer confirms the reconciliation, and the control owner determines how the evidence is retained or shared."
           ]
+        },
+        {
+          "heading": "Review a recurring difference separately from a new one",
+          "paragraphs": [
+            "A variance remains open for multiple reporting periods while newer items clear. Compare its outstanding balance and source references across the snapshots and record any prior steps that still apply.",
+            "Provide a dated evidence history alongside the current report. The finance or controls owner can see which decisions are outstanding and how each period was signed off."
+          ]
         }
       ],
       "questions": [
@@ -1260,6 +1442,13 @@
           "paragraphs": [
             "A settlement groups multiple customer payments and deducts a fee before deposit. The preparer ties the deposit to the settlement and the individual receipts to their remittances. One receipt has no invoice reference and remains unapplied while the specialist gathers the available customer evidence. The reviewer can approve supported matches and review the remaining item separately.",
             "The handoff includes a settlement tie-out, matched invoice references, an open-items register, and owner follow-up dates. Reconcile totals at each stage so the reviewer can distinguish cash received from cash fully applied."
+          ]
+        },
+        {
+          "heading": "Reconcile fees when a net deposit looks short",
+          "paragraphs": [
+            "A payment provider settles an order batch for less than the gross collection amount. Link the deposit to its settlement report and compare gross payments, fees and credits across the batch.",
+            "Return a reconciliation showing expected net deposit and any unexplained variance. Finance reviews the treatment of fees and confirms how the difference appears in the ledger."
           ]
         }
       ],
