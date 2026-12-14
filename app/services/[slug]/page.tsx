@@ -1,3 +1,4 @@
+import { OperatingNotes } from "../OperatingNotes";
 import { ReceivablesOfferingPage } from './receivables-offering';
 import { receivablesOfferings } from '@/lib/receivables-offerings';
 import { ServiceExample } from '@/components/ServiceCatalog';
@@ -71,6 +72,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <section id="decisions" className="detail-section boundary-panel"><p className="eyebrow">Boundaries and human decisions</p><h2>Accountability remains with authorized owners.</h2><ul>{service.boundaries.map(item => <li key={item}>{item}</li>)}</ul></section>
         <section id="quality" className="detail-section"><p className="eyebrow">Quality controls</p><h2>{service.qualityHeading}</h2><ul className="check-list">{service.quality.map(item => <li key={item}>{item}</li>)}</ul></section>
         <section id="scenarios" className="detail-section"><p className="eyebrow">Typical scenarios</p><h2>How the boundary works in practice.</h2><div className="scenario-grid">{service.scenarios.map(item => <article key={item.title}><h3>{item.title}</h3><p>{item.detail}</p></article>)}</div></section>
+        <OperatingNotes slug={slug} className="detail-section" />
         <section id="faq" className={editorial ? "detail-section ar-faq" : "detail-section"}><p className="eyebrow">Frequently asked questions</p><h2>Before you design the role.</h2>{service.faq.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>
         <section className="detail-section"><p className="eyebrow">Related services</p><h2>Connect adjacent receivables workflows.</h2><div className="related-links">{related.map(item => item && <Link href={`/services/${item.slug}`} key={item.slug}><strong>{item.name}</strong><span>{item.short}</span></Link>)}</div></section>
       </article>

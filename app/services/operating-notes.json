@@ -1,0 +1,56 @@
+{
+  "aging-report-preparation": {
+    "heading": "Make a moved balance easy to trace",
+    "paragraphs": [
+      "A customer’s overdue balance drops between weekly snapshots, but incoming payments barely changed. Compare the account detail for credits, adjustments, reclassifications, and recently applied receipts. Label any change still awaiting confirmation so the collections team can tell which balances to follow up on.",
+      "The pack includes the open-item listing at the stated cutoff, a short note on material movements, and a queue of items needing review. The AR lead confirms the treatment of disputed balances and approves the version shared with stakeholders."
+    ],
+    "question": "How do you handle different report cutoffs?",
+    "answer": "State both cutoff dates and give the reviewer the transactions between them. Label the comparison as provisional until the dates are aligned."
+  },
+  "cash-application-support": {
+    "heading": "Keep a combined payment traceable to each invoice",
+    "paragraphs": [
+      "A customer pays several invoices together and references only its account number. Assemble the open items and remittance messages into a proposed allocation with the exact receipt reference. If a residual could be either a short payment or a missing invoice reference, record both the amount and the unresolved question.",
+      "Send the allocation and supporting references in one review item. The cash application owner confirms which invoices receive the funds and how to treat any remaining amount. Capture the posted transaction reference when the owner confirms completion."
+    ],
+    "question": "What if several accounts could match?",
+    "answer": "Leave the receipt in the approved review queue and document the candidates for the reviewer. Ask for identifying remittance through the agreed contact route."
+  },
+  "collections-coordination": {
+    "heading": "Give a promise to pay a clear follow-up date",
+    "paragraphs": [
+      "When a customer promises a partial payment on Friday, record the amount, date, relevant invoices, and next contact owner. If a separate invoice is already in dispute, keep that item with its dispute owner so the two conversations can progress on their own schedules.",
+      "At the next queue review, verify any reported receipt against the source your team uses. If Friday passes with the promise unconfirmed, follow the approved reminder cadence and send the AR owner a concise history of the open balance, prior contacts, and next action."
+    ],
+    "question": "Can the coordinator agree to a revised payment plan?",
+    "answer": "The coordinator records the request and gathers the details. The client’s authorized owner reviews the terms and approves any commitment."
+  },
+  "customer-account-maintenance": {
+    "heading": "Keep billing contacts aligned across locations",
+    "paragraphs": [
+      "A customer moves invoice delivery for two locations to a shared address but keeps a different contact for a third. Identify the affected account and site records before assembling the change request. Record the requested effective date and the evidence supporting it.",
+      "Give the account owner a field-by-field comparison, including currently valid billing and escalation contacts. After approval, confirm that the next invoice preview picks up the intended address. Record where changes were applied so a reviewer can retrace the rollout."
+    ],
+    "question": "What if the request conflicts with a contract record?",
+    "answer": "Send the conflicting entries and their source references to the account owner and leave the disputed fields pending a decision."
+  },
+  "dispute-documentation": {
+    "heading": "Separate the disputed line from the rest of the invoice",
+    "paragraphs": [
+      "A customer challenges a delivery fee while acknowledging the other lines. Open the dispute with the fee amount, original invoice reference, contract or order evidence, and the customer’s stated concern. Assign the evidence request to the team that can verify the charge.",
+      "The reviewer receives a case summary, dated correspondence, unresolved questions, and the next follow-up date. Keep later correspondence in the same record. The authorized AR owner confirms whether an adjustment is warranted and communicates the approved outcome."
+    ],
+    "question": "What if the customer raises a second issue later?",
+    "answer": "Create a separate review line with its own amount and owner, then link it to the same invoice and conversation history."
+  },
+  "invoice-preparation": {
+    "heading": "Check a changed purchase order before the invoice goes out",
+    "paragraphs": [
+      "A revised order adds a line while moving the billing address. Compare the order version with the billing instructions and the available delivery evidence. Ask the account owner which version authorizes the charge and flag any missing support before sending the draft for approval.",
+      "Keep the draft, source references, and open questions together. A reviewer should be able to verify the billed party, line items, and delivery method in one pass. Once the invoice is issued, use the approved correction process for later changes and retain links between records."
+    ],
+    "question": "How do you handle a missing purchase order reference?",
+    "answer": "Record it on the draft checklist and request it from the designated contact. The billing owner decides how to proceed under the customer’s terms."
+  }
+}
