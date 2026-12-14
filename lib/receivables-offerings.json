@@ -588,12 +588,24 @@
             "A customer requests a refund to a different destination after paying by card. Flag it for the authorized reviewer and continue only through the approved refund route.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Reconcile a partial refund from request to settlement",
+          "paragraphs": [
+            "A customer returns two items from a three-item order. The authorized owner approves one refund while reviewing the other. Create separate lines in the case record for the approved and pending items. Link each line to the original payment, supporting return record, and reviewer’s decision so the customer service team can explain the current status accurately.",
+            "After the refund owner authorizes release, add the transaction reference and expected follow-up to the case. Compare the status in the payment system with the support record and note any difference, such as a refund appearing approved internally while the processor still shows it as pending. Route unexplained discrepancies to finance with the source records attached.",
+            "At the next queue review, show the total requested, approved, and confirmed as processed for the case. List any amount still under review along with the responsible owner and the customer’s next update window. Close the approved line when the designated reviewer confirms the outcome, and keep the remaining line visible until its own decision is recorded."
+          ]
         }
       ],
       "questions": [
         {
           "question": "How should unresolved cases carry into the next period?",
           "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        },
+        {
+          "question": "What should a support agent say before settlement is confirmed?",
+          "answer": "Use the approved status message that matches the latest confirmed event. Record the promised follow-up and the team member who will check the payment status before replying."
         }
       ],
       "heading": "Customer Refund Processing"
@@ -1192,12 +1204,24 @@
             "A reviewer finds an adjustment in the summary with no evidence attachment. Put the adjustment in the exception register and ask the assigned preparer for the source.",
             "Preserve the customer's latest information with its received date and compare it against the approved ledger snapshot. Mark partial matches as partial. If the source evidence is corrected later, update the working record and retain the earlier version so a reviewer can follow changes across reporting periods."
           ]
+        },
+        {
+          "heading": "Carry a timing difference through two close cycles",
+          "paragraphs": [
+            "The customer ledger records a credit on the final day of the month, but the summary system shows the movement on the following day. Capture the reference, amount, and both posting dates in the reconciliation pack. Note the report cutoffs and include the source entries so the reviewer can decide whether the difference belongs in the timing register or needs investigation.",
+            "On the opening day of the next cycle, compare the expected clearing entry against the new snapshot. If it appears, note the clearing date and reference against the original register item. If it remains open, show how long it has been outstanding and who needs to confirm the next action. Maintain the record under the original reconciliation reference throughout.",
+            "At review, present the opening balance, activity for the period, and closing balance with links to their approved sources. Show how the open items account for the difference between the reports. The finance reviewer confirms the reconciliation, and the control owner determines how the evidence is retained or shared."
+          ]
         }
       ],
       "questions": [
         {
           "question": "How should unresolved cases carry into the next period?",
           "answer": "Keep the original reference, open amount and person responsible. Reopen the case against new documentation without losing the prior balance or the decisions already taken."
+        },
+        {
+          "question": "Which report settings should go in the evidence pack?",
+          "answer": "Record the entity, account or ledger group, currency where relevant, time zone, cutoff, and filter settings. Another reviewer should be able to reproduce the same population before investigating an item."
         }
       ]
     }
