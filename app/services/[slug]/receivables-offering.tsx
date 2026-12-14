@@ -6,9 +6,9 @@ export function ReceivablesOfferingPage({ service }: { service: ReceivablesOffer
   return (
     <main data-service-guide="" id="main-content" className="ar-specialty">
       <header className="service-hero">
-        <div>
+        <div className="service-layout-title">
           <Link href="/services#service-directory">All receivables services</Link>
-          <h1>{service.editorial?.heading ?? service.title}</h1>
+          <h1>{service.editorial?.heading ?? service.title}</h1></div><div>
           <p className="lede">{service.deliverable}</p>
           <Link className="button primary" href="/contact-us">Discuss this workflow</Link>
         </div>

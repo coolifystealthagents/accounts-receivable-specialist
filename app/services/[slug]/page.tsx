@@ -50,14 +50,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const editorial = receivablesEditorial[slug];
   const related = service.related.map(serviceBySlug).filter(Boolean);
   const schema = { '@context': 'https://schema.org', '@type': 'Service', name: service.name, description: service.short, provider: { '@type': 'Organization', name: site.name, url: `https://${site.domain}` }, areaServed: 'Worldwide' };
-  return <main data-service-guide="">
+  return <main data-service-guide="" id="main-content" tabIndex={-1}>
     <header className="service-hero">
-      <div><p className="eyebrow">Managed receivables support</p><h1>{editorial?.title ?? service.name}</h1><p className="lede">{service.short}</p><p><strong>Designed for:</strong> {service.audience}</p><Link className="button primary" href="/contact-us">Discuss this workflow</Link></div>
+      <div className="service-layout-title"><p className="eyebrow">Managed receivables support</p><h1>{editorial?.title ?? service.name}</h1></div><div><p className="lede">{service.short}</p><p><strong>Designed for:</strong> {service.audience}</p><Link className="button primary" href="/contact-us">Discuss this workflow</Link></div>
       <div className="service-hero-image"><Image src={heroImage.src} alt={heroImage.alt} fill priority sizes="(max-width: 800px) 100vw, 42vw" /></div>
     </header>
-    {editorial && <nav className="ar-detail-nav" aria-label="On this page">
-      <Link href="/services#service-directory">All services</Link><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#review-handoff">Handoff</a><a href="#faq">FAQ</a>
-    </nav>}
+    <nav className="ar-detail-nav" aria-label="On this page">
+      <Link href="/services#service-directory">All services</Link><a href="#scope">Scope</a><a href="#workflow">Workflow</a>{editorial && <a href="#review-handoff">Handoff</a>}<a href="#faq">FAQ</a>
+    </nav>
       <ServiceExample slug={slug} />
     <div className="detail-layout">
       <article className="service-detail">
