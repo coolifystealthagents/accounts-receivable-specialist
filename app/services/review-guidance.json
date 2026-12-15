@@ -1,0 +1,200 @@
+{
+  "a-r-process-automation-by-accountants": {
+    "title": "Test a reminder rule against an open dispute",
+    "source": "The approved rule draft, a dated aging extract, and test accounts representing ordinary, disputed and excluded balances.",
+    "check": "Run the draft against a small historical or fictional batch before it enters the live queue. Compare the expected and actual recipients, date cutoffs, and exclusions. Keep an account that qualifies and one that should be blocked beside the rule version so the finance owner can trace the difference.",
+    "handoff": "Give the reviewer the old rule, proposed change, test outputs, and the owner of any pending exception. Agree what would pause the rollout, where the approved version will be stored, and who checks the first run before widening the schedule."
+  },
+  "aging-report-preparation": {
+    "title": "Rebuild a snapshot at its stated cutoff",
+    "source": "Open invoices, approved credits, and a daily extract labeled with its cutoff time.",
+    "check": "Review an ordinary overdue invoice and an item where a credit was entered after the report cutoff. Save the extract date, aging basis, and source transaction for each. The controller should be able to reproduce the bucket from the inputs used on that date.",
+    "handoff": "Hand off the aging totals with a separate list of timing differences and unresolved balances. Label any refresh that used a different cutoff so the next reviewer can tell whether a bucket moved because of payment activity or a change to the report window."
+  },
+  "ar-invoice-batching-and-scheduling": {
+    "title": "Hold one invoice while approving the rest of a batch",
+    "source": "A proposed release calendar, a dated batch preview, and an invoice with a pending billing exception.",
+    "check": "Compare the batch preview with the approved calendar and look for invoices already issued, still waiting on evidence, or changed after the preview. Record each held item by invoice reference and reason so a reviewer can check what the batch should contain.",
+    "handoff": "At handoff, separate the requested send time from the approved release time. Give billing the preview total, held-item list, and evidence of the latest approvals. If a held invoice moves to a later batch, keep the original and new batch references visible."
+  },
+  "ar-reconciliations-support": {
+    "title": "Reconcile two records from different extraction times",
+    "source": "A dated customer ledger, a control total, and the extract timestamp for each source.",
+    "check": "Compare the customer ledger and control record at the same cutoff before assigning a variance. Sample one difference caused by transaction timing and one that stays open after alignment. Retain the source references behind both so the reviewer can repeat the comparison.",
+    "handoff": "Return the reconciled total, the remaining variance by reason, and the person responsible for each follow-up. Keep a proposed adjustment in the exception list until accounting records the decision and the next comparison shows its effect."
+  },
+  "cash-application-support": {
+    "title": "Propose a split on one deposit",
+    "source": "The cleared bank entry, the customer’s remittance, and the open invoices at the time of review.",
+    "check": "Sample a deposit that covers multiple invoices and leaves a small residual. Compare the bank reference, currency, and remittance total before proposing the split. Show the posting reviewer the evidence for each invoice and how the unmatched amount was calculated.",
+    "handoff": "Keep the draft allocation beside the original remittance and list any amount that still needs instructions. After finance confirms the posting, compare the ledger reference and residual to the reviewed draft so the next person can trace what was applied."
+  },
+  "chargeback-management": {
+    "title": "Prepare a case just before its response deadline",
+    "source": "A processor notice, the case reference, and approved order and fulfillment records.",
+    "check": "Start with the processor’s case reference and response deadline, then match the transaction amount to the order. Create an evidence checklist and flag missing material by source. If several records refer to the same order, identify which item supports each part of the response.",
+    "handoff": "Give the authorized reviewer the current packet version, open evidence request, and response status. After a decision is made, record the actual submission confirmation separately from the draft so the next person can see what was sent and what is still outstanding."
+  },
+  "collections-coordination": {
+    "title": "Close out a reminder after new payment advice",
+    "source": "The approved follow-up schedule, the customer’s message, and the current cash-application status.",
+    "check": "Review a sample where the reminder date arrives before the payment advice has been matched to a cleared deposit. Record the message date, invoice reference, and last cash check alongside the owner’s instructions. A later reviewer should be able to tell what caused the contact to pause.",
+    "handoff": "At shift handoff, group accounts by next action. Show which are awaiting cash confirmation, documentation, or a step approved by collections. Include the date of the last check and named owner so the next coordinator can resume without sending a duplicate reminder."
+  },
+  "commercial-debt-collection": {
+    "title": "Hand off a business balance with competing records",
+    "source": "The business account ledger, invoice history, and approved documentation of a dispute or short payment.",
+    "check": "Prepare a review for one balance with invoices, partial payments, and a disputed line. Show the source and cutoff for each amount and separate the confirmed balance from the amount still being researched. Preserve the customer’s stated reason and the approved contact history.",
+    "handoff": "Give the company’s authorized collections owner the account summary, unresolved evidence requests, and next permitted action under the company’s instructions. Record who accepted the handoff and the date of the next status check."
+  },
+  "contingency-debt-collection": {
+    "title": "Check a placement after an open credit is identified",
+    "source": "The proposed agency placement list, a dated account statement, and a credit still in review.",
+    "check": "Before a balance is sent for placement review, match each invoice and credit to the latest authorized ledger. Note any payment or dispute received after the placement list was prepared. The owner should be able to reproduce the proposed amount from the dated statement.",
+    "handoff": "Prepare a single packet with the proposed amount, included invoices, and credits still in review. Keep evidence of the agency’s receipt and record the company owner’s decision on any placement change before updating the tracker."
+  },
+  "credit-bureau-reporting": {
+    "title": "Flag a proposed record when two balances disagree",
+    "source": "A draft reporting file, the approved account record, and the open dispute tracker.",
+    "check": "Compare a small sample from the proposed reporting file against the approved source for identifier, amount, status, and reporting date. If the account has an open dispute or a conflicting balance, show both references in the review queue and leave the item pending.",
+    "handoff": "Prepare a dated exception log showing the candidate record, the source of the discrepancy, and the owner authorized to decide. Keep preparation and release status separate so the reviewer can tell which file has been approved for any downstream reporting."
+  },
+  "credit-management-outsourcing": {
+    "title": "Put a credit request in front of the right approver",
+    "source": "The submitted request, current account terms, a dated balance, and the approved review checklist.",
+    "check": "Review a request that arrives while a prior credit change is still awaiting approval. Record the request date, current authorized terms, and documentation received. If a reference is missing, assign it a status and source owner before the application is marked ready for review.",
+    "handoff": "Hand off the summary with the latest balances, the fields that changed, and the outstanding questions. Record the approving team’s decision and effective date separately so the proposed terms stay distinguishable from the terms the customer actually has."
+  },
+  "customer-account-discrepancy-resolution": {
+    "title": "Compare two invoices that appear to bill one order",
+    "source": "The order record, both invoice references, and the payment or credit history.",
+    "check": "Start by checking whether both invoices belong to the same shipment, order line, and billing event. Trace the references across the billing and ledger records. Document where there is evidence of duplication and which fields still need confirmation.",
+    "handoff": "Give the billing owner both record identifiers, the amount affected, and the source material supporting the proposed resolution. Once approved, check the affected invoice and ledger together to confirm the resolution reached both records."
+  },
+  "customer-account-maintenance": {
+    "title": "Verify a request to change a billing record",
+    "source": "The existing customer profile, the requested change, and the approved verification record.",
+    "check": "Compare the requested contact, address, or routing change with the approved customer record. Preserve the before and proposed values and the source that supports them. Keep ambiguous requests pending for the authorized reviewer so they remain visible at handoff.",
+    "handoff": "Record the effective date and approval when the update is made. Sample the first affected invoice or notice to confirm it uses the approved record and the downstream queue received the correct contact or routing detail."
+  },
+  "customer-refund-processing-service": {
+    "title": "Reconcile overlapping refund requests",
+    "source": "The original payment reference, refund request history, and the authorized refund record.",
+    "check": "Match each refund request to the original payment and check for earlier refunds or open requests linked to it. When two teams receive the same request, connect the references and give the reviewer one proposed case with the duplicate request documented.",
+    "handoff": "The refund owner should receive the amount under review, the original payment reference, the remaining balance, and the approval status. Keep the approval and settlement confirmation separate, and check the posted result against the authorized amount once it appears."
+  },
+  "dispute-documentation": {
+    "title": "Trace a disputed line to its supporting records",
+    "source": "The buyer’s message, the invoice line, and the governing order or delivery evidence.",
+    "check": "Review a case with one contested line and other invoice lines the buyer accepts. Record the amount being disputed, the stated reason, and the document supporting each point. Leave missing evidence and its source owner visible in the packet.",
+    "handoff": "Send the account owner a short chronology, the approved file references, and the specific decision needed. If a credit is later approved, link the approval and resulting posting to the original dispute so the case can be reconciled at close."
+  },
+  "international-collections-agency": {
+    "title": "Prepare a follow-up file across currencies and time zones",
+    "source": "A dated statement in the original billing currency, approved contact instructions, and the agency correspondence.",
+    "check": "Sample a cross-border account whose payment record and invoice use different currency labels. Confirm the source currency for each amount and identify any unresolved conversion assumptions. Record the approved contact window and time zone in the handoff.",
+    "handoff": "Give the authorized owner the invoice history, payment evidence, open questions, and the agency’s last acknowledgment. Keep decisions about currency, approved communications, and next steps with the company owner or the authorized provider designated for that account."
+  },
+  "invoice-preparation": {
+    "title": "Check a draft backed by more than one delivery",
+    "source": "The approved order, fulfillment references, and the draft invoice awaiting review.",
+    "check": "Compare the draft with the approved order and documented deliveries. When a shipment is split, show which quantities are supported for this invoice and which remain outstanding. Record the evidence for any price or discount applied before submitting the draft.",
+    "handoff": "Send billing the draft version, invoice total, and open approvals alongside the order references. After issuance, check the issued identifier against the approved draft so the next person can tell whether an apparent duplicate is a revision or a second invoice."
+  },
+  "invoice-printing-and-mailing-outsourcing": {
+    "title": "Hold a paper invoice with an address discrepancy",
+    "source": "The approved batch, a customer mailing profile, and the print provider’s acknowledgement.",
+    "check": "Sample a batch with a customer address change and a repeat invoice reference. Compare the mailing file with the authorized address source and isolate any item still awaiting verification. Record the expected print quantity and check it against the provider’s receipt.",
+    "handoff": "Return a dated release record, the held invoices by reason, and the mailing acknowledgment for completed items. Keep a reprint request linked to the original batch so an operator can verify its approval before mailing another copy."
+  },
+  "journal-entry-processing": {
+    "title": "Prepare a proposed entry when a period is closed",
+    "source": "The source transaction, accounting period status, and a proposed entry awaiting review.",
+    "check": "Check that the source amount, accounts, and effective period agree with the instructions before submitting a proposed entry. If the original period is closed, record the original date and the period restriction, then route the period decision to accounting.",
+    "handoff": "Give the reviewer the proposed entry, documentation of how it ties to the source, and any assumptions needing confirmation. After posting, compare the approved amount and accounts with the resulting ledger reference and record any unresolved difference."
+  },
+  "legal-action-collections": {
+    "title": "Organize the account file for counsel review",
+    "source": "The agreement in force, the account statements, and a dated chronology of correspondence and disputes.",
+    "check": "Build a chronology that separates transaction dates, correspondence dates, and dates when evidence was received. Match significant entries to the approved record. If the file includes conflicting balances or versions of an agreement, leave both references available for the authorized reviewer.",
+    "handoff": "Hand the packet to the company’s authorized counsel or escalation owner with a short index and unresolved evidence requests. Keep the record of delivery and acknowledgment. Decisions about eligibility, legal action, and the interpretation of the records belong with the qualified owner."
+  },
+  "monthly-ar-reporting-service": {
+    "title": "Make the aging and cash activity snapshots comparable",
+    "source": "The month-end aging file, cash activity export, and the reporting calendar with dated cutoffs.",
+    "check": "Compare the reporting period used in the aging snapshot with the date range in the cash export. Document the cutoff and any items that moved after it. Sample a few material changes and link them to their invoice, receipt, or adjustment records.",
+    "handoff": "Give the controller a summary that distinguishes activity in the period from late entries and open exceptions. Include the snapshot version, owners of unresolved items, and the date each issue will be checked again."
+  },
+  "outsourced-ar-clerk-staffing-agency": {
+    "title": "Use a bounded sample to define the clerk assignment",
+    "source": "A fictional invoice, an example receipt, and a checklist of the records a clerk may access.",
+    "check": "Use a sample shift to describe how incoming work is assigned, what the clerk records, and where an approval is needed. Include one routine item and one incomplete item so the supervisor can review how both would be handled under the stated access rules.",
+    "handoff": "Document the first queue, expected outputs, and the people responsible for approval and coaching. Give the supervisor a review cadence and a copy of the completed sample before adding queues or broadening access."
+  },
+  "outsourced-ar-system-data-entry-services": {
+    "title": "Review an import that suggests a duplicate",
+    "source": "The approved source file, a proposed import batch, and the existing ledger references.",
+    "check": "Compare the batch record count and totals with the approved source before import. For records sharing a reference, review dates, amounts, and source IDs before assigning a status. Keep excluded rows in the review log so a missing record can be explained later.",
+    "handoff": "Return the batch identifier, totals, exception reasons, and reviewer decision. After the approved import, verify a sample against the source, preserving the resulting record IDs and the owner of any row still waiting for correction."
+  },
+  "outsourced-collections-call-support-services": {
+    "title": "Hand off a call that changes the next step",
+    "source": "The approved call script, current invoice and contact history, and a documented customer response.",
+    "check": "Review one call where the customer acknowledges the invoice and asks for evidence before discussing payment. Separate the reply from the status in the ledger. Record the document request and what was said about follow-up using the approved notes format.",
+    "handoff": "Give the collections owner the call time, invoice reference, evidence requested, and last approved contact date. Check that the next rep can tell which step awaits documents and who may authorize another contact."
+  },
+  "outsourced-debt-collection-agency-liaison-services": {
+    "title": "Reconcile an agency acknowledgment to the placement record",
+    "source": "An approved placement packet, the placement register, and the agency’s receipt acknowledgment.",
+    "check": "Compare the account reference and amount in the agency acknowledgment with the approved packet and current ledger. If a new receipt arrives after sending, give the internal owner the deposit reference and mark the agency status pending an update.",
+    "handoff": "Record the packet version, delivery date, and any agency response that needs an internal decision. Keep proposed changes to the placed balance visible until the authorized owner confirms what should be sent to the agency."
+  },
+  "outsourced-remittance-advice-processing-services": {
+    "title": "Split a remittance across invoices and an open credit",
+    "source": "The original remittance message, cleared deposit, and the invoices and credits cited by the payer.",
+    "check": "Compare each remittance line with the ledger and verify whether an indicated credit is already posted. Prepare the supported matches and keep any difference associated with its customer and source reference. Show the reviewer how the proposed allocation ties back to the deposit.",
+    "handoff": "Deliver an itemized matching sheet, the original advice, and the amount that remains unresolved. Record the point at which the posting reviewer accepts the match so the next person can distinguish proposed allocations from posted ones."
+  },
+  "outsourced-sales-tax-exemption-certificate-tracking": {
+    "title": "Flag a certificate nearing its recorded expiration",
+    "source": "The approved certificate repository, customer profile, and the document’s recorded jurisdiction and dates.",
+    "check": "Review a record where a certificate refers to only part of a customer group. Compare the customer identifiers, recorded jurisdiction, and expiry entry with the approved file. Leave any unclear scope with the designated tax owner before changing the status used by billing.",
+    "handoff": "Give the reviewer the current status, dates recorded on the document, and the action needed to obtain updated evidence. Keep the previous and replacement file references visible so the reviewer can see when the change was made and who approved it."
+  },
+  "outsourced-short-pay-and-deduction-management-services": {
+    "title": "Review a short payment with more than one reason code",
+    "source": "The short payment, original invoices, deduction notices, and approved evidence for any disputed line.",
+    "check": "Start with a remittance that applies different reasons to different invoice lines. Verify the amount assigned to each reason and link the supporting order, delivery, or pricing record. Keep unsupported deductions in the exception queue with a clear owner.",
+    "handoff": "Hand off the proposed reason classification, evidence, and remaining amount by line. The authorized reviewer can then confirm which items to resolve, dispute, or keep pending before the decision is reflected in the ledger."
+  },
+  "outsourced-unapplied-cash-cleanup-services": {
+    "title": "Trace an unapplied deposit to two possible invoices",
+    "source": "The cleared deposit, remittance history, and the open invoice list at the time of review.",
+    "check": "Start with the date, amount, and bank reference before searching for payer details and invoice references. If two items look alike, retain the evidence for each candidate and flag the missing fact needed to choose between them. Keep an unidentified balance separate from supported allocations.",
+    "handoff": "Return the trace history, the proposed match where evidence supports it, and the reviewer assigned to each unresolved deposit. After an authorized posting, compare the unapplied balance with the ledger and record the result against the original deposit."
+  },
+  "payment-plan-administration-service": {
+    "title": "Review an installment that arrives with an unexpected amount",
+    "source": "The approved schedule, payment reference, and the current record of installment activity.",
+    "check": "Compare the recorded payment to the approved due date and installment amount. If an installment is short or still pending in the ledger, capture the difference and source reference before changing plan status. Keep an unverified receipt out of the completed totals until the designated owner confirms it.",
+    "handoff": "Give the plan owner a dated schedule view with receipts, exceptions, and the next agreed action for each open installment. Record any approved change to the schedule separately from the original terms so the history remains traceable."
+  },
+  "payment-reconciliation": {
+    "title": "Match a payout that groups transactions, credits and fees",
+    "source": "The processor settlement export, bank entry, and transaction-level ledger references.",
+    "check": "Reconcile the processor’s gross activity, adjustments, and fees to the bank amount before matching individual transactions. Record each source’s settlement and posting dates so a timing difference can be traced across the reports. Assign unresolved matches to the owner of the relevant source.",
+    "handoff": "Return the comparison total and exception list with the processor and bank references for each open entry. Check a cleared item on the next reconciliation so the reviewer can verify the original variance was resolved in the correct period."
+  },
+  "reconciliation-reporting-and-compliance": {
+    "title": "Prepare a common evidence pack across entities",
+    "source": "The approved close calendar, entity-level reconciliations, and the record of reviewer sign-off.",
+    "check": "Use the same documented cutoff and status definitions across the entity packets. Sample a reconciliation with an outstanding source report and another where sign-off is complete. Capture the evidence needed for each status so the compliance or finance reviewer can reproduce the handoff.",
+    "handoff": "Give the assigned owner a packet index, the entity and period covered by each file, and the list of overdue evidence or approvals. Preserve the dated sign-off with the exact version reviewed so later corrections can be traced."
+  },
+  "revenue-leakage-recovery": {
+    "title": "Check a potential missed amount against later adjustments",
+    "source": "The billed amount, contract or order reference, and the corresponding payment and adjustment history.",
+    "check": "Review a pattern reported as potential leakage and trace a sample from the source order through billing and cash posting. Record which difference reflects timing, which has a documented credit, and which still needs the owner to confirm. Retain the evidence for each classification.",
+    "handoff": "Hand off the supported discrepancy list, estimated amounts clearly labeled as proposals, and the action needed for verification. Track any approved correction to its resulting entry so the team can distinguish the flagged amount from a confirmed recovery."
+  }
+}

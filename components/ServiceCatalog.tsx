@@ -43,8 +43,8 @@ const examples: Record<string, Example> = {
   ]
 };
 
-export function ServiceExample({ slug }: { slug: string }) {
-  const [title, ...steps] = examples[slug];
+export function ServiceExample({ slug, assignment = examples[slug] }: { slug: string; assignment?: Example }) {
+  const [title, ...steps] = assignment;
   const labels = ["Source record", "Prepared handoff", "Finance decision"];
   return (
     <section className="field-example" aria-label="Illustrative service assignment">
