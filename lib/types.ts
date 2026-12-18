@@ -1,4 +1,17 @@
-export type ArticleSection = { heading: string; paragraphs: string[] };
+export type ArticleBanner = {
+  eyebrow: string;
+  heading: string;
+  body: string;
+  label: string;
+  href: string;
+};
+export type ArticleTable = { headers: string[]; rows: string[][] };
+export type ArticleSection = {
+  heading: string;
+  paragraphs: string[];
+  table?: ArticleTable;
+  banners?: { afterParagraph: number; banner: ArticleBanner }[];
+};
 export type ServiceFAQ = { q: string; a: string };
 export type Service = {
   slug: string;
