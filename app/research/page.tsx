@@ -19,7 +19,7 @@ export default async function ResearchPage({ searchParams }: ResearchPageProps) 
   const selectedCluster = requestedCluster && clusters.includes(requestedCluster) ? requestedCluster : '';
   const filteredPosts = selectedCluster ? researchPosts.filter((post) => post.cluster === selectedCluster) : researchPosts;
   return (
-    <main className="editorial-library research-library">
+    <main className="editorial-library research-library"><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/accounts-receivable-collections-improvement\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(16, 46, 36);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/accounts-receivable-collections-improvement.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:Manrope, Arial, sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Collections: What 15 Job Ads Say</strong><span>Read the study &rarr;</span></span></a></div>"}}/>
       <header className="research-index-hero">
         <div><p className="eyebrow">Research library</p><h1>Evidence for better operating questions.</h1><p>Review source-led briefs and proposed protocols for examining receivables workflows, evidence quality, handoffs, and role boundaries.</p></div>
         <div className="research-hero-visual" data-motion-image>
