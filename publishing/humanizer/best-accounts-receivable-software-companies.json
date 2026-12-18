@@ -1,0 +1,24 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/before/best-accounts-receivable-software-companies.md",
+  "before_sha256": "d92b85222d6a9658c3e5fe8209071d2035496bb307d49282345013d3d830c739",
+  "audit_path": "publishing/humanizer/audit/best-accounts-receivable-software-companies.md",
+  "final_sha256": "dd078b67782ae6a620ec997470b666b7de62bad54361d50d36e132c2ac2a8990",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Top 25 Accounts Receivable Software Companies",
+    "Selection criteria and ownership disclosure",
+    "Provider comparison table",
+    "Ranked profiles and verified service scope",
+    "Choosing by workflow, budget and handoff needs",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
