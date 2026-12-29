@@ -1,0 +1,889 @@
+Series,Occupation,Question,Answer,Percent,N,Month,Lower bound,Upper bound,Code
+Two roles,Bill and Account Collectors,Telephone Conversations,Never,0.0,26,08/2018,,,43-3011.00
+Two roles,Bill and Account Collectors,Telephone Conversations,Once a year or more but not every month,0.26,26,08/2018,0.0297,2.1885,43-3011.00
+Two roles,Bill and Account Collectors,Telephone Conversations,Once a week or more but not every day,2.59,26,08/2018,0.3769,15.7311,43-3011.00
+Two roles,Bill and Account Collectors,Telephone Conversations,Every day,80.04,26,08/2018,36.3426,96.5723,43-3011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Never,1.37,45,07/2015,0.1667,10.3205,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Once a year or more but not every month,0.0,45,07/2015,,,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Once a month or more but not every week,0.8,45,07/2015,0.0998,6.0990,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Once a week or more but not every day,0.04,45,07/2015,0.0052,0.3574,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Every day,97.79,45,07/2015,90.1924,99.5327,43-1011.00
+Two roles,Bill and Account Collectors,Contact With Others,No contact with others,0.0,26,08/2018,,,43-3011.00
+Two roles,Bill and Account Collectors,Contact With Others,Occasional contact with others,0.0,26,08/2018,,,43-3011.00
+Two roles,Bill and Account Collectors,Contact With Others,Contact with others about half the time,3.61,26,08/2018,0.4459,23.8190,43-3011.00
+Two roles,Bill and Account Collectors,Contact With Others,Contact with others most of the time,2.38,26,08/2018,0.3016,16.4778,43-3011.00
+Two roles,Bill and Account Collectors,Contact With Others,Constant contact with others,94.01,26,08/2018,76.3906,98.7025,43-3011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Contact With Others,No contact with others,0.0,46,07/2015,,,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Contact With Others,Occasional contact with others,0.0,46,07/2015,,,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Contact With Others,Contact with others about half the time,4.18,46,07/2015,1.1729,13.8305,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Contact With Others,Contact with others most of the time,21.95,46,07/2015,6.9050,51.5982,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Contact With Others,Constant contact with others,73.87,46,07/2015,45.4174,90.5706,43-1011.00
+Two roles,Bill and Account Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Never,3.49,26,08/2018,0.4068,24.3032,43-3011.00
+Two roles,Bill and Account Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Once a year or more but not every month,0.36,26,08/2018,0.0533,2.3890,43-3011.00
+Two roles,Bill and Account Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Once a month or more but not every week,3.46,26,08/2018,0.6785,15.8113,43-3011.00
+Two roles,Bill and Account Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Once a week or more but not every day,14.76,26,08/2018,4.7608,37.4830,43-3011.00
+Two roles,Bill and Account Collectors,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,77.93,26,08/2018,51.6471,92.1093,43-3011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Never,2.42,46,07/2015,0.3061,16.6417,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Once a year or more but not every month,19.13,46,07/2015,5.9766,46.8090,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Once a month or more but not every week,47.56,46,07/2015,19.4743,77.2744,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Once a week or more but not every day,22.4,46,07/2015,7.7893,49.6459,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Dealing With Unpleasant, Angry, or Discourteous People",Every day,8.5,46,07/2015,2.5200,25.0459,43-1011.00
+Two roles,Bill and Account Collectors,Face-to-Face Discussions with Individuals and Within Teams,Never,1.11,25,08/2018,0.1252,9.1119,43-3011.00
+Two roles,Bill and Account Collectors,Face-to-Face Discussions with Individuals and Within Teams,Once a year or more but not every month,21.42,25,08/2018,3.9358,64.4591,43-3011.00
+Two roles,Bill and Account Collectors,Face-to-Face Discussions with Individuals and Within Teams,Once a week or more but not every day,10.61,25,08/2018,2.9041,32.0237,43-3011.00
+Two roles,Bill and Account Collectors,Face-to-Face Discussions with Individuals and Within Teams,Every day,46.33,25,08/2018,17.0413,78.3858,43-3011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Face-to-Face Discussions with Individuals and Within Teams,Never,0.0,45,07/2015,,,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Face-to-Face Discussions with Individuals and Within Teams,Once a year or more but not every month,1.54,45,07/2015,0.1868,11.5193,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Face-to-Face Discussions with Individuals and Within Teams,Once a month or more but not every week,0.04,45,07/2015,0.0052,0.3574,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Face-to-Face Discussions with Individuals and Within Teams,Once a week or more but not every day,2.53,45,07/2015,0.4779,12.3195,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Face-to-Face Discussions with Individuals and Within Teams,Every day,95.89,45,07/2015,85.2057,98.9520,43-1011.00
+Two roles,Bill and Account Collectors,Frequency of Decision Making,Never,16.71,26,08/2018,2.7500,58.7293,43-3011.00
+Two roles,Bill and Account Collectors,Frequency of Decision Making,Once a year or more but not every month,0.11,26,08/2018,0.0128,0.9761,43-3011.00
+Two roles,Bill and Account Collectors,Frequency of Decision Making,Once a month or more but not every week,0.05,26,08/2018,0.0060,0.4681,43-3011.00
+Two roles,Bill and Account Collectors,Frequency of Decision Making,Once a week or more but not every day,5.64,26,08/2018,1.5223,18.7647,43-3011.00
+Two roles,Bill and Account Collectors,Frequency of Decision Making,Every day,77.49,26,08/2018,40.1513,94.6408,43-3011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Frequency of Decision Making,Never,0.92,44,07/2015,0.1310,6.2075,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Frequency of Decision Making,Once a year or more but not every month,4.27,44,07/2015,0.5447,26.6112,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Frequency of Decision Making,Once a month or more but not every week,30.45,44,07/2015,15.4590,51.1698,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Frequency of Decision Making,Once a week or more but not every day,26.95,44,07/2015,14.1979,45.1215,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,Frequency of Decision Making,Every day,37.42,44,07/2015,16.5946,64.2443,43-1011.00
+Two roles,Bill and Account Collectors,"Determine Tasks, Priorities and Goals",Very little freedom,7.9,26,08/2018,1.4315,33.5965,43-3011.00
+Two roles,Bill and Account Collectors,"Determine Tasks, Priorities and Goals",Limited freedom,4.76,26,08/2018,0.6323,28.2288,43-3011.00
+Two roles,Bill and Account Collectors,"Determine Tasks, Priorities and Goals",Some freedom,60.91,26,08/2018,27.0669,86.7462,43-3011.00
+Two roles,Bill and Account Collectors,"Determine Tasks, Priorities and Goals",A lot of freedom,9.31,26,08/2018,2.3622,30.3597,43-3011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Determine Tasks, Priorities and Goals",No freedom,0.0,46,07/2015,,,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Determine Tasks, Priorities and Goals",Very little freedom,1.85,46,07/2015,0.2304,13.2858,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Determine Tasks, Priorities and Goals",Limited freedom,3.05,46,07/2015,0.5791,14.5509,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Determine Tasks, Priorities and Goals",Some freedom,46.92,46,07/2015,28.3240,66.4065,43-1011.00
+Two roles,First-Line Supervisors of Office and Administrative Support Workers,"Determine Tasks, Priorities and Goals",A lot of freedom,48.18,46,07/2015,30.2091,66.6414,43-1011.00
+Across occupations,Chief Executives,Telephone Conversations,Every day,91.98,35,08/2023,72.5514,98.0326,11-1011.00
+Across occupations,Chief Sustainability Officers,Telephone Conversations,Every day,81.48,27,08/2021,,,11-1011.03
+Across occupations,General and Operations Managers,Telephone Conversations,Every day,88.23,22,08/2023,49.0846,98.3144,11-1021.00
+Across occupations,Advertising and Promotions Managers,Telephone Conversations,Every day,73.85,17,08/2026,47.8123,89.7004,11-2011.00
+Across occupations,Marketing Managers,Telephone Conversations,Every day,89.89,19,08/2026,55.9091,98.4206,11-2021.00
+Across occupations,Sales Managers,Telephone Conversations,Every day,100.0,20,08/2025,,,11-2022.00
+Across occupations,Public Relations Managers,Telephone Conversations,Every day,77.78,36,08/2026,,,11-2032.00
+Across occupations,Administrative Services Managers,Telephone Conversations,Every day,80.17,45,07/2017,59.7812,91.6631,11-3012.00
+Across occupations,Facilities Managers,Telephone Conversations,Every day,83.0,31,08/2024,58.8782,94.3316,11-3013.00
+Across occupations,Security Managers,Telephone Conversations,Every day,88.89,18,08/2025,,,11-3013.01
+Across occupations,Computer and Information Systems Managers,Telephone Conversations,Every day,48.09,21,07/2016,18.2335,79.3730,11-3021.00
+Across occupations,Financial Managers,Telephone Conversations,Every day,57.55,21,08/2022,25.6718,84.1816,11-3031.00
+Across occupations,Treasurers and Controllers,Telephone Conversations,Every day,91.67,24,08/2026,,,11-3031.01
+Across occupations,Investment Fund Managers,Telephone Conversations,Every day,92.25,29,07/2014,74.4734,97.9809,11-3031.03
+Across occupations,Industrial Production Managers,Telephone Conversations,Every day,69.8,44,08/2021,50.3601,84.0380,11-3051.00
+Across occupations,Quality Control Systems Managers,Telephone Conversations,Every day,82.96,21,08/2022,53.6910,95.3383,11-3051.01
+Across occupations,Geothermal Production Managers,Telephone Conversations,Every day,100.0,17,07/2011,,,11-3051.02
+Across occupations,Biofuels Production Managers,Telephone Conversations,Every day,96.46,20,07/2016,77.3746,99.5407,11-3051.03
+Across occupations,Biomass Power Plant Managers,Telephone Conversations,Every day,82.77,21,08/2020,41.6860,96.9953,11-3051.04
+Across occupations,Hydroelectric Production Managers,Telephone Conversations,Every day,97.9,28,07/2016,85.3210,99.7344,11-3051.06
+Across occupations,Purchasing Managers,Telephone Conversations,Every day,94.74,19,08/2023,,,11-3061.00
+Across occupations,Supply Chain Managers,Telephone Conversations,Every day,100.0,20,07/2017,,,11-3071.04
+Across occupations,Compensation and Benefits Managers,Telephone Conversations,Every day,94.74,19,08/2023,,,11-3111.00
+Across occupations,Human Resources Managers,Telephone Conversations,Every day,85.0,20,08/2025,,,11-3121.00
+Across occupations,Training and Development Managers,Telephone Conversations,Every day,75.0,28,08/2024,,,11-3131.00
+Across occupations,Construction Managers,Telephone Conversations,Every day,89.47,19,08/2025,,,11-9021.00
+Across occupations,"Education and Childcare Administrators, Preschool and Daycare",Telephone Conversations,Every day,83.33,48,08/2026,,,11-9031.00
+Across occupations,"Education Administrators, Kindergarten through Secondary",Telephone Conversations,Every day,58.18,41,08/2026,27.8552,83.3687,11-9032.00
+Across occupations,"Education Administrators, Postsecondary",Telephone Conversations,Every day,73.37,40,08/2018,55.8001,85.7408,11-9033.00
+Across occupations,Architectural and Engineering Managers,Telephone Conversations,Every day,92.26,20,08/2020,67.0666,98.5851,11-9041.00
+Across occupations,Biofuels/Biodiesel Technology and Product Development Managers,Telephone Conversations,Every day,67.4,36,07/2014,37.0647,87.8935,11-9041.01
+Across occupations,Food Service Managers,Telephone Conversations,Every day,80.11,34,08/2025,51.2017,93.9230,11-9051.00
+Across occupations,Gambling Managers,Telephone Conversations,Every day,56.84,27,08/2023,31.6970,78.8885,11-9071.00
+Across occupations,"Entertainment and Recreation Managers, Except Gambling",Telephone Conversations,Every day,66.38,30,08/2026,41.2347,84.7490,11-9072.00
+Across occupations,Lodging Managers,Telephone Conversations,Every day,91.55,15,07/2017,51.5290,99.1026,11-9081.00
+Across occupations,Medical and Health Services Managers,Telephone Conversations,Every day,92.86,28,08/2022,,,11-9111.00
+Across occupations,Natural Sciences Managers,Telephone Conversations,Every day,42.29,21,08/2021,15.6125,74.3781,11-9121.00
+Across occupations,Clinical Research Coordinators,Telephone Conversations,Every day,37.57,19,08/2021,14.1332,68.7471,11-9121.01
+Across occupations,Water Resource Specialists,Telephone Conversations,Every day,80.0,20,08/2020,,,11-9121.02
+Across occupations,Postmasters and Mail Superintendents,Telephone Conversations,Every day,89.59,28,07/2016,64.5111,97.6024,11-9131.00
+Across occupations,"Property, Real Estate, and Community Association Managers",Telephone Conversations,Every day,74.07,27,08/2026,,,11-9141.00
+Across occupations,Social and Community Service Managers,Telephone Conversations,Every day,98.19,23,08/2018,86.3058,99.7860,11-9151.00
+Across occupations,Emergency Management Directors,Telephone Conversations,Every day,80.95,21,08/2023,,,11-9161.00
+Across occupations,Funeral Home Managers,Telephone Conversations,Every day,100.0,20,08/2024,,,11-9171.00
+Across occupations,Fitness and Wellness Coordinators,Telephone Conversations,Every day,68.0,25,08/2022,,,11-9179.01
+Across occupations,Regulatory Affairs Managers,Telephone Conversations,Every day,63.64,22,08/2024,,,11-9199.01
+Across occupations,Compliance Managers,Telephone Conversations,Every day,80.77,26,08/2019,50.1466,94.6082,11-9199.02
+Across occupations,Loss Prevention Managers,Telephone Conversations,Every day,80.95,21,08/2019,,,11-9199.08
+Across occupations,Wind Energy Operations Managers,Telephone Conversations,Every day,100.0,21,08/2021,,,11-9199.09
+Across occupations,Wind Energy Development Managers,Telephone Conversations,Every day,85.19,19,07/2016,38.3388,98.1548,11-9199.10
+Across occupations,Brownfield Redevelopment Specialists and Site Managers,Telephone Conversations,Every day,68.18,22,08/2021,,,11-9199.11
+Across occupations,"Agents and Business Managers of Artists, Performers, and Athletes",Telephone Conversations,Every day,100.0,22,08/2020,,,13-1011.00
+Across occupations,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Telephone Conversations,Every day,94.74,19,08/2025,,,13-1023.00
+Across occupations,"Claims Adjusters, Examiners, and Investigators",Telephone Conversations,Every day,100.0,46,08/2022,,,13-1031.00
+Across occupations,"Insurance Appraisers, Auto Damage",Telephone Conversations,Every day,100.0,22,07/2016,,,13-1032.00
+Across occupations,Environmental Compliance Inspectors,Telephone Conversations,Every day,95.0,20,08/2021,,,13-1041.01
+Across occupations,Equal Opportunity Representatives and Officers,Telephone Conversations,Every day,87.73,42,07/2015,75.0885,94.4330,13-1041.03
+Across occupations,Government Property Inspectors and Investigators,Telephone Conversations,Every day,81.69,18,07/2016,43.0434,96.3409,13-1041.04
+Across occupations,Coroners,Telephone Conversations,Every day,100.0,19,08/2024,,,13-1041.06
+Across occupations,Regulatory Affairs Specialists,Telephone Conversations,Every day,62.96,27,08/2026,,,13-1041.07
+Across occupations,Customs Brokers,Telephone Conversations,Every day,100.0,19,08/2026,,,13-1041.08
+Across occupations,Cost Estimators,Telephone Conversations,Every day,80.0,20,08/2023,,,13-1051.00
+Across occupations,Human Resources Specialists,Telephone Conversations,Every day,100.0,38,08/2019,,,13-1071.00
+Across occupations,Farm Labor Contractors,Telephone Conversations,Every day,70.38,14,08/2026,45.9006,86.9392,13-1074.00
+Across occupations,Labor Relations Specialists,Telephone Conversations,Every day,78.95,19,08/2023,,,13-1075.00
+Across occupations,Logisticians,Telephone Conversations,Every day,100.0,23,07/2016,,,13-1081.00
+Across occupations,Logistics Engineers,Telephone Conversations,Every day,65.22,23,08/2025,,,13-1081.01
+Across occupations,Logistics Analysts,Telephone Conversations,Every day,81.82,22,08/2020,,,13-1081.02
+Across occupations,Project Management Specialists,Telephone Conversations,Every day,48.48,33,08/2026,,,13-1082.00
+Across occupations,Management Analysts,Telephone Conversations,Every day,89.47,19,08/2022,,,13-1111.00
+Across occupations,"Meeting, Convention, and Event Planners",Telephone Conversations,Every day,93.64,25,07/2016,73.3741,98.7455,13-1121.00
+Across occupations,Fundraisers,Telephone Conversations,Every day,95.24,21,08/2021,,,13-1131.00
+Across occupations,"Compensation, Benefits, and Job Analysis Specialists",Telephone Conversations,Every day,85.71,21,08/2024,,,13-1141.00
+Across occupations,Training and Development Specialists,Telephone Conversations,Every day,52.17,23,08/2022,,,13-1151.00
+Across occupations,Market Research Analysts and Marketing Specialists,Telephone Conversations,Every day,40.0,20,08/2026,,,13-1161.00
+Across occupations,Search Marketing Strategists,Telephone Conversations,Every day,39.13,23,08/2021,,,13-1161.01
+Across occupations,Business Continuity Planners,Telephone Conversations,Every day,71.43,21,08/2025,,,13-1199.04
+Across occupations,Sustainability Specialists,Telephone Conversations,Every day,71.43,21,08/2020,,,13-1199.05
+Across occupations,Online Merchants,Telephone Conversations,Every day,80.6,26,07/2014,61.0028,91.6932,13-1199.06
+Across occupations,Security Management Specialists,Telephone Conversations,Every day,83.33,18,08/2025,,,13-1199.07
+Across occupations,Accountants and Auditors,Telephone Conversations,Every day,72.41,29,08/2026,,,13-2011.00
+Across occupations,Appraisers of Personal and Business Property,Telephone Conversations,Every day,65.22,23,08/2025,,,13-2022.00
+Across occupations,Appraisers and Assessors of Real Estate,Telephone Conversations,Every day,69.57,23,08/2025,,,13-2023.00
+Across occupations,Budget Analysts,Telephone Conversations,Every day,63.65,15,08/2024,31.5518,86.9290,13-2031.00
+Across occupations,Credit Analysts,Telephone Conversations,Every day,68.42,19,08/2020,,,13-2041.00
+Across occupations,Personal Financial Advisors,Telephone Conversations,Every day,68.0,25,08/2024,,,13-2052.00
+Across occupations,Insurance Underwriters,Telephone Conversations,Every day,89.66,29,08/2018,,,13-2053.00
+Across occupations,Financial Examiners,Telephone Conversations,Every day,47.83,23,08/2020,,,13-2061.00
+Across occupations,Credit Counselors,Telephone Conversations,Every day,67.86,28,08/2026,,,13-2071.00
+Across occupations,Loan Officers,Telephone Conversations,Every day,100.0,22,08/2020,,,13-2072.00
+Across occupations,"Tax Examiners and Collectors, and Revenue Agents",Telephone Conversations,Every day,66.23,23,08/2022,37.7910,86.3556,13-2081.00
+Across occupations,Tax Preparers,Telephone Conversations,Every day,65.0,20,08/2025,,,13-2082.00
+Across occupations,Financial Quantitative Analysts,Telephone Conversations,Every day,44.44,18,08/2023,,,13-2099.01
+Across occupations,"Fraud Examiners, Investigators and Analysts",Telephone Conversations,Every day,45.83,24,08/2026,,,13-2099.04
+Across occupations,Computer Systems Analysts,Telephone Conversations,Every day,78.56,22,08/2023,49.2177,93.2657,15-1211.00
+Across occupations,Health Informatics Specialists,Telephone Conversations,Every day,80.95,21,08/2024,,,15-1211.01
+Across occupations,Information Security Analysts,Telephone Conversations,Every day,65.43,25,08/2018,37.2707,85.7770,15-1212.00
+Across occupations,Computer and Information Research Scientists,Telephone Conversations,Every day,63.93,17,08/2019,31.8374,87.0566,15-1221.00
+Across occupations,Computer Network Support Specialists,Telephone Conversations,Every day,93.38,42,07/2014,67.1118,98.9861,15-1231.00
+Across occupations,Computer Network Architects,Telephone Conversations,Every day,60.0,20,08/2024,,,15-1241.00
+Across occupations,Telecommunications Engineering Specialists,Telephone Conversations,Every day,93.33,30,08/2026,,,15-1241.01
+Across occupations,Database Architects,Telephone Conversations,Every day,47.62,21,08/2023,,,15-1243.00
+Across occupations,Data Warehousing Specialists,Telephone Conversations,Every day,50.0,22,08/2018,,,15-1243.01
+Across occupations,Network and Computer Systems Administrators,Telephone Conversations,Every day,76.67,30,08/2026,,,15-1244.00
+Across occupations,Computer Programmers,Telephone Conversations,Every day,33.29,22,08/2018,9.6159,70.0669,15-1251.00
+Across occupations,Software Quality Assurance Analysts and Testers,Telephone Conversations,Every day,42.42,33,08/2022,,,15-1253.00
+Across occupations,Web Developers,Telephone Conversations,Every day,41.67,24,07/2017,,,15-1254.00
+Across occupations,Video Game Designers,Telephone Conversations,Every day,10.0,20,08/2022,,,15-1255.01
+Across occupations,Web Administrators,Telephone Conversations,Every day,50.0,20,08/2018,,,15-1299.01
+Across occupations,Geographic Information Systems Technologists and Technicians,Telephone Conversations,Every day,16.19,16,08/2026,3.8600,48.1723,15-1299.02
+Across occupations,Document Management Specialists,Telephone Conversations,Every day,73.68,19,08/2021,,,15-1299.03
+Across occupations,Penetration Testers,Telephone Conversations,Every day,52.63,19,08/2026,,,15-1299.04
+Across occupations,Information Security Engineers,Telephone Conversations,Every day,73.68,19,08/2025,,,15-1299.05
+Across occupations,Digital Forensics Analysts,Telephone Conversations,Every day,57.69,26,08/2026,,,15-1299.06
+Across occupations,Blockchain Engineers,Telephone Conversations,Every day,50.0,14,08/2026,,,15-1299.07
+Across occupations,Computer Systems Engineers/Architects,Telephone Conversations,Every day,60.0,20,08/2024,,,15-1299.08
+Across occupations,Information Technology Project Managers,Telephone Conversations,Every day,80.0,20,08/2019,,,15-1299.09
+Across occupations,Actuaries,Telephone Conversations,Every day,48.48,33,08/2026,,,15-2011.00
+Across occupations,Mathematicians,Telephone Conversations,Every day,15.79,19,08/2025,,,15-2021.00
+Across occupations,Operations Research Analysts,Telephone Conversations,Every day,28.57,21,08/2024,,,15-2031.00
+Across occupations,Statisticians,Telephone Conversations,Every day,50.0,18,08/2024,,,15-2041.00
+Across occupations,Biostatisticians,Telephone Conversations,Every day,29.17,24,08/2021,,,15-2041.01
+Across occupations,Data Scientists,Telephone Conversations,Every day,27.27,22,08/2026,,,15-2051.00
+Across occupations,Business Intelligence Analysts,Telephone Conversations,Every day,36.84,19,08/2024,,,15-2051.01
+Across occupations,Clinical Data Managers,Telephone Conversations,Every day,50.0,20,07/2016,,,15-2051.02
+Across occupations,Bioinformatics Technicians,Telephone Conversations,Every day,10.22,22,07/2014,2.3180,35.3411,15-2099.01
+Across occupations,"Architects, Except Landscape and Naval",Telephone Conversations,Every day,82.61,23,08/2026,,,17-1011.00
+Across occupations,Landscape Architects,Telephone Conversations,Every day,65.0,20,08/2025,,,17-1012.00
+Across occupations,Cartographers and Photogrammetrists,Telephone Conversations,Every day,68.29,16,08/2018,42.2563,86.3758,17-1021.00
+Across occupations,Surveyors,Telephone Conversations,Every day,75.0,20,08/2023,,,17-1022.00
+Across occupations,Geodetic Surveyors,Telephone Conversations,Every day,54.17,24,08/2022,,,17-1022.01
+Across occupations,Agricultural Engineers,Telephone Conversations,Every day,35.0,20,08/2024,,,17-2021.00
+Across occupations,Bioengineers and Biomedical Engineers,Telephone Conversations,Every day,17.39,23,08/2024,,,17-2031.00
+Across occupations,Chemical Engineers,Telephone Conversations,Every day,52.17,23,08/2025,,,17-2041.00
+Across occupations,Civil Engineers,Telephone Conversations,Every day,90.48,21,08/2021,,,17-2051.00
+Across occupations,Transportation Engineers,Telephone Conversations,Every day,86.36,22,08/2023,,,17-2051.01
+Across occupations,Water/Wastewater Engineers,Telephone Conversations,Every day,78.26,23,08/2020,,,17-2051.02
+Across occupations,Computer Hardware Engineers,Telephone Conversations,Every day,39.29,28,08/2021,,,17-2061.00
+Across occupations,Electrical Engineers,Telephone Conversations,Every day,79.94,19,08/2023,44.3559,95.2222,17-2071.00
+Across occupations,"Electronics Engineers, Except Computer",Telephone Conversations,Every day,26.11,19,08/2022,9.6424,53.9239,17-2072.00
+Across occupations,Radio Frequency Identification Device Specialists,Telephone Conversations,Every day,68.75,30,07/2015,43.8985,86.0781,17-2072.01
+Across occupations,Environmental Engineers,Telephone Conversations,Every day,88.89,18,08/2024,,,17-2081.00
+Across occupations,Fire-Prevention and Protection Engineers,Telephone Conversations,Every day,70.83,24,08/2025,,,17-2111.02
+Across occupations,Industrial Engineers,Telephone Conversations,Every day,73.45,22,08/2020,47.0968,89.5783,17-2112.00
+Across occupations,Human Factors Engineers and Ergonomists,Telephone Conversations,Every day,73.68,19,08/2024,,,17-2112.01
+Across occupations,Validation Engineers,Telephone Conversations,Every day,52.63,19,08/2018,,,17-2112.02
+Across occupations,Manufacturing Engineers,Telephone Conversations,Every day,61.54,26,07/2017,,,17-2112.03
+Across occupations,Marine Engineers and Naval Architects,Telephone Conversations,Every day,58.82,17,08/2025,,,17-2121.00
+Across occupations,Materials Engineers,Telephone Conversations,Every day,64.0,25,08/2026,,,17-2131.00
+Across occupations,Mechanical Engineers,Telephone Conversations,Every day,48.83,28,08/2024,28.7519,69.2985,17-2141.00
+Across occupations,Fuel Cell Engineers,Telephone Conversations,Every day,40.91,22,08/2022,,,17-2141.01
+Across occupations,Automotive Engineers,Telephone Conversations,Every day,70.0,20,08/2022,,,17-2141.02
+Across occupations,"Mining and Geological Engineers, Including Mining Safety Engineers",Telephone Conversations,Every day,43.99,19,08/2018,16.0829,76.2986,17-2151.00
+Across occupations,Nuclear Engineers,Telephone Conversations,Every day,65.0,20,08/2024,,,17-2161.00
+Across occupations,Petroleum Engineers,Telephone Conversations,Every day,87.35,19,08/2020,61.1720,96.8025,17-2171.00
+Across occupations,"Energy Engineers, Except Wind and Solar",Telephone Conversations,Every day,75.0,20,08/2026,,,17-2199.03
+Across occupations,Mechatronics Engineers,Telephone Conversations,Every day,40.09,20,08/2022,15.7975,70.4759,17-2199.05
+Across occupations,Microsystems Engineers,Telephone Conversations,Every day,51.6,18,07/2016,22.8017,79.3747,17-2199.06
+Across occupations,Photonics Engineers,Telephone Conversations,Every day,30.43,23,08/2018,,,17-2199.07
+Across occupations,Robotics Engineers,Telephone Conversations,Every day,60.0,30,08/2018,,,17-2199.08
+Across occupations,Nanosystems Engineers,Telephone Conversations,Every day,33.33,21,08/2023,,,17-2199.09
+Across occupations,Wind Energy Engineers,Telephone Conversations,Every day,48.59,37,07/2012,30.4856,67.0738,17-2199.10
+Across occupations,Solar Energy Systems Engineers,Telephone Conversations,Every day,89.29,28,08/2023,,,17-2199.11
+Across occupations,Architectural and Civil Drafters,Telephone Conversations,Every day,58.22,19,08/2026,27.6699,83.5398,17-3011.00
+Across occupations,Electrical and Electronics Drafters,Telephone Conversations,Every day,40.37,70,08/2022,22.0163,61.8853,17-3012.00
+Across occupations,Mechanical Drafters,Telephone Conversations,Every day,27.57,18,08/2026,11.1501,53.5952,17-3013.00
+Across occupations,Aerospace Engineering and Operations Technologists and Technicians,Telephone Conversations,Every day,73.85,17,08/2019,45.1278,90.6486,17-3021.00
+Across occupations,Civil Engineering Technologists and Technicians,Telephone Conversations,Every day,56.39,30,07/2017,25.9214,82.6905,17-3022.00
+Across occupations,Electrical and Electronic Engineering Technologists and Technicians,Telephone Conversations,Every day,27.44,25,08/2026,6.5175,67.2373,17-3023.00
+Across occupations,Electro-Mechanical and Mechatronics Technologists and Technicians,Telephone Conversations,Every day,59.57,42,08/2022,26.1594,85.9732,17-3024.00
+Across occupations,Robotics Technicians,Telephone Conversations,Every day,50.0,22,08/2018,,,17-3024.01
+Across occupations,Industrial Engineering Technologists and Technicians,Telephone Conversations,Every day,76.04,17,08/2026,49.9613,90.9764,17-3026.00
+Across occupations,Nanotechnology Engineering Technologists and Technicians,Telephone Conversations,Every day,10.0,20,08/2025,,,17-3026.01
+Across occupations,Mechanical Engineering Technologists and Technicians,Telephone Conversations,Every day,50.3,34,08/2022,30.8338,69.6835,17-3027.00
+Across occupations,Automotive Engineering Technicians,Telephone Conversations,Every day,48.15,27,07/2016,,,17-3027.01
+Across occupations,Calibration Technologists and Technicians,Telephone Conversations,Every day,28.4,15,08/2026,6.8031,68.3120,17-3028.00
+Across occupations,Non-Destructive Testing Specialists,Telephone Conversations,Every day,50.0,18,08/2023,,,17-3029.01
+Across occupations,Photonics Technicians,Telephone Conversations,Every day,54.55,22,08/2024,,,17-3029.08
+Across occupations,Surveying and Mapping Technicians,Telephone Conversations,Every day,38.91,37,08/2026,21.4614,59.7515,17-3031.00
+Across occupations,Animal Scientists,Telephone Conversations,Every day,73.91,23,08/2022,,,19-1011.00
+Across occupations,Food Scientists and Technologists,Telephone Conversations,Every day,70.0,20,08/2025,,,19-1012.00
+Across occupations,Soil and Plant Scientists,Telephone Conversations,Every day,42.86,21,08/2021,,,19-1013.00
+Across occupations,Biochemists and Biophysicists,Telephone Conversations,Every day,22.22,18,08/2020,,,19-1021.00
+Across occupations,Microbiologists,Telephone Conversations,Every day,47.37,19,08/2024,,,19-1022.00
+Across occupations,Zoologists and Wildlife Biologists,Telephone Conversations,Every day,55.17,29,08/2026,,,19-1023.00
+Across occupations,Molecular and Cellular Biologists,Telephone Conversations,Every day,7.69,26,08/2021,,,19-1029.02
+Across occupations,Geneticists,Telephone Conversations,Every day,8.0,25,08/2021,,,19-1029.03
+Across occupations,Biologists,Telephone Conversations,Every day,26.02,16,08/2025,7.9147,58.9934,19-1029.04
+Across occupations,Conservation Scientists,Telephone Conversations,Every day,73.91,23,08/2022,,,19-1031.00
+Across occupations,Range Managers,Telephone Conversations,Every day,58.33,24,08/2026,,,19-1031.02
+Across occupations,Park Naturalists,Telephone Conversations,Every day,55.56,27,08/2026,,,19-1031.03
+Across occupations,Foresters,Telephone Conversations,Every day,69.39,49,08/2026,,,19-1032.00
+Across occupations,Epidemiologists,Telephone Conversations,Every day,66.67,18,08/2023,,,19-1041.00
+Across occupations,"Medical Scientists, Except Epidemiologists",Telephone Conversations,Every day,22.34,26,08/2021,4.6738,62.8057,19-1042.00
+Across occupations,Astronomers,Telephone Conversations,Every day,4.35,23,08/2024,,,19-2011.00
+Across occupations,Physicists,Telephone Conversations,Every day,26.67,30,08/2026,,,19-2012.00
+Across occupations,Atmospheric and Space Scientists,Telephone Conversations,Every day,60.0,20,08/2024,,,19-2021.00
+Across occupations,Chemists,Telephone Conversations,Every day,40.37,18,08/2023,15.8229,70.9237,19-2031.00
+Across occupations,Materials Scientists,Telephone Conversations,Every day,42.86,21,08/2024,,,19-2032.00
+Across occupations,"Environmental Scientists and Specialists, Including Health",Telephone Conversations,Every day,75.32,30,08/2023,40.8967,93.0850,19-2041.00
+Across occupations,Climate Change Policy Analysts,Telephone Conversations,Every day,63.64,22,08/2021,,,19-2041.01
+Across occupations,Environmental Restoration Planners,Telephone Conversations,Every day,68.18,22,08/2021,,,19-2041.02
+Across occupations,Industrial Ecologists,Telephone Conversations,Every day,40.91,22,08/2021,,,19-2041.03
+Across occupations,"Geoscientists, Except Hydrologists and Geographers",Telephone Conversations,Every day,42.31,26,08/2026,,,19-2042.00
+Across occupations,Hydrologists,Telephone Conversations,Every day,38.1,21,08/2026,,,19-2043.00
+Across occupations,Remote Sensing Scientists and Technologists,Telephone Conversations,Every day,41.67,24,08/2023,,,19-2099.01
+Across occupations,Economists,Telephone Conversations,Every day,54.17,24,08/2024,,,19-3011.00
+Across occupations,Environmental Economists,Telephone Conversations,Every day,0.0,27,08/2020,,,19-3011.01
+Across occupations,Survey Researchers,Telephone Conversations,Every day,50.0,26,08/2025,,,19-3022.00
+Across occupations,Industrial-Organizational Psychologists,Telephone Conversations,Every day,64.0,25,08/2023,,,19-3032.00
+Across occupations,Clinical and Counseling Psychologists,Telephone Conversations,Every day,52.0,25,08/2024,,,19-3033.00
+Across occupations,School Psychologists,Telephone Conversations,Every day,69.23,26,08/2026,,,19-3034.00
+Across occupations,Neuropsychologists,Telephone Conversations,Every day,44.0,25,08/2024,,,19-3039.02
+Across occupations,Clinical Neuropsychologists,Telephone Conversations,Every day,26.09,23,08/2024,,,19-3039.03
+Across occupations,Sociologists,Telephone Conversations,Every day,10.53,19,08/2023,,,19-3041.00
+Across occupations,Urban and Regional Planners,Telephone Conversations,Every day,76.0,25,08/2021,,,19-3051.00
+Across occupations,Anthropologists and Archeologists,Telephone Conversations,Every day,23.53,17,08/2024,,,19-3091.00
+Across occupations,Geographers,Telephone Conversations,Every day,10.0,20,08/2023,,,19-3092.00
+Across occupations,Historians,Telephone Conversations,Every day,8.11,20,08/2025,2.0834,26.8204,19-3093.00
+Across occupations,Political Scientists,Telephone Conversations,Every day,16.0,25,08/2022,,,19-3094.00
+Across occupations,Transportation Planners,Telephone Conversations,Every day,73.68,19,08/2023,,,19-3099.01
+Across occupations,Agricultural Technicians,Telephone Conversations,Every day,28.25,18,08/2024,12.8172,51.3138,19-4012.00
+Across occupations,Precision Agriculture Technicians,Telephone Conversations,Every day,86.36,22,08/2023,,,19-4012.01
+Across occupations,Food Science Technicians,Telephone Conversations,Every day,24.95,16,08/2023,9.1978,52.1758,19-4013.00
+Across occupations,Biological Technicians,Telephone Conversations,Every day,25.13,16,08/2026,7.6890,57.5037,19-4021.00
+Across occupations,Chemical Technicians,Telephone Conversations,Every day,16.39,17,08/2021,3.0636,54.8774,19-4031.00
+Across occupations,"Environmental Science and Protection Technicians, Including Health",Telephone Conversations,Every day,68.18,22,08/2023,,,19-4042.00
+Across occupations,Nuclear Monitoring Technicians,Telephone Conversations,Every day,85.55,37,07/2014,71.0786,93.4527,19-4051.02
+Across occupations,Social Science Research Assistants,Telephone Conversations,Every day,12.97,28,08/2019,3.9383,35.1210,19-4061.00
+Across occupations,Forest and Conservation Technicians,Telephone Conversations,Every day,67.4,31,08/2018,36.3357,88.2168,19-4071.00
+Across occupations,Quality Control Analysts,Telephone Conversations,Every day,19.74,17,08/2020,6.3187,47.2725,19-4099.01
+Across occupations,Remote Sensing Technicians,Telephone Conversations,Every day,33.24,19,07/2012,8.2255,73.4514,19-4099.03
+Across occupations,Occupational Health and Safety Specialists,Telephone Conversations,Every day,73.91,23,08/2024,,,19-5011.00
+Across occupations,Occupational Health and Safety Technicians,Telephone Conversations,Every day,85.0,20,08/2024,,,19-5012.00
+Across occupations,Substance Abuse and Behavioral Disorder Counselors,Telephone Conversations,Every day,63.64,22,08/2026,,,21-1011.00
+Across occupations,"Educational, Guidance, and Career Counselors and Advisors",Telephone Conversations,Every day,95.62,30,08/2024,85.5515,98.7706,21-1012.00
+Across occupations,Marriage and Family Therapists,Telephone Conversations,Every day,53.57,28,08/2026,,,21-1013.00
+Across occupations,Mental Health Counselors,Telephone Conversations,Every day,59.26,27,08/2025,,,21-1014.00
+Across occupations,Rehabilitation Counselors,Telephone Conversations,Every day,97.06,34,08/2026,,,21-1015.00
+Across occupations,"Child, Family, and School Social Workers",Telephone Conversations,Every day,95.03,21,08/2018,66.7792,99.4530,21-1021.00
+Across occupations,Healthcare Social Workers,Telephone Conversations,Every day,100.0,26,08/2021,,,21-1022.00
+Across occupations,Mental Health and Substance Abuse Social Workers,Telephone Conversations,Every day,79.69,23,08/2021,58.4276,91.6349,21-1023.00
+Across occupations,Health Education Specialists,Telephone Conversations,Every day,76.53,19,08/2019,39.0629,94.3126,21-1091.00
+Across occupations,Probation Officers and Correctional Treatment Specialists,Telephone Conversations,Every day,85.67,35,08/2020,71.7321,93.3742,21-1092.00
+Across occupations,Social and Human Service Assistants,Telephone Conversations,Every day,82.04,27,08/2020,62.9524,92.4730,21-1093.00
+Across occupations,Community Health Workers,Telephone Conversations,Every day,99.63,16,08/2026,96.5980,99.9615,21-1094.00
+Across occupations,Clergy,Telephone Conversations,Every day,75.35,23,08/2023,48.4997,90.8420,21-2011.00
+Across occupations,"Directors, Religious Activities and Education",Telephone Conversations,Every day,47.33,17,08/2023,21.7025,74.4462,21-2021.00
+Across occupations,Lawyers,Telephone Conversations,Every day,88.6,23,08/2024,62.3919,97.3256,23-1011.00
+Across occupations,"Administrative Law Judges, Adjudicators, and Hearing Officers",Telephone Conversations,Every day,32.35,34,08/2026,,,23-1021.00
+Across occupations,"Arbitrators, Mediators, and Conciliators",Telephone Conversations,Every day,21.05,19,08/2024,,,23-1022.00
+Across occupations,"Judges, Magistrate Judges, and Magistrates",Telephone Conversations,Every day,57.59,20,08/2020,27.3447,83.0514,23-1023.00
+Across occupations,Paralegals and Legal Assistants,Telephone Conversations,Every day,72.8,18,08/2024,36.4759,92.5782,23-2011.00
+Across occupations,"Title Examiners, Abstractors, and Searchers",Telephone Conversations,Every day,62.39,22,08/2026,38.1428,81.6975,23-2093.00
+Across occupations,"Business Teachers, Postsecondary",Telephone Conversations,Every day,31.94,36,08/2019,12.2699,61.1711,25-1011.00
+Across occupations,"Computer Science Teachers, Postsecondary",Telephone Conversations,Every day,39.42,31,08/2019,17.2272,67.0402,25-1021.00
+Across occupations,"Mathematical Science Teachers, Postsecondary",Telephone Conversations,Every day,2.68,41,08/2019,0.4307,14.9393,25-1022.00
+Across occupations,"Architecture Teachers, Postsecondary",Telephone Conversations,Every day,14.33,27,08/2019,3.0566,46.9989,25-1031.00
+Across occupations,"Engineering Teachers, Postsecondary",Telephone Conversations,Every day,17.22,21,08/2019,5.4538,42.8663,25-1032.00
+Across occupations,"Biological Science Teachers, Postsecondary",Telephone Conversations,Every day,0.33,43,08/2019,0.0750,1.4783,25-1042.00
+Across occupations,"Forestry and Conservation Science Teachers, Postsecondary",Telephone Conversations,Every day,27.2,18,08/2020,13.4244,47.3715,25-1043.00
+Across occupations,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",Telephone Conversations,Every day,13.89,36,08/2019,3.6413,40.7834,25-1051.00
+Across occupations,"Chemistry Teachers, Postsecondary",Telephone Conversations,Every day,29.55,33,08/2019,12.0901,56.1255,25-1052.00
+Across occupations,"Environmental Science Teachers, Postsecondary",Telephone Conversations,Every day,14.6,49,08/2019,4.4248,38.7127,25-1053.00
+Across occupations,"Physics Teachers, Postsecondary",Telephone Conversations,Every day,17.25,41,08/2019,6.2097,39.6398,25-1054.00
+Across occupations,"Anthropology and Archeology Teachers, Postsecondary",Telephone Conversations,Every day,4.76,21,08/2025,,,25-1061.00
+Across occupations,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",Telephone Conversations,Every day,0.9,40,08/2019,0.1818,4.3714,25-1062.00
+Across occupations,"Economics Teachers, Postsecondary",Telephone Conversations,Every day,18.78,25,08/2019,5.2163,49.2813,25-1063.00
+Across occupations,"Geography Teachers, Postsecondary",Telephone Conversations,Every day,13.91,38,08/2019,4.2770,36.8841,25-1064.00
+Across occupations,"Political Science Teachers, Postsecondary",Telephone Conversations,Every day,28.66,37,08/2019,9.2359,61.3264,25-1065.00
+Across occupations,"Psychology Teachers, Postsecondary",Telephone Conversations,Every day,11.18,29,08/2019,2.8489,35.0815,25-1066.00
+Across occupations,"Sociology Teachers, Postsecondary",Telephone Conversations,Every day,11.18,34,08/2019,2.6371,36.8849,25-1067.00
+Across occupations,"Health Specialties Teachers, Postsecondary",Telephone Conversations,Every day,48.5,19,08/2019,18.6332,79.4785,25-1071.00
+Across occupations,"Nursing Instructors and Teachers, Postsecondary",Telephone Conversations,Every day,40.79,35,08/2019,19.2068,66.6173,25-1072.00
+Across occupations,"Education Teachers, Postsecondary",Telephone Conversations,Every day,41.38,18,08/2019,18.4717,68.7393,25-1081.00
+Across occupations,"Criminal Justice and Law Enforcement Teachers, Postsecondary",Telephone Conversations,Every day,53.34,22,08/2019,26.2135,78.6192,25-1111.00
+Across occupations,"Law Teachers, Postsecondary",Telephone Conversations,Every day,3.85,26,08/2026,,,25-1112.00
+Across occupations,"Art, Drama, and Music Teachers, Postsecondary",Telephone Conversations,Every day,13.42,56,08/2019,5.2086,30.4388,25-1121.00
+Across occupations,"Communications Teachers, Postsecondary",Telephone Conversations,Every day,13.04,23,08/2026,,,25-1122.00
+Across occupations,"English Language and Literature Teachers, Postsecondary",Telephone Conversations,Every day,7.99,34,08/2019,1.8138,28.9895,25-1123.00
+Across occupations,"Foreign Language and Literature Teachers, Postsecondary",Telephone Conversations,Every day,12.47,23,08/2019,1.7995,52.5415,25-1124.00
+Across occupations,"History Teachers, Postsecondary",Telephone Conversations,Every day,11.01,22,08/2019,1.7764,45.8536,25-1125.00
+Across occupations,"Philosophy and Religion Teachers, Postsecondary",Telephone Conversations,Every day,23.54,32,08/2019,7.5356,53.7580,25-1126.00
+Across occupations,"Family and Consumer Sciences Teachers, Postsecondary",Telephone Conversations,Every day,33.64,27,08/2019,12.3270,64.6427,25-1192.00
+Across occupations,"Recreation and Fitness Studies Teachers, Postsecondary",Telephone Conversations,Every day,29.08,35,08/2019,12.3082,54.4901,25-1193.00
+Across occupations,"Career/Technical Education Teachers, Postsecondary",Telephone Conversations,Every day,24.12,41,08/2019,12.1624,42.1920,25-1194.00
+Across occupations,"Preschool Teachers, Except Special Education",Telephone Conversations,Every day,7.38,31,08/2019,0.9883,38.8590,25-2011.00
+Across occupations,"Kindergarten Teachers, Except Special Education",Telephone Conversations,Every day,22.97,39,08/2018,10.1399,44.0587,25-2012.00
+Across occupations,"Middle School Teachers, Except Special and Career/Technical Education",Telephone Conversations,Every day,9.35,22,08/2024,1.3655,43.4275,25-2022.00
+Across occupations,"Career/Technical Education Teachers, Middle School",Telephone Conversations,Every day,2.45,26,08/2026,0.7418,7.7833,25-2023.00
+Across occupations,"Secondary School Teachers, Except Special and Career/Technical Education",Telephone Conversations,Every day,24.2,34,08/2025,7.6020,55.3388,25-2031.00
+Across occupations,"Career/Technical Education Teachers, Secondary School",Telephone Conversations,Every day,21.98,38,08/2025,8.1665,47.1626,25-2032.00
+Across occupations,"Special Education Teachers, Preschool",Telephone Conversations,Every day,28.57,23,08/2026,11.8340,54.3858,25-2051.00
+Across occupations,"Special Education Teachers, Kindergarten",Telephone Conversations,Every day,13.69,25,08/2026,2.6995,47.5545,25-2055.00
+Across occupations,"Special Education Teachers, Elementary School",Telephone Conversations,Every day,21.82,26,08/2025,7.0722,50.5678,25-2056.00
+Across occupations,"Special Education Teachers, Middle School",Telephone Conversations,Every day,16.08,27,08/2026,3.1044,53.3952,25-2057.00
+Across occupations,"Special Education Teachers, Secondary School",Telephone Conversations,Every day,19.94,33,08/2025,6.1450,48.6412,25-2058.00
+Across occupations,Adapted Physical Education Specialists,Telephone Conversations,Every day,9.09,22,08/2026,,,25-2059.01
+Across occupations,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",Telephone Conversations,Every day,14.61,22,08/2018,4.1421,40.3784,25-3011.00
+Across occupations,Self-Enrichment Teachers,Telephone Conversations,Every day,0.86,32,08/2019,0.1978,3.6938,25-3021.00
+Across occupations,Tutors,Telephone Conversations,Every day,14.29,21,08/2022,,,25-3041.00
+Across occupations,Archivists,Telephone Conversations,Every day,39.29,28,08/2024,,,25-4011.00
+Across occupations,Curators,Telephone Conversations,Every day,76.24,35,08/2018,56.8609,88.6501,25-4012.00
+Across occupations,Museum Technicians and Conservators,Telephone Conversations,Every day,20.0,25,08/2026,,,25-4013.00
+Across occupations,Librarians and Media Collections Specialists,Telephone Conversations,Every day,24.0,25,08/2026,,,25-4022.00
+Across occupations,Library Technicians,Telephone Conversations,Every day,60.42,36,07/2017,39.7611,77.9249,25-4031.00
+Across occupations,Farm and Home Management Educators,Telephone Conversations,Every day,88.89,27,08/2022,,,25-9021.00
+Across occupations,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Telephone Conversations,Every day,3.24,21,08/2024,0.8364,11.7570,25-9042.00
+Across occupations,"Teaching Assistants, Special Education",Telephone Conversations,Every day,1.98,29,08/2025,0.2248,15.3850,25-9043.00
+Across occupations,"Teaching Assistants, Postsecondary",Telephone Conversations,Every day,3.75,32,07/2016,0.8870,14.4768,25-9044.00
+Across occupations,Art Directors,Telephone Conversations,Every day,40.32,16,08/2023,18.2691,67.1243,27-1011.00
+Across occupations,Craft Artists,Telephone Conversations,Every day,19.05,21,08/2025,,,27-1012.00
+Across occupations,"Fine Artists, Including Painters, Sculptors, and Illustrators",Telephone Conversations,Every day,28.69,17,07/2017,9.2192,61.4399,27-1013.00
+Across occupations,Commercial and Industrial Designers,Telephone Conversations,Every day,70.29,18,08/2019,28.5168,93.3477,27-1021.00
+Across occupations,Fashion Designers,Telephone Conversations,Every day,28.49,21,08/2024,12.5745,52.4610,27-1022.00
+Across occupations,Floral Designers,Telephone Conversations,Every day,95.45,22,08/2026,,,27-1023.00
+Across occupations,Graphic Designers,Telephone Conversations,Every day,52.63,19,08/2023,,,27-1024.00
+Across occupations,Interior Designers,Telephone Conversations,Every day,87.5,24,08/2024,,,27-1025.00
+Across occupations,Merchandise Displayers and Window Trimmers,Telephone Conversations,Every day,66.57,20,07/2015,27.8551,91.1269,27-1026.00
+Across occupations,Set and Exhibit Designers,Telephone Conversations,Every day,36.84,19,08/2021,,,27-1027.00
+Across occupations,Actors,Telephone Conversations,Every day,8.57,35,08/2026,,,27-2011.00
+Across occupations,Producers and Directors,Telephone Conversations,Every day,85.09,38,08/2022,63.7781,94.8684,27-2012.00
+Across occupations,Media Programming Directors,Telephone Conversations,Every day,49.67,19,08/2023,21.1128,78.4498,27-2012.03
+Across occupations,Talent Directors,Telephone Conversations,Every day,78.55,20,08/2019,41.7427,94.9256,27-2012.04
+Across occupations,Media Technical Directors/Managers,Telephone Conversations,Every day,93.86,17,08/2019,64.9342,99.2125,27-2012.05
+Across occupations,Athletes and Sports Competitors,Telephone Conversations,Every day,40.96,24,07/2016,18.3123,68.2153,27-2021.00
+Across occupations,Coaches and Scouts,Telephone Conversations,Every day,44.69,39,08/2019,20.8878,71.2082,27-2022.00
+Across occupations,"Umpires, Referees, and Other Sports Officials",Telephone Conversations,Every day,9.52,21,08/2021,,,27-2023.00
+Across occupations,Dancers,Telephone Conversations,Every day,2.91,16,08/2019,0.3371,21.0002,27-2031.00
+Across occupations,Choreographers,Telephone Conversations,Every day,47.62,21,08/2024,,,27-2032.00
+Across occupations,Music Directors and Composers,Telephone Conversations,Every day,41.72,45,08/2022,21.4616,65.2199,27-2041.00
+Across occupations,Musicians and Singers,Telephone Conversations,Every day,4.18,48,08/2022,0.8201,18.7184,27-2042.00
+Across occupations,"Disc Jockeys, Except Radio",Telephone Conversations,Every day,25.0,24,08/2026,,,27-2091.00
+Across occupations,Broadcast Announcers and Radio Disc Jockeys,Telephone Conversations,Every day,67.29,16,08/2025,34.6134,88.8851,27-3011.00
+Across occupations,"News Analysts, Reporters, and Journalists",Telephone Conversations,Every day,76.22,20,08/2026,50.5325,90.9548,27-3023.00
+Across occupations,Public Relations Specialists,Telephone Conversations,Every day,86.36,22,08/2022,,,27-3031.00
+Across occupations,Editors,Telephone Conversations,Every day,67.54,19,08/2026,46.7958,83.1123,27-3041.00
+Across occupations,Writers and Authors,Telephone Conversations,Every day,27.78,18,08/2026,,,27-3043.00
+Across occupations,"Poets, Lyricists and Creative Writers",Telephone Conversations,Every day,9.52,21,08/2024,,,27-3043.05
+Across occupations,Interpreters and Translators,Telephone Conversations,Every day,32.81,20,08/2021,11.8412,63.9747,27-3091.00
+Across occupations,Court Reporters and Simultaneous Captioners,Telephone Conversations,Every day,19.05,21,08/2026,,,27-3092.00
+Across occupations,Audio and Video Technicians,Telephone Conversations,Every day,39.46,22,08/2018,15.4078,69.9905,27-4011.00
+Across occupations,Broadcast Technicians,Telephone Conversations,Every day,22.83,12,08/2026,3.7023,69.4744,27-4012.00
+Across occupations,Sound Engineering Technicians,Telephone Conversations,Every day,38.1,21,08/2025,,,27-4014.00
+Across occupations,Photographers,Telephone Conversations,Every day,85.71,21,08/2021,,,27-4021.00
+Across occupations,"Camera Operators, Television, Video, and Film",Telephone Conversations,Every day,64.03,19,08/2019,26.7770,89.6497,27-4031.00
+Across occupations,Film and Video Editors,Telephone Conversations,Every day,57.74,19,08/2020,25.2864,84.6508,27-4032.00
+Across occupations,Chiropractors,Telephone Conversations,Every day,48.85,18,08/2026,21.3218,77.0876,29-1011.00
+Across occupations,"Dentists, General",Telephone Conversations,Every day,31.0,20,08/2026,10.4926,63.2581,29-1021.00
+Across occupations,Oral and Maxillofacial Surgeons,Telephone Conversations,Every day,61.54,26,08/2026,,,29-1022.00
+Across occupations,Orthodontists,Telephone Conversations,Every day,43.45,21,08/2023,20.7988,69.2144,29-1023.00
+Across occupations,Prosthodontists,Telephone Conversations,Every day,69.2,15,08/2024,36.8874,89.6197,29-1024.00
+Across occupations,Dietitians and Nutritionists,Telephone Conversations,Every day,73.33,30,08/2021,,,29-1031.00
+Across occupations,Optometrists,Telephone Conversations,Every day,40.0,20,08/2021,,,29-1041.00
+Across occupations,Pharmacists,Telephone Conversations,Every day,85.71,28,08/2026,,,29-1051.00
+Across occupations,Physician Assistants,Telephone Conversations,Every day,83.78,37,08/2021,,,29-1071.00
+Across occupations,Anesthesiologist Assistants,Telephone Conversations,Every day,33.33,27,08/2026,,,29-1071.01
+Across occupations,Podiatrists,Telephone Conversations,Every day,55.33,27,08/2022,23.9913,82.9363,29-1081.00
+Across occupations,Occupational Therapists,Telephone Conversations,Every day,40.91,22,08/2021,,,29-1122.00
+Across occupations,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Telephone Conversations,Every day,39.13,23,08/2021,,,29-1122.01
+Across occupations,Physical Therapists,Telephone Conversations,Every day,56.64,25,08/2020,31.7904,78.5406,29-1123.00
+Across occupations,Radiation Therapists,Telephone Conversations,Every day,81.95,36,07/2013,61.3745,92.8424,29-1124.00
+Across occupations,Recreational Therapists,Telephone Conversations,Every day,43.24,37,08/2022,,,29-1125.00
+Across occupations,Speech-Language Pathologists,Telephone Conversations,Every day,19.41,21,08/2022,4.7479,53.7977,29-1127.00
+Across occupations,Exercise Physiologists,Telephone Conversations,Every day,72.0,25,08/2026,,,29-1128.00
+Across occupations,Art Therapists,Telephone Conversations,Every day,42.86,35,08/2026,,,29-1129.01
+Across occupations,Music Therapists,Telephone Conversations,Every day,26.92,26,08/2021,,,29-1129.02
+Across occupations,Veterinarians,Telephone Conversations,Every day,96.67,24,08/2020,76.5289,99.6152,29-1131.00
+Across occupations,Registered Nurses,Telephone Conversations,Every day,95.7,34,08/2021,83.9184,98.9553,29-1141.00
+Across occupations,Acute Care Nurses,Telephone Conversations,Every day,95.0,20,08/2025,,,29-1141.01
+Across occupations,Advanced Practice Psychiatric Nurses,Telephone Conversations,Every day,77.27,22,08/2023,,,29-1141.02
+Across occupations,Critical Care Nurses,Telephone Conversations,Every day,96.3,27,08/2021,,,29-1141.03
+Across occupations,Clinical Nurse Specialists,Telephone Conversations,Every day,90.0,20,08/2025,,,29-1141.04
+Across occupations,Nurse Anesthetists,Telephone Conversations,Every day,61.54,26,08/2021,,,29-1151.00
+Across occupations,Nurse Midwives,Telephone Conversations,Every day,84.38,32,08/2021,,,29-1161.00
+Across occupations,Nurse Practitioners,Telephone Conversations,Every day,100.0,22,08/2021,,,29-1171.00
+Across occupations,Audiologists,Telephone Conversations,Every day,90.48,21,08/2021,,,29-1181.00
+Across occupations,Anesthesiologists,Telephone Conversations,Every day,78.26,20,08/2026,55.6213,91.1776,29-1211.00
+Across occupations,Dermatologists,Telephone Conversations,Every day,59.06,26,08/2021,29.6255,83.1700,29-1213.00
+Across occupations,Emergency Medicine Physicians,Telephone Conversations,Every day,96.67,30,08/2025,,,29-1214.00
+Across occupations,General Internal Medicine Physicians,Telephone Conversations,Every day,72.65,22,08/2021,35.3359,92.8089,29-1216.00
+Across occupations,Neurologists,Telephone Conversations,Every day,82.27,21,07/2012,50.7487,95.4340,29-1217.00
+Across occupations,Obstetricians and Gynecologists,Telephone Conversations,Every day,93.41,17,08/2023,63.8176,99.1297,29-1218.00
+Across occupations,"Pediatricians, General",Telephone Conversations,Every day,65.57,21,08/2020,30.2322,89.3258,29-1221.00
+Across occupations,"Physicians, Pathologists",Telephone Conversations,Every day,83.05,24,08/2020,54.8943,95.1776,29-1222.00
+Across occupations,Psychiatrists,Telephone Conversations,Every day,91.18,15,08/2026,66.7561,98.1544,29-1223.00
+Across occupations,Radiologists,Telephone Conversations,Every day,94.08,22,08/2023,69.7941,99.0921,29-1224.00
+Across occupations,Allergists and Immunologists,Telephone Conversations,Every day,84.2,27,08/2022,66.2750,93.5320,29-1229.01
+Across occupations,Hospitalists,Telephone Conversations,Every day,100.0,24,08/2021,,,29-1229.02
+Across occupations,Physical Medicine and Rehabilitation Physicians,Telephone Conversations,Every day,64.0,25,08/2026,,,29-1229.04
+Across occupations,Preventive Medicine Physicians,Telephone Conversations,Every day,82.35,17,08/2023,,,29-1229.05
+Across occupations,Sports Medicine Physicians,Telephone Conversations,Every day,43.75,32,08/2026,,,29-1229.06
+Across occupations,Acupuncturists,Telephone Conversations,Every day,51.85,27,08/2025,,,29-1291.00
+Across occupations,Dental Hygienists,Telephone Conversations,Every day,33.31,17,08/2021,9.2972,70.8806,29-1292.00
+Across occupations,Naturopathic Physicians,Telephone Conversations,Every day,80.0,25,08/2021,,,29-1299.01
+Across occupations,Orthoptists,Telephone Conversations,Every day,50.0,32,08/2026,,,29-1299.02
+Across occupations,Medical and Clinical Laboratory Technologists,Telephone Conversations,Every day,99.38,32,08/2025,94.6518,99.9312,29-2011.00
+Across occupations,Cytogenetic Technologists,Telephone Conversations,Every day,20.0,20,08/2026,,,29-2011.01
+Across occupations,Cytotechnologists,Telephone Conversations,Every day,40.91,22,08/2021,,,29-2011.02
+Across occupations,Histotechnologists,Telephone Conversations,Every day,52.38,21,08/2024,,,29-2011.04
+Across occupations,Medical and Clinical Laboratory Technicians,Telephone Conversations,Every day,58.69,21,08/2026,31.5096,81.4320,29-2012.00
+Across occupations,Histology Technicians,Telephone Conversations,Every day,40.0,25,08/2025,,,29-2012.01
+Across occupations,Cardiovascular Technologists and Technicians,Telephone Conversations,Every day,60.54,35,07/2014,36.5654,80.3270,29-2031.00
+Across occupations,Diagnostic Medical Sonographers,Telephone Conversations,Every day,49.18,23,08/2026,21.8931,76.9584,29-2032.00
+Across occupations,Nuclear Medicine Technologists,Telephone Conversations,Every day,88.99,40,07/2013,69.9228,96.5613,29-2033.00
+Across occupations,Radiologic Technologists and Technicians,Telephone Conversations,Every day,82.14,28,08/2026,,,29-2034.00
+Across occupations,Magnetic Resonance Imaging Technologists,Telephone Conversations,Every day,73.91,23,08/2023,,,29-2035.00
+Across occupations,Medical Dosimetrists,Telephone Conversations,Every day,80.0,20,08/2024,,,29-2036.00
+Across occupations,Paramedics,Telephone Conversations,Every day,48.28,29,08/2026,,,29-2043.00
+Across occupations,Dietetic Technicians,Telephone Conversations,Every day,57.86,16,08/2021,31.8990,80.0938,29-2051.00
+Across occupations,Pharmacy Technicians,Telephone Conversations,Every day,100.0,26,08/2021,,,29-2052.00
+Across occupations,Psychiatric Technicians,Telephone Conversations,Every day,76.56,22,08/2023,44.3969,93.0340,29-2053.00
+Across occupations,Surgical Technologists,Telephone Conversations,Every day,49.73,20,08/2026,22.9770,76.6328,29-2055.00
+Across occupations,Veterinary Technologists and Technicians,Telephone Conversations,Every day,77.98,33,08/2020,53.0695,91.7312,29-2056.00
+Across occupations,Ophthalmic Medical Technicians,Telephone Conversations,Every day,81.82,22,08/2020,,,29-2057.00
+Across occupations,Licensed Practical and Licensed Vocational Nurses,Telephone Conversations,Every day,84.12,36,08/2021,66.9506,93.2621,29-2061.00
+Across occupations,Medical Records Specialists,Telephone Conversations,Every day,78.94,25,08/2026,45.0740,94.4844,29-2072.00
+Across occupations,"Opticians, Dispensing",Telephone Conversations,Every day,100.0,24,08/2022,,,29-2081.00
+Across occupations,Orthotists and Prosthetists,Telephone Conversations,Every day,95.0,20,08/2024,,,29-2091.00
+Across occupations,Hearing Aid Specialists,Telephone Conversations,Every day,78.24,16,08/2020,43.8839,94.2985,29-2092.00
+Across occupations,Neurodiagnostic Technologists,Telephone Conversations,Every day,70.97,31,08/2022,,,29-2099.01
+Across occupations,Ophthalmic Medical Technologists,Telephone Conversations,Every day,70.0,20,08/2020,,,29-2099.05
+Across occupations,Patient Representatives,Telephone Conversations,Every day,84.62,26,08/2026,,,29-2099.08
+Across occupations,Athletic Trainers,Telephone Conversations,Every day,38.26,19,08/2021,16.3860,66.2134,29-9091.00
+Across occupations,Genetic Counselors,Telephone Conversations,Every day,90.0,20,08/2026,,,29-9092.00
+Across occupations,Surgical Assistants,Telephone Conversations,Every day,62.67,13,08/2026,31.1536,86.1621,29-9093.00
+Across occupations,Midwives,Telephone Conversations,Every day,66.48,22,08/2021,42.9611,83.9342,29-9099.01
+Across occupations,Home Health Aides,Telephone Conversations,Every day,54.44,15,08/2026,21.6536,83.7860,31-1121.00
+Across occupations,Nursing Assistants,Telephone Conversations,Every day,25.0,29,08/2020,9.4945,51.4490,31-1131.00
+Across occupations,Orderlies,Telephone Conversations,Every day,90.17,31,07/2016,74.1411,96.7051,31-1132.00
+Across occupations,Psychiatric Aides,Telephone Conversations,Every day,46.97,20,08/2023,24.7884,70.4253,31-1133.00
+Across occupations,Occupational Therapy Aides,Telephone Conversations,Every day,33.27,18,08/2020,11.2208,66.2969,31-2012.00
+Across occupations,Physical Therapist Assistants,Telephone Conversations,Every day,35.27,20,08/2020,24.1610,48.2358,31-2021.00
+Across occupations,Physical Therapist Aides,Telephone Conversations,Every day,53.29,20,08/2023,25.1621,79.4713,31-2022.00
+Across occupations,Massage Therapists,Telephone Conversations,Every day,32.14,28,08/2026,,,31-9011.00
+Across occupations,Dental Assistants,Telephone Conversations,Every day,65.87,18,08/2021,35.4703,87.1376,31-9091.00
+Across occupations,Medical Assistants,Telephone Conversations,Every day,80.41,20,08/2021,41.2491,95.9982,31-9092.00
+Across occupations,Medical Equipment Preparers,Telephone Conversations,Every day,60.3,16,08/2026,35.3141,80.8611,31-9093.00
+Across occupations,Medical Transcriptionists,Telephone Conversations,Every day,65.48,16,08/2021,33.2810,87.8241,31-9094.00
+Across occupations,Pharmacy Aides,Telephone Conversations,Every day,96.36,15,08/2026,77.3533,99.5161,31-9095.00
+Across occupations,Veterinary Assistants and Laboratory Animal Caretakers,Telephone Conversations,Every day,66.51,24,08/2020,38.7918,86.1538,31-9096.00
+Across occupations,Phlebotomists,Telephone Conversations,Every day,83.33,24,08/2026,,,31-9097.00
+Across occupations,Speech-Language Pathology Assistants,Telephone Conversations,Every day,32.4,16,08/2022,11.2596,64.4102,31-9099.01
+Across occupations,Endoscopy Technicians,Telephone Conversations,Every day,34.78,23,08/2023,,,31-9099.02
+Across occupations,First-Line Supervisors of Correctional Officers,Telephone Conversations,Every day,91.73,28,08/2020,68.8305,98.2357,33-1011.00
+Across occupations,First-Line Supervisors of Police and Detectives,Telephone Conversations,Every day,100.0,28,08/2024,,,33-1012.00
+Across occupations,First-Line Supervisors of Firefighting and Prevention Workers,Telephone Conversations,Every day,94.73,16,08/2026,69.9681,99.2842,33-1021.00
+Across occupations,First-Line Supervisors of Security Workers,Telephone Conversations,Every day,95.2,20,08/2025,67.4128,99.4775,33-1091.00
+Across occupations,Firefighters,Telephone Conversations,Every day,8.16,28,08/2026,2.1045,26.8607,33-2011.00
+Across occupations,Fire Inspectors and Investigators,Telephone Conversations,Every day,92.58,43,08/2022,78.8680,97.6569,33-2021.00
+Across occupations,Forest Fire Inspectors and Prevention Specialists,Telephone Conversations,Every day,77.22,18,08/2019,50.6459,91.8044,33-2022.00
+Across occupations,Bailiffs,Telephone Conversations,Every day,35.99,17,08/2020,13.8922,66.2084,33-3011.00
+Across occupations,Correctional Officers and Jailers,Telephone Conversations,Every day,85.47,27,08/2023,62.5062,95.4012,33-3012.00
+Across occupations,Detectives and Criminal Investigators,Telephone Conversations,Every day,100.0,21,08/2026,,,33-3021.00
+Across occupations,Police Identification and Records Officers,Telephone Conversations,Every day,59.08,20,08/2025,26.3089,85.3780,33-3021.02
+Across occupations,Intelligence Analysts,Telephone Conversations,Every day,78.26,23,08/2024,,,33-3021.06
+Across occupations,Fish and Game Wardens,Telephone Conversations,Every day,95.72,19,08/2026,68.6382,99.5634,33-3031.00
+Across occupations,Parking Enforcement Workers,Telephone Conversations,Every day,14.56,12,08/2026,3.0552,47.9550,33-3041.00
+Across occupations,Police and Sheriff's Patrol Officers,Telephone Conversations,Every day,67.82,40,08/2026,49.2607,82.0619,33-3051.00
+Across occupations,Customs and Border Protection Officers,Telephone Conversations,Every day,83.92,27,07/2012,52.5329,96.0956,33-3051.04
+Across occupations,Animal Control Workers,Telephone Conversations,Every day,100.0,26,08/2025,,,33-9011.00
+Across occupations,Private Detectives and Investigators,Telephone Conversations,Every day,93.63,35,07/2015,71.7902,98.8353,33-9021.00
+Across occupations,Gambling Surveillance Officers and Gambling Investigators,Telephone Conversations,Every day,92.83,30,08/2019,75.2758,98.2167,33-9031.00
+Across occupations,Crossing Guards and Flaggers,Telephone Conversations,Every day,11.06,32,07/2016,1.8517,45.0428,33-9091.00
+Across occupations,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Telephone Conversations,Every day,31.3,33,08/2020,13.8850,56.2810,33-9092.00
+Across occupations,Transportation Security Screeners,Telephone Conversations,Every day,25.93,27,06/2009,,,33-9093.00
+Across occupations,School Bus Monitors,Telephone Conversations,Every day,28.84,35,08/2026,11.0940,56.8190,33-9094.00
+Across occupations,Retail Loss Prevention Specialists,Telephone Conversations,Every day,79.84,31,07/2014,51.1691,93.7359,33-9099.02
+Across occupations,Chefs and Head Cooks,Telephone Conversations,Every day,70.83,24,08/2025,,,35-1011.00
+Across occupations,First-Line Supervisors of Food Preparation and Serving Workers,Telephone Conversations,Every day,80.09,24,08/2025,47.0290,94.7956,35-1012.00
+Across occupations,"Cooks, Fast Food",Telephone Conversations,Every day,23.73,36,08/2026,10.4464,45.3517,35-2011.00
+Across occupations,"Cooks, Institution and Cafeteria",Telephone Conversations,Every day,35.37,49,08/2019,18.4176,57.0108,35-2012.00
+Across occupations,"Cooks, Private Household",Telephone Conversations,Every day,19.23,26,08/2023,,,35-2013.00
+Across occupations,"Cooks, Restaurant",Telephone Conversations,Every day,10.93,23,08/2025,2.0664,41.6637,35-2014.00
+Across occupations,Food Preparation Workers,Telephone Conversations,Every day,45.71,22,08/2024,16.4660,78.2454,35-2021.00
+Across occupations,Bartenders,Telephone Conversations,Every day,38.93,25,07/2017,15.2075,69.3841,35-3011.00
+Across occupations,Baristas,Telephone Conversations,Every day,28.91,21,08/2026,14.8395,48.7006,35-3023.01
+Across occupations,Waiters and Waitresses,Telephone Conversations,Every day,50.55,40,08/2025,23.9882,76.8019,35-3031.00
+Across occupations,"Food Servers, Nonrestaurant",Telephone Conversations,Every day,41.46,29,08/2020,14.5250,74.6895,35-3041.00
+Across occupations,Dishwashers,Telephone Conversations,Every day,14.47,24,08/2025,1.7951,61.0152,35-9021.00
+Across occupations,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",Telephone Conversations,Every day,62.81,23,08/2025,29.8417,87.0191,35-9031.00
+Across occupations,First-Line Supervisors of Housekeeping and Janitorial Workers,Telephone Conversations,Every day,76.09,22,08/2020,46.7286,92.0320,37-1011.00
+Across occupations,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Telephone Conversations,Every day,84.55,17,08/2021,52.9811,96.3724,37-1012.00
+Across occupations,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Telephone Conversations,Every day,23.67,24,08/2023,7.9241,52.7649,37-2011.00
+Across occupations,Maids and Housekeeping Cleaners,Telephone Conversations,Every day,26.78,28,08/2020,9.8023,55.1822,37-2012.00
+Across occupations,Pest Control Workers,Telephone Conversations,Every day,71.99,43,07/2015,49.7806,86.9569,37-2021.00
+Across occupations,Landscaping and Groundskeeping Workers,Telephone Conversations,Every day,10.73,26,08/2026,0.9730,59.5404,37-3011.00
+Across occupations,Tree Trimmers and Pruners,Telephone Conversations,Every day,56.53,18,08/2018,25.9180,82.8532,37-3013.00
+Across occupations,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",Telephone Conversations,Every day,64.05,36,08/2026,40.2895,82.4640,39-1014.00
+Across occupations,First-Line Supervisors of Personal Service Workers,Telephone Conversations,Every day,83.78,16,08/2024,42.8841,97.2625,39-1022.00
+Across occupations,Animal Trainers,Telephone Conversations,Every day,47.49,40,07/2014,28.1537,67.6120,39-2011.00
+Across occupations,Animal Caretakers,Telephone Conversations,Every day,52.16,35,08/2019,30.3095,73.2170,39-2021.00
+Across occupations,Gambling Dealers,Telephone Conversations,Every day,7.14,26,08/2019,0.8794,39.9876,39-3011.00
+Across occupations,Gambling and Sports Book Writers and Runners,Telephone Conversations,Every day,16.93,26,07/2014,6.1724,38.6985,39-3012.00
+Across occupations,Motion Picture Projectionists,Telephone Conversations,Every day,40.61,25,08/2020,16.5478,70.2279,39-3021.00
+Across occupations,"Ushers, Lobby Attendants, and Ticket Takers",Telephone Conversations,Every day,38.7,20,08/2026,14.8053,69.6371,39-3031.00
+Across occupations,Amusement and Recreation Attendants,Telephone Conversations,Every day,16.5,24,08/2020,5.3995,40.6271,39-3091.00
+Across occupations,Costume Attendants,Telephone Conversations,Every day,30.3,35,07/2016,16.9817,48.0167,39-3092.00
+Across occupations,"Locker Room, Coatroom, and Dressing Room Attendants",Telephone Conversations,Every day,36.35,22,08/2026,13.0444,68.4864,39-3093.00
+Across occupations,Embalmers,Telephone Conversations,Every day,93.93,19,08/2021,59.0919,99.4004,39-4011.00
+Across occupations,Funeral Attendants,Telephone Conversations,Every day,61.39,21,08/2024,33.5807,83.3316,39-4021.00
+Across occupations,Barbers,Telephone Conversations,Every day,93.94,33,08/2026,,,39-5011.00
+Across occupations,"Hairdressers, Hairstylists, and Cosmetologists",Telephone Conversations,Every day,71.38,14,08/2026,32.6396,92.7710,39-5012.00
+Across occupations,"Makeup Artists, Theatrical and Performance",Telephone Conversations,Every day,45.0,20,08/2025,,,39-5091.00
+Across occupations,Baggage Porters and Bellhops,Telephone Conversations,Every day,79.38,16,08/2018,49.9460,93.6882,39-6011.00
+Across occupations,Concierges,Telephone Conversations,Every day,90.91,22,08/2025,,,39-6012.00
+Across occupations,Tour Guides and Escorts,Telephone Conversations,Every day,11.34,25,08/2020,2.3468,40.4815,39-7011.00
+Across occupations,Travel Guides,Telephone Conversations,Every day,92.84,20,08/2022,72.1550,98.4812,39-7012.00
+Across occupations,Childcare Workers,Telephone Conversations,Every day,20.35,64,08/2018,7.2665,45.4335,39-9011.00
+Across occupations,Nannies,Telephone Conversations,Every day,23.81,21,08/2023,,,39-9011.01
+Across occupations,Exercise Trainers and Group Fitness Instructors,Telephone Conversations,Every day,28.57,21,08/2025,,,39-9031.00
+Across occupations,Recreation Workers,Telephone Conversations,Every day,65.36,25,07/2017,34.6365,87.0393,39-9032.00
+Across occupations,Residential Advisors,Telephone Conversations,Every day,39.75,31,08/2019,19.1457,64.7689,39-9041.00
+Across occupations,First-Line Supervisors of Retail Sales Workers,Telephone Conversations,Every day,73.54,23,08/2018,35.0262,93.4777,41-1011.00
+Across occupations,First-Line Supervisors of Non-Retail Sales Workers,Telephone Conversations,Every day,97.39,34,08/2020,85.2110,99.5879,41-1012.00
+Across occupations,Cashiers,Telephone Conversations,Every day,78.26,19,08/2024,46.9155,93.6179,41-2011.00
+Across occupations,Gambling Change Persons and Booth Cashiers,Telephone Conversations,Every day,48.61,30,08/2019,25.0228,72.8375,41-2012.00
+Across occupations,Counter and Rental Clerks,Telephone Conversations,Every day,100.0,21,08/2019,,,41-2021.00
+Across occupations,Parts Salespersons,Telephone Conversations,Every day,94.38,17,08/2023,62.8776,99.4030,41-2022.00
+Across occupations,Retail Salespersons,Telephone Conversations,Every day,90.27,30,08/2018,50.6441,98.8231,41-2031.00
+Across occupations,Advertising Sales Agents,Telephone Conversations,Every day,81.14,24,08/2026,53.8888,94.0610,41-3011.00
+Across occupations,Insurance Sales Agents,Telephone Conversations,Every day,100.0,18,08/2018,,,41-3021.00
+Across occupations,"Securities, Commodities, and Financial Services Sales Agents",Telephone Conversations,Every day,96.59,94,08/2022,79.8207,99.5099,41-3031.00
+Across occupations,Travel Agents,Telephone Conversations,Every day,100.0,22,07/2016,,,41-3041.00
+Across occupations,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Telephone Conversations,Every day,89.04,30,08/2026,60.8875,97.6973,41-3091.00
+Across occupations,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Telephone Conversations,Every day,100.0,29,07/2014,,,41-4011.00
+Across occupations,Solar Sales Representatives and Assessors,Telephone Conversations,Every day,98.74,18,08/2024,89.4413,99.8619,41-4011.07
+Across occupations,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Telephone Conversations,Every day,99.5,23,08/2020,95.6938,99.9445,41-4012.00
+Across occupations,Demonstrators and Product Promoters,Telephone Conversations,Every day,21.05,19,07/2016,7.3211,47.3659,41-9011.00
+Across occupations,Real Estate Sales Agents,Telephone Conversations,Every day,85.71,21,08/2026,,,41-9022.00
+Across occupations,Sales Engineers,Telephone Conversations,Every day,87.19,17,08/2022,60.2807,96.8298,41-9031.00
+Across occupations,Telemarketers,Telephone Conversations,Every day,93.42,15,08/2023,63.5649,99.1410,41-9041.00
+Across occupations,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Telephone Conversations,Every day,54.55,22,08/2018,,,41-9091.00
+Across occupations,First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Every day,97.79,45,07/2015,90.1924,99.5327,43-1011.00
+Across occupations,"Switchboard Operators, Including Answering Service",Telephone Conversations,Every day,100.0,27,08/2022,,,43-2011.00
+Across occupations,Telephone Operators,Telephone Conversations,Every day,100.0,17,08/2024,,,43-2021.00
+Across occupations,Bill and Account Collectors,Telephone Conversations,Every day,80.04,26,08/2018,36.3426,96.5723,43-3011.00
+Across occupations,Billing and Posting Clerks,Telephone Conversations,Every day,58.12,30,08/2026,41.9095,72.7504,43-3021.00
+Across occupations,"Bookkeeping, Accounting, and Auditing Clerks",Telephone Conversations,Every day,85.7,46,07/2017,67.9387,94.4317,43-3031.00
+Across occupations,Gambling Cage Workers,Telephone Conversations,Every day,33.97,23,08/2023,17.0924,56.2131,43-3041.00
+Across occupations,Payroll and Timekeeping Clerks,Telephone Conversations,Every day,72.25,24,08/2022,41.0605,90.6815,43-3051.00
+Across occupations,Procurement Clerks,Telephone Conversations,Every day,94.29,20,08/2022,62.6334,99.3894,43-3061.00
+Across occupations,Tellers,Telephone Conversations,Every day,88.15,24,08/2018,65.0408,96.7465,43-3071.00
+Across occupations,Brokerage Clerks,Telephone Conversations,Every day,100.0,19,07/2014,,,43-4011.00
+Across occupations,Correspondence Clerks,Telephone Conversations,Every day,79.06,17,08/2023,50.6987,93.2689,43-4021.00
+Across occupations,"Court, Municipal, and License Clerks",Telephone Conversations,Every day,81.72,19,08/2026,44.4189,96.1543,43-4031.00
+Across occupations,Customer Service Representatives,Telephone Conversations,Every day,100.0,27,08/2022,,,43-4051.00
+Across occupations,"Eligibility Interviewers, Government Programs",Telephone Conversations,Every day,81.29,27,08/2023,49.6247,95.0384,43-4061.00
+Across occupations,File Clerks,Telephone Conversations,Every day,99.81,22,08/2025,98.3893,99.9767,43-4071.00
+Across occupations,"Hotel, Motel, and Resort Desk Clerks",Telephone Conversations,Every day,96.59,13,08/2026,75.1937,99.6240,43-4081.00
+Across occupations,"Interviewers, Except Eligibility and Loan",Telephone Conversations,Every day,85.12,20,08/2021,55.2952,96.3559,43-4111.00
+Across occupations,"Library Assistants, Clerical",Telephone Conversations,Every day,67.44,30,08/2018,40.3547,86.3795,43-4121.00
+Across occupations,New Accounts Clerks,Telephone Conversations,Every day,90.28,17,08/2020,61.3396,98.1960,43-4141.00
+Across occupations,Order Clerks,Telephone Conversations,Every day,87.3,19,08/2023,45.1919,98.2863,43-4151.00
+Across occupations,"Human Resources Assistants, Except Payroll and Timekeeping",Telephone Conversations,Every day,93.47,32,07/2017,73.3932,98.6696,43-4161.00
+Across occupations,Receptionists and Information Clerks,Telephone Conversations,Every day,100.0,30,08/2023,,,43-4171.00
+Across occupations,Reservation and Transportation Ticket Agents and Travel Clerks,Telephone Conversations,Every day,78.1,20,07/2013,37.1754,95.5550,43-4181.00
+Across occupations,Cargo and Freight Agents,Telephone Conversations,Every day,60.92,18,08/2021,26.3660,87.1549,43-5011.00
+Across occupations,Freight Forwarders,Telephone Conversations,Every day,99.52,17,08/2024,93.8744,99.9640,43-5011.01
+Across occupations,Couriers and Messengers,Telephone Conversations,Every day,97.15,20,07/2016,82.9947,99.5825,43-5021.00
+Across occupations,Public Safety Telecommunicators,Telephone Conversations,Every day,100.0,24,08/2023,,,43-5031.00
+Across occupations,"Dispatchers, Except Police, Fire, and Ambulance",Telephone Conversations,Every day,100.0,20,08/2021,,,43-5032.00
+Across occupations,Postal Service Clerks,Telephone Conversations,Every day,61.67,36,07/2016,41.1355,78.7427,43-5051.00
+Across occupations,Postal Service Mail Carriers,Telephone Conversations,Every day,5.22,45,07/2016,0.9622,23.7834,43-5052.00
+Across occupations,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Telephone Conversations,Every day,17.11,43,07/2016,6.0452,39.8249,43-5053.00
+Across occupations,"Production, Planning, and Expediting Clerks",Telephone Conversations,Every day,85.96,25,08/2022,58.4556,96.3796,43-5061.00
+Across occupations,"Shipping, Receiving, and Inventory Clerks",Telephone Conversations,Every day,69.86,22,08/2019,37.6434,89.8942,43-5071.00
+Across occupations,Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Every day,99.12,45,07/2017,95.8340,99.8201,43-6011.00
+Across occupations,Legal Secretaries and Administrative Assistants,Telephone Conversations,Every day,67.27,21,08/2024,30.6591,90.5279,43-6012.00
+Across occupations,Medical Secretaries and Administrative Assistants,Telephone Conversations,Every day,89.86,29,08/2021,57.3966,98.3131,43-6013.00
+Across occupations,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Telephone Conversations,Every day,93.07,54,08/2019,75.1457,98.3533,43-6014.00
+Across occupations,Word Processors and Typists,Telephone Conversations,Every day,94.1,16,08/2026,73.5783,98.9184,43-9022.00
+Across occupations,Desktop Publishers,Telephone Conversations,Every day,44.5,22,08/2021,23.9557,67.1220,43-9031.00
+Across occupations,Insurance Claims and Policy Processing Clerks,Telephone Conversations,Every day,82.75,52,08/2022,58.1306,94.3087,43-9041.00
+Across occupations,"Mail Clerks and Mail Machine Operators, Except Postal Service",Telephone Conversations,Every day,89.13,31,07/2016,57.0800,98.0616,43-9051.00
+Across occupations,"Office Clerks, General",Telephone Conversations,Every day,93.32,81,08/2018,77.2583,98.2872,43-9061.00
+Across occupations,"Office Machine Operators, Except Computer",Telephone Conversations,Every day,61.08,19,07/2017,27.0299,86.9232,43-9071.00
+Across occupations,Proofreaders and Copy Markers,Telephone Conversations,Every day,29.27,18,07/2016,11.3572,57.2142,43-9081.00
+Across occupations,Statistical Assistants,Telephone Conversations,Every day,62.1,37,07/2015,36.9917,82.0573,43-9111.00
+Across occupations,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",Telephone Conversations,Every day,68.99,99,08/2022,52.7379,81.5980,45-1011.00
+Across occupations,Agricultural Inspectors,Telephone Conversations,Every day,67.11,31,07/2013,42.7854,84.7722,45-2011.00
+Across occupations,Animal Breeders,Telephone Conversations,Every day,28.92,17,08/2018,8.3891,64.3862,45-2021.00
+Across occupations,"Graders and Sorters, Agricultural Products",Telephone Conversations,Every day,17.04,20,07/2017,4.3068,48.3692,45-2041.00
+Across occupations,Agricultural Equipment Operators,Telephone Conversations,Every day,58.9,23,08/2019,23.5461,86.9604,45-2091.00
+Across occupations,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Telephone Conversations,Every day,16.73,51,08/2022,6.3767,37.1987,45-2092.00
+Across occupations,"Farmworkers, Farm, Ranch, and Aquacultural Animals",Telephone Conversations,Every day,36.73,27,08/2019,11.2087,72.7439,45-2093.00
+Across occupations,Fishing and Hunting Workers,Telephone Conversations,Every day,35.0,20,08/2025,,,45-3031.00
+Across occupations,Forest and Conservation Workers,Telephone Conversations,Every day,65.78,20,08/2023,29.9891,89.6103,45-4011.00
+Across occupations,Fallers,Telephone Conversations,Every day,40.9,13,08/2026,12.9687,76.2749,45-4021.00
+Across occupations,Logging Equipment Operators,Telephone Conversations,Every day,57.19,18,07/2017,27.1867,82.7033,45-4022.00
+Across occupations,Log Graders and Scalers,Telephone Conversations,Every day,52.48,27,07/2017,30.0950,73.9067,45-4023.00
+Across occupations,First-Line Supervisors of Construction Trades and Extraction Workers,Telephone Conversations,Every day,94.33,33,08/2020,78.2516,98.7145,47-1011.00
+Across occupations,Solar Energy Installation Managers,Telephone Conversations,Every day,75.81,17,08/2024,38.4116,94.0270,47-1011.03
+Across occupations,Boilermakers,Telephone Conversations,Every day,96.04,17,08/2025,84.2885,99.0940,47-2011.00
+Across occupations,Brickmasons and Blockmasons,Telephone Conversations,Every day,56.8,16,08/2018,43.9214,68.8270,47-2021.00
+Across occupations,Stonemasons,Telephone Conversations,Every day,49.4,17,08/2025,28.2016,70.8108,47-2022.00
+Across occupations,Carpenters,Telephone Conversations,Every day,44.12,42,08/2022,21.4040,69.5892,47-2031.00
+Across occupations,Carpet Installers,Telephone Conversations,Every day,53.18,22,07/2011,32.1218,73.1684,47-2041.00
+Across occupations,Floor Sanders and Finishers,Telephone Conversations,Every day,31.9,18,08/2021,7.4281,73.2186,47-2043.00
+Across occupations,Tile and Stone Setters,Telephone Conversations,Every day,28.71,21,08/2023,10.6584,57.6287,47-2044.00
+Across occupations,Cement Masons and Concrete Finishers,Telephone Conversations,Every day,55.41,17,08/2018,21.8973,84.6387,47-2051.00
+Across occupations,Terrazzo Workers and Finishers,Telephone Conversations,Every day,42.86,23,07/2015,19.7061,69.6299,47-2053.00
+Across occupations,Construction Laborers,Telephone Conversations,Every day,41.58,21,08/2020,13.4968,76.4499,47-2061.00
+Across occupations,"Paving, Surfacing, and Tamping Equipment Operators",Telephone Conversations,Every day,43.88,15,08/2020,18.7694,72.5738,47-2071.00
+Across occupations,Pile Driver Operators,Telephone Conversations,Every day,29.32,24,08/2018,10.8515,58.5749,47-2072.00
+Across occupations,Operating Engineers and Other Construction Equipment Operators,Telephone Conversations,Every day,52.58,22,08/2020,31.0461,73.1926,47-2073.00
+Across occupations,Tapers,Telephone Conversations,Every day,59.46,14,08/2026,30.3437,83.1628,47-2082.00
+Across occupations,Electricians,Telephone Conversations,Every day,80.92,18,08/2022,42.2285,96.0939,47-2111.00
+Across occupations,Glaziers,Telephone Conversations,Every day,35.09,25,08/2023,20.3652,53.3230,47-2121.00
+Across occupations,"Insulation Workers, Floor, Ceiling, and Wall",Telephone Conversations,Every day,29.35,22,07/2015,12.6994,54.2581,47-2131.00
+Across occupations,"Insulation Workers, Mechanical",Telephone Conversations,Every day,39.97,32,08/2023,23.0286,59.7071,47-2132.00
+Across occupations,"Painters, Construction and Maintenance",Telephone Conversations,Every day,80.72,20,08/2025,39.8629,96.3553,47-2141.00
+Across occupations,Paperhangers,Telephone Conversations,Every day,16.54,27,06/2008,6.5404,35.9621,47-2142.00
+Across occupations,Pipelayers,Telephone Conversations,Every day,41.35,14,08/2025,19.2798,67.5503,47-2151.00
+Across occupations,"Plumbers, Pipefitters, and Steamfitters",Telephone Conversations,Every day,44.6,45,08/2022,31.3855,58.6279,47-2152.00
+Across occupations,Solar Thermal Installers and Technicians,Telephone Conversations,Every day,64.63,15,07/2015,31.0679,88.1086,47-2152.04
+Across occupations,Reinforcing Iron and Rebar Workers,Telephone Conversations,Every day,50.36,22,07/2015,26.2680,74.2870,47-2171.00
+Across occupations,Sheet Metal Workers,Telephone Conversations,Every day,12.23,15,08/2023,1.1093,63.3939,47-2211.00
+Across occupations,Structural Iron and Steel Workers,Telephone Conversations,Every day,16.19,13,08/2026,2.6240,58.0506,47-2221.00
+Across occupations,Solar Photovoltaic Installers,Telephone Conversations,Every day,62.16,23,08/2024,33.9708,83.9839,47-2231.00
+Across occupations,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",Telephone Conversations,Every day,27.31,23,07/2013,10.2169,55.3711,47-3011.00
+Across occupations,Helpers--Carpenters,Telephone Conversations,Every day,44.56,20,07/2013,16.8547,76.1166,47-3012.00
+Across occupations,Helpers--Electricians,Telephone Conversations,Every day,36.89,22,08/2023,20.6335,56.7933,47-3013.00
+Across occupations,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",Telephone Conversations,Every day,26.02,28,06/2007,9.9444,52.8435,47-3014.00
+Across occupations,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",Telephone Conversations,Every day,51.79,12,08/2026,19.5044,82.6463,47-3015.00
+Across occupations,Helpers--Roofers,Telephone Conversations,Every day,35.05,17,08/2026,15.9352,60.5649,47-3016.00
+Across occupations,Construction and Building Inspectors,Telephone Conversations,Every day,91.67,24,08/2024,,,47-4011.00
+Across occupations,Energy Auditors,Telephone Conversations,Every day,58.62,29,08/2022,,,47-4011.01
+Across occupations,Elevator and Escalator Installers and Repairers,Telephone Conversations,Every day,87.14,19,08/2023,65.5893,96.0110,47-4021.00
+Across occupations,Fence Erectors,Telephone Conversations,Every day,42.69,18,08/2019,26.4570,60.6730,47-4031.00
+Across occupations,Hazardous Materials Removal Workers,Telephone Conversations,Every day,61.04,14,08/2026,28.5760,85.9811,47-4041.00
+Across occupations,Highway Maintenance Workers,Telephone Conversations,Every day,25.2,28,07/2017,7.4891,58.3638,47-4051.00
+Across occupations,Rail-Track Laying and Maintenance Equipment Operators,Telephone Conversations,Every day,73.75,16,08/2026,29.9536,94.8634,47-4061.00
+Across occupations,Septic Tank Servicers and Sewer Pipe Cleaners,Telephone Conversations,Every day,79.17,23,07/2017,37.5896,95.9957,47-4071.00
+Across occupations,Segmental Pavers,Telephone Conversations,Every day,91.29,19,06/2008,56.8229,98.8164,47-4091.00
+Across occupations,Weatherization Installers and Technicians,Telephone Conversations,Every day,50.0,22,08/2020,,,47-4099.03
+Across occupations,"Rotary Drill Operators, Oil and Gas",Telephone Conversations,Every day,26.53,27,12/2005,9.7646,54.6478,47-5012.00
+Across occupations,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Telephone Conversations,Every day,33.71,28,07/2013,16.0354,57.5287,47-5022.00
+Across occupations,"Earth Drillers, Except Oil and Gas",Telephone Conversations,Every day,34.86,20,07/2017,16.2542,59.6100,47-5023.00
+Across occupations,"Explosives Workers, Ordnance Handling Experts, and Blasters",Telephone Conversations,Every day,78.26,23,06/2006,,,47-5032.00
+Across occupations,Continuous Mining Machine Operators,Telephone Conversations,Every day,28.66,21,07/2016,12.1081,53.9593,47-5041.00
+Across occupations,"Roof Bolters, Mining",Telephone Conversations,Every day,27.42,15,07/2017,8.1759,61.5741,47-5043.00
+Across occupations,"Loading and Moving Machine Operators, Underground Mining",Telephone Conversations,Every day,18.49,38,08/2022,5.4280,47.2845,47-5044.00
+Across occupations,"Roustabouts, Oil and Gas",Telephone Conversations,Every day,74.35,17,08/2023,46.4221,90.6504,47-5071.00
+Across occupations,Helpers--Extraction Workers,Telephone Conversations,Every day,46.29,16,08/2018,15.8288,79.7916,47-5081.00
+Across occupations,"First-Line Supervisors of Mechanics, Installers, and Repairers",Telephone Conversations,Every day,86.11,43,08/2021,60.6810,96.1396,49-1011.00
+Across occupations,"Computer, Automated Teller, and Office Machine Repairers",Telephone Conversations,Every day,94.35,24,07/2015,77.4416,98.7858,49-2011.00
+Across occupations,"Radio, Cellular, and Tower Equipment Installers and Repairers",Telephone Conversations,Every day,55.33,22,08/2022,24.8919,82.2339,49-2021.00
+Across occupations,"Telecommunications Equipment Installers and Repairers, Except Line Installers",Telephone Conversations,Every day,91.75,22,08/2026,51.0396,99.1641,49-2022.00
+Across occupations,"Electric Motor, Power Tool, and Related Repairers",Telephone Conversations,Every day,40.32,24,07/2017,14.5489,72.8388,49-2092.00
+Across occupations,"Electrical and Electronics Installers and Repairers, Transportation Equipment",Telephone Conversations,Every day,10.03,17,08/2019,2.2254,35.3422,49-2093.00
+Across occupations,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",Telephone Conversations,Every day,28.03,20,08/2021,10.0081,57.6919,49-2094.00
+Across occupations,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Telephone Conversations,Every day,59.1,28,07/2017,38.5381,76.8982,49-2095.00
+Across occupations,"Electronic Equipment Installers and Repairers, Motor Vehicles",Telephone Conversations,Every day,47.06,24,07/2016,24.4453,70.9515,49-2096.00
+Across occupations,Security and Fire Alarm Systems Installers,Telephone Conversations,Every day,98.93,23,07/2015,90.0200,99.8940,49-2098.00
+Across occupations,Aircraft Mechanics and Service Technicians,Telephone Conversations,Every day,16.52,21,08/2025,4.8885,43.2271,49-3011.00
+Across occupations,Automotive Body and Related Repairers,Telephone Conversations,Every day,18.93,15,08/2019,3.3506,61.1208,49-3021.00
+Across occupations,Automotive Glass Installers and Repairers,Telephone Conversations,Every day,89.21,16,07/2014,68.2133,96.9543,49-3022.00
+Across occupations,Automotive Service Technicians and Mechanics,Telephone Conversations,Every day,28.13,23,08/2026,11.0432,55.2418,49-3023.00
+Across occupations,Bus and Truck Mechanics and Diesel Engine Specialists,Telephone Conversations,Every day,57.22,26,08/2022,29.5273,81.0285,49-3031.00
+Across occupations,Farm Equipment Mechanics and Service Technicians,Telephone Conversations,Every day,5.11,31,08/2025,2.0037,12.4180,49-3041.00
+Across occupations,"Mobile Heavy Equipment Mechanics, Except Engines",Telephone Conversations,Every day,61.96,48,07/2017,40.4848,79.5857,49-3042.00
+Across occupations,Rail Car Repairers,Telephone Conversations,Every day,10.27,28,08/2019,1.7260,42.7070,49-3043.00
+Across occupations,Motorboat Mechanics and Service Technicians,Telephone Conversations,Every day,60.31,32,07/2015,38.1155,78.9475,49-3051.00
+Across occupations,Motorcycle Mechanics,Telephone Conversations,Every day,39.32,16,08/2021,13.1063,73.5691,49-3052.00
+Across occupations,Bicycle Repairers,Telephone Conversations,Every day,92.34,12,08/2026,69.4312,98.4599,49-3091.00
+Across occupations,Recreational Vehicle Service Technicians,Telephone Conversations,Every day,7.12,21,08/2025,1.0744,35.1073,49-3092.00
+Across occupations,Mechanical Door Repairers,Telephone Conversations,Every day,63.19,17,08/2026,32.3215,86.0578,49-9011.00
+Across occupations,"Control and Valve Installers and Repairers, Except Mechanical Door",Telephone Conversations,Every day,74.4,33,07/2017,53.6826,87.9322,49-9012.00
+Across occupations,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Telephone Conversations,Every day,60.03,16,08/2026,36.5065,79.6906,49-9021.00
+Across occupations,Home Appliance Repairers,Telephone Conversations,Every day,97.35,26,08/2018,81.6226,99.6724,49-9031.00
+Across occupations,Industrial Machinery Mechanics,Telephone Conversations,Every day,17.26,25,08/2021,7.1546,36.0802,49-9041.00
+Across occupations,"Maintenance Workers, Machinery",Telephone Conversations,Every day,34.99,21,08/2024,10.3760,71.4444,49-9043.00
+Across occupations,Millwrights,Telephone Conversations,Every day,50.0,22,08/2024,,,49-9044.00
+Across occupations,"Refractory Materials Repairers, Except Brickmasons",Telephone Conversations,Every day,9.25,24,06/2007,1.0618,49.2112,49-9045.00
+Across occupations,Electrical Power-Line Installers and Repairers,Telephone Conversations,Every day,60.88,23,08/2021,47.1146,73.1052,49-9051.00
+Across occupations,Telecommunications Line Installers and Repairers,Telephone Conversations,Every day,83.64,20,08/2026,48.8456,96.4733,49-9052.00
+Across occupations,Camera and Photographic Equipment Repairers,Telephone Conversations,Every day,50.55,19,07/2015,25.7136,75.1234,49-9061.00
+Across occupations,Medical Equipment Repairers,Telephone Conversations,Every day,71.23,28,08/2023,51.3091,85.3251,49-9062.00
+Across occupations,Musical Instrument Repairers and Tuners,Telephone Conversations,Every day,80.0,20,08/2025,,,49-9063.00
+Across occupations,Watch and Clock Repairers,Telephone Conversations,Every day,52.65,18,08/2018,20.2802,82.9370,49-9064.00
+Across occupations,"Maintenance and Repair Workers, General",Telephone Conversations,Every day,73.7,54,08/2021,53.7660,87.0966,49-9071.00
+Across occupations,Wind Turbine Service Technicians,Telephone Conversations,Every day,40.41,30,08/2021,17.9969,67.6885,49-9081.00
+Across occupations,"Coin, Vending, and Amusement Machine Servicers and Repairers",Telephone Conversations,Every day,52.9,25,07/2017,37.0829,68.1556,49-9091.00
+Across occupations,Commercial Divers,Telephone Conversations,Every day,47.52,19,08/2026,24.2514,71.9129,49-9092.00
+Across occupations,Locksmiths and Safe Repairers,Telephone Conversations,Every day,96.15,26,08/2025,,,49-9094.00
+Across occupations,Riggers,Telephone Conversations,Every day,57.91,17,08/2020,22.8416,86.4761,49-9096.00
+Across occupations,Signal and Track Switch Repairers,Telephone Conversations,Every day,81.54,17,08/2021,38.6659,96.8684,49-9097.00
+Across occupations,"Helpers--Installation, Maintenance, and Repair Workers",Telephone Conversations,Every day,55.49,32,08/2020,33.2412,75.7351,49-9098.00
+Across occupations,Geothermal Technicians,Telephone Conversations,Every day,82.02,21,08/2020,57.7844,93.8298,49-9099.01
+Across occupations,First-Line Supervisors of Production and Operating Workers,Telephone Conversations,Every day,66.58,34,08/2020,43.3076,83.8586,51-1011.00
+Across occupations,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",Telephone Conversations,Every day,14.72,33,07/2015,3.5075,45.0279,51-2011.00
+Across occupations,"Coil Winders, Tapers, and Finishers",Telephone Conversations,Every day,0.11,19,07/2017,0.0091,1.2680,51-2021.00
+Across occupations,Electrical and Electronic Equipment Assemblers,Telephone Conversations,Every day,0.0,17,08/2026,,,51-2022.00
+Across occupations,Electromechanical Equipment Assemblers,Telephone Conversations,Every day,11.71,22,07/2017,1.8321,48.5233,51-2023.00
+Across occupations,Engine and Other Machine Assemblers,Telephone Conversations,Every day,23.7,38,07/2014,11.6170,42.3259,51-2031.00
+Across occupations,Structural Metal Fabricators and Fitters,Telephone Conversations,Every day,21.63,32,08/2024,10.3140,39.8589,51-2041.00
+Across occupations,Fiberglass Laminators and Fabricators,Telephone Conversations,Every day,0.79,22,08/2020,0.0875,6.6965,51-2051.00
+Across occupations,Team Assemblers,Telephone Conversations,Every day,20.11,33,08/2020,8.8348,39.5433,51-2092.00
+Across occupations,Bakers,Telephone Conversations,Every day,4.59,21,08/2026,1.1211,16.9381,51-3011.00
+Across occupations,Butchers and Meat Cutters,Telephone Conversations,Every day,42.19,24,07/2016,21.1776,66.4737,51-3021.00
+Across occupations,"Meat, Poultry, and Fish Cutters and Trimmers",Telephone Conversations,Every day,14.09,17,07/2017,3.0226,46.3084,51-3022.00
+Across occupations,Slaughterers and Meat Packers,Telephone Conversations,Every day,15.82,16,07/2017,6.3253,34.3252,51-3023.00
+Across occupations,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",Telephone Conversations,Every day,20.2,26,07/2017,6.5008,47.9504,51-3091.00
+Across occupations,Food Cooking Machine Operators and Tenders,Telephone Conversations,Every day,0.09,20,08/2021,0.0090,0.9801,51-3093.00
+Across occupations,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,14.91,19,08/2026,4.3598,40.2407,51-4021.00
+Across occupations,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,12.8,17,08/2026,1.4812,58.8890,51-4022.00
+Across occupations,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,30.86,28,08/2018,8.7927,67.3804,51-4023.00
+Across occupations,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,0.73,17,08/2025,0.0696,7.2157,51-4031.00
+Across occupations,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,20.56,32,08/2022,7.3683,45.7290,51-4032.00
+Across occupations,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,8.44,21,08/2026,0.9121,48.0013,51-4033.00
+Across occupations,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,18.54,24,08/2024,3.1015,61.7986,51-4034.00
+Across occupations,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,12.93,22,08/2023,3.5550,37.4459,51-4035.00
+Across occupations,Machinists,Telephone Conversations,Every day,11.41,31,08/2020,3.4341,31.8100,51-4041.00
+Across occupations,"Pourers and Casters, Metal",Telephone Conversations,Every day,5.0,22,08/2024,0.9258,22.8326,51-4052.00
+Across occupations,"Model Makers, Metal and Plastic",Telephone Conversations,Every day,3.62,19,08/2025,1.0392,11.8378,51-4061.00
+Across occupations,"Patternmakers, Metal and Plastic",Telephone Conversations,Every day,21.77,19,08/2026,6.1210,54.2978,51-4062.00
+Across occupations,Foundry Mold and Coremakers,Telephone Conversations,Every day,1.32,21,08/2023,0.1483,10.7810,51-4071.00
+Across occupations,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,10.85,32,07/2016,3.2157,30.8443,51-4072.00
+Across occupations,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,1.69,16,08/2021,0.1902,13.4925,51-4081.00
+Across occupations,Tool and Die Makers,Telephone Conversations,Every day,9.72,18,08/2021,1.4655,43.8039,51-4111.00
+Across occupations,"Welders, Cutters, Solderers, and Brazers",Telephone Conversations,Every day,16.26,43,08/2022,7.0894,33.0706,51-4121.00
+Across occupations,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,22.43,26,08/2024,6.1465,56.0797,51-4122.00
+Across occupations,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,24.26,23,07/2016,7.3711,56.3049,51-4191.00
+Across occupations,"Layout Workers, Metal and Plastic",Telephone Conversations,Every day,20.5,19,08/2018,6.0395,50.8614,51-4192.00
+Across occupations,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,3.85,30,07/2016,0.9668,14.0984,51-4193.00
+Across occupations,Prepress Technicians and Workers,Telephone Conversations,Every day,52.81,31,07/2016,32.5832,72.1469,51-5111.00
+Across occupations,Printing Press Operators,Telephone Conversations,Every day,26.15,20,08/2020,8.1164,58.6775,51-5112.00
+Across occupations,Print Binding and Finishing Workers,Telephone Conversations,Every day,3.52,26,07/2015,1.0353,11.2938,51-5113.00
+Across occupations,Laundry and Dry-Cleaning Workers,Telephone Conversations,Every day,11.63,29,08/2026,3.7646,30.6794,51-6011.00
+Across occupations,"Pressers, Textile, Garment, and Related Materials",Telephone Conversations,Every day,14.6,22,07/2017,1.8583,60.6734,51-6021.00
+Across occupations,Sewing Machine Operators,Telephone Conversations,Every day,8.19,40,07/2017,1.7865,30.4597,51-6031.00
+Across occupations,Shoe and Leather Workers and Repairers,Telephone Conversations,Every day,68.64,17,08/2022,40.4873,87.5615,51-6041.00
+Across occupations,Shoe Machine Operators and Tenders,Telephone Conversations,Every day,0.38,20,08/2024,0.0423,3.3898,51-6042.00
+Across occupations,"Tailors, Dressmakers, and Custom Sewers",Telephone Conversations,Every day,60.71,22,08/2020,25.7810,87.2960,51-6052.00
+Across occupations,Textile Bleaching and Dyeing Machine Operators and Tenders,Telephone Conversations,Every day,26.1,15,08/2023,11.0905,49.9943,51-6061.00
+Across occupations,"Textile Cutting Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,12.01,21,08/2019,1.9136,48.8573,51-6062.00
+Across occupations,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,0.83,20,08/2023,0.0898,7.1842,51-6063.00
+Across occupations,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,0.34,23,08/2019,0.0363,3.0702,51-6064.00
+Across occupations,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",Telephone Conversations,Every day,63.73,18,08/2019,26.0159,89.7736,51-6091.00
+Across occupations,Fabric and Apparel Patternmakers,Telephone Conversations,Every day,48.16,20,07/2016,21.3292,76.0971,51-6092.00
+Across occupations,Upholsterers,Telephone Conversations,Every day,19.74,18,07/2016,3.9637,59.4498,51-6093.00
+Across occupations,Cabinetmakers and Bench Carpenters,Telephone Conversations,Every day,0.0,17,08/2026,,,51-7011.00
+Across occupations,Furniture Finishers,Telephone Conversations,Every day,13.51,21,07/2017,2.9230,44.7601,51-7021.00
+Across occupations,"Patternmakers, Wood",Telephone Conversations,Every day,53.52,24,08/2021,29.8822,75.6752,51-7032.00
+Across occupations,"Sawing Machine Setters, Operators, and Tenders, Wood",Telephone Conversations,Every day,2.66,19,07/2013,0.3127,19.2163,51-7041.00
+Across occupations,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",Telephone Conversations,Every day,16.22,31,07/2015,5.2824,40.1930,51-7042.00
+Across occupations,Nuclear Power Reactor Operators,Telephone Conversations,Every day,97.27,41,07/2014,82.1505,99.6400,51-8011.00
+Across occupations,Power Distributors and Dispatchers,Telephone Conversations,Every day,100.0,18,08/2024,,,51-8012.00
+Across occupations,Power Plant Operators,Telephone Conversations,Every day,65.43,17,08/2024,37.2682,85.7794,51-8013.00
+Across occupations,Biomass Plant Technicians,Telephone Conversations,Every day,55.14,47,08/2020,30.3873,77.5861,51-8013.03
+Across occupations,Hydroelectric Plant Technicians,Telephone Conversations,Every day,52.4,30,08/2024,30.0090,73.8678,51-8013.04
+Across occupations,Stationary Engineers and Boiler Operators,Telephone Conversations,Every day,90.18,21,08/2023,51.4419,98.7604,51-8021.00
+Across occupations,Water and Wastewater Treatment Plant and System Operators,Telephone Conversations,Every day,81.82,22,08/2025,,,51-8031.00
+Across occupations,Chemical Plant and System Operators,Telephone Conversations,Every day,76.2,20,08/2026,47.8534,91.7847,51-8091.00
+Across occupations,Gas Plant Operators,Telephone Conversations,Every day,85.57,21,08/2023,57.7374,96.2614,51-8092.00
+Across occupations,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",Telephone Conversations,Every day,69.33,25,08/2023,33.3033,91.0985,51-8093.00
+Across occupations,Biofuels Processing Technicians,Telephone Conversations,Every day,47.11,23,07/2016,27.3992,67.7606,51-8099.01
+Across occupations,Chemical Equipment Operators and Tenders,Telephone Conversations,Every day,7.43,12,08/2026,0.9893,39.1912,51-9011.00
+Across occupations,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,50.0,12,08/2026,19.6822,80.3178,51-9012.00
+Across occupations,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,21.57,16,08/2024,6.4262,52.3992,51-9021.00
+Across occupations,"Grinding and Polishing Workers, Hand",Telephone Conversations,Every day,7.72,18,08/2023,0.9066,43.3199,51-9022.00
+Across occupations,"Mixing and Blending Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,23.57,18,08/2023,8.3998,50.9212,51-9023.00
+Across occupations,"Cutters and Trimmers, Hand",Telephone Conversations,Every day,0.48,16,08/2019,0.0475,4.6966,51-9031.00
+Across occupations,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,24.85,40,07/2016,11.0575,46.8059,51-9041.00
+Across occupations,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",Telephone Conversations,Every day,16.28,24,07/2015,4.1435,46.6529,51-9051.00
+Across occupations,"Inspectors, Testers, Sorters, Samplers, and Weighers",Telephone Conversations,Every day,40.15,22,08/2020,17.0498,68.6386,51-9061.00
+Across occupations,Jewelers and Precious Stone and Metal Workers,Telephone Conversations,Every day,54.96,18,08/2025,28.6089,78.7876,51-9071.00
+Across occupations,Gem and Diamond Workers,Telephone Conversations,Every day,86.75,15,08/2026,51.4777,97.5852,51-9071.06
+Across occupations,Dental Laboratory Technicians,Telephone Conversations,Every day,37.22,22,08/2022,15.2074,66.2195,51-9081.00
+Across occupations,Medical Appliance Technicians,Telephone Conversations,Every day,11.38,14,08/2026,1.7432,48.1962,51-9082.00
+Across occupations,Ophthalmic Laboratory Technicians,Telephone Conversations,Every day,56.62,28,07/2015,27.7975,81.5681,51-9083.00
+Across occupations,Packaging and Filling Machine Operators and Tenders,Telephone Conversations,Every day,0.52,30,07/2017,0.0615,4.3202,51-9111.00
+Across occupations,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,2.06,37,08/2022,0.5344,7.6089,51-9124.00
+Across occupations,Semiconductor Processing Technicians,Telephone Conversations,Every day,1.9,14,08/2026,0.1715,17.9190,51-9141.00
+Across occupations,Photographic Process Workers and Processing Machine Operators,Telephone Conversations,Every day,73.09,19,07/2017,41.4759,91.2324,51-9151.00
+Across occupations,Computer Numerically Controlled Tool Operators,Telephone Conversations,Every day,14.85,32,08/2023,4.3697,39.9778,51-9161.00
+Across occupations,Computer Numerically Controlled Tool Programmers,Telephone Conversations,Every day,25.01,24,08/2025,10.6239,48.3383,51-9162.00
+Across occupations,Adhesive Bonding Machine Operators and Tenders,Telephone Conversations,Every day,15.4,22,07/2015,4.9289,38.9746,51-9191.00
+Across occupations,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",Telephone Conversations,Every day,6.71,16,07/2017,1.0917,31.9003,51-9192.00
+Across occupations,Etchers and Engravers,Telephone Conversations,Every day,34.83,23,07/2017,16.5178,59.0744,51-9194.00
+Across occupations,"Stone Cutters and Carvers, Manufacturing",Telephone Conversations,Every day,26.74,32,07/2015,12.1811,48.9815,51-9195.03
+Across occupations,"Glass Blowers, Molders, Benders, and Finishers",Telephone Conversations,Every day,22.73,22,08/2026,,,51-9195.04
+Across occupations,"Potters, Manufacturing",Telephone Conversations,Every day,22.05,17,08/2020,6.6787,52.7897,51-9195.05
+Across occupations,"Paper Goods Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,0.61,26,08/2018,0.0673,5.3229,51-9196.00
+Across occupations,Tire Builders,Telephone Conversations,Every day,7.55,17,08/2020,1.4511,31.1464,51-9197.00
+Across occupations,Helpers--Production Workers,Telephone Conversations,Every day,0.0,21,08/2026,,,51-9198.00
+Across occupations,Aircraft Cargo Handling Supervisors,Telephone Conversations,Every day,95.06,18,07/2016,79.5165,98.9635,53-1041.00
+Across occupations,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",Telephone Conversations,Every day,93.81,18,08/2024,76.3181,98.6159,53-1042.00
+Across occupations,Recycling Coordinators,Telephone Conversations,Every day,91.65,19,07/2014,58.6036,98.8383,53-1042.01
+Across occupations,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Telephone Conversations,Every day,83.47,17,08/2023,45.4279,96.8396,53-1043.00
+Across occupations,First-Line Supervisors of Passenger Attendants,Telephone Conversations,Every day,90.97,14,08/2026,61.1078,98.4768,53-1044.00
+Across occupations,"Airline Pilots, Copilots, and Flight Engineers",Telephone Conversations,Every day,6.24,30,08/2021,1.3541,24.4053,53-2011.00
+Across occupations,Commercial Pilots,Telephone Conversations,Every day,53.79,19,08/2024,37.4969,69.3197,53-2012.00
+Across occupations,Air Traffic Controllers,Telephone Conversations,Every day,62.4,54,07/2014,51.3638,72.2818,53-2021.00
+Across occupations,Airfield Operations Specialists,Telephone Conversations,Every day,90.23,23,08/2021,59.2836,98.3199,53-2022.00
+Across occupations,Flight Attendants,Telephone Conversations,Every day,25.56,23,08/2021,5.9339,65.1332,53-2031.00
+Across occupations,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Telephone Conversations,Every day,63.18,22,08/2026,32.1179,86.1510,53-3011.00
+Across occupations,Heavy and Tractor-Trailer Truck Drivers,Telephone Conversations,Every day,48.57,42,08/2022,26.9589,70.7259,53-3032.00
+Across occupations,Light Truck Drivers,Telephone Conversations,Every day,63.61,29,08/2023,43.1455,80.1085,53-3033.00
+Across occupations,"Bus Drivers, School",Telephone Conversations,Every day,4.82,32,08/2026,0.7537,25.2253,53-3051.00
+Across occupations,"Bus Drivers, Transit and Intercity",Telephone Conversations,Every day,17.92,34,08/2018,4.5245,50.1386,53-3052.00
+Across occupations,Shuttle Drivers and Chauffeurs,Telephone Conversations,Every day,39.94,22,08/2025,19.8934,64.0369,53-3053.00
+Across occupations,Locomotive Engineers,Telephone Conversations,Every day,43.08,20,08/2026,25.4804,62.6129,53-4011.00
+Across occupations,"Rail Yard Engineers, Dinkey Operators, and Hostlers",Telephone Conversations,Every day,34.74,29,08/2021,15.3290,61.0167,53-4013.00
+Across occupations,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",Telephone Conversations,Every day,55.57,16,08/2026,32.5146,76.4529,53-4022.00
+Across occupations,Subway and Streetcar Operators,Telephone Conversations,Every day,17.18,29,08/2021,6.9882,36.4107,53-4041.00
+Across occupations,Sailors and Marine Oilers,Telephone Conversations,Every day,76.32,15,08/2026,51.6000,90.6921,53-5011.00
+Across occupations,"Captains, Mates, and Pilots of Water Vessels",Telephone Conversations,Every day,58.98,84,08/2022,40.9954,74.8463,53-5021.00
+Across occupations,Motorboat Operators,Telephone Conversations,Every day,10.01,17,08/2023,1.3689,47.1226,53-5022.00
+Across occupations,Ship Engineers,Telephone Conversations,Every day,47.81,15,08/2024,23.5404,73.1585,53-5031.00
+Across occupations,Bridge and Lock Tenders,Telephone Conversations,Every day,57.89,19,08/2020,,,53-6011.00
+Across occupations,Parking Attendants,Telephone Conversations,Every day,40.06,23,07/2015,19.2706,65.1793,53-6021.00
+Across occupations,Automotive and Watercraft Service Attendants,Telephone Conversations,Every day,86.19,29,07/2016,53.4832,97.1323,53-6031.00
+Across occupations,Aircraft Service Attendants,Telephone Conversations,Every day,17.41,14,08/2026,2.6184,62.3080,53-6032.00
+Across occupations,Traffic Technicians,Telephone Conversations,Every day,77.14,12,08/2026,43.9054,93.5688,53-6041.00
+Across occupations,Aviation Inspectors,Telephone Conversations,Every day,93.68,16,08/2021,73.3167,98.7649,53-6051.01
+Across occupations,"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",Telephone Conversations,Every day,72.65,13,08/2026,31.8349,93.7917,53-6051.07
+Across occupations,Passenger Attendants,Telephone Conversations,Every day,19.36,15,08/2026,3.0086,65.0024,53-6061.00
+Across occupations,Dredge Operators,Telephone Conversations,Every day,23.8,20,06/2008,8.6743,50.6644,53-7031.00
+Across occupations,Hoist and Winch Operators,Telephone Conversations,Every day,33.52,13,08/2026,8.1831,74.0358,53-7041.00
+Across occupations,Industrial Truck and Tractor Operators,Telephone Conversations,Every day,21.82,17,08/2021,9.1044,43.7535,53-7051.00
+Across occupations,Cleaners of Vehicles and Equipment,Telephone Conversations,Every day,25.98,16,08/2022,10.1723,52.1059,53-7061.00
+Across occupations,Recycling and Reclamation Workers,Telephone Conversations,Every day,22.89,29,07/2012,11.3835,40.6808,53-7062.04
+Across occupations,Machine Feeders and Offbearers,Telephone Conversations,Every day,6.26,38,07/2016,1.8256,19.3200,53-7063.00
+Across occupations,"Packers and Packagers, Hand",Telephone Conversations,Every day,25.4,22,08/2020,9.5734,52.2755,53-7064.00
+Across occupations,Stockers and Order Fillers,Telephone Conversations,Every day,52.95,30,08/2026,30.4097,74.3502,53-7065.00
+Across occupations,Gas Compressor and Gas Pumping Station Operators,Telephone Conversations,Every day,75.57,18,07/2017,55.1701,88.6030,53-7071.00
+Across occupations,"Pump Operators, Except Wellhead Pumpers",Telephone Conversations,Every day,64.54,29,08/2021,36.4024,85.2686,53-7072.00
+Across occupations,Wellhead Pumpers,Telephone Conversations,Every day,95.07,18,08/2019,74.1935,99.2322,53-7073.00
+Across occupations,Refuse and Recyclable Material Collectors,Telephone Conversations,Every day,29.74,19,08/2023,14.5729,51.2212,53-7081.00
