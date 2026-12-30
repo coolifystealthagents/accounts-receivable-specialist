@@ -6,6 +6,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { site } from '@/lib/site';
 import './receivables-editorial.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = {
   title: 'Services',
@@ -62,5 +64,6 @@ export default function ServicesPage() {
     </section>
 
     <section className="closing services-closing"><p className="eyebrow">Bring one real bottleneck</p><h2>Map the work, the boundary, and the next review.</h2><p>A consultation can turn a recurring receivables queue into a focused role brief without blurring the decisions that belong inside your finance team.</p><Link id="cta-services-bottom-bookcall" className="button primary" href="/contact-us">Book a free consultation</Link></section>
-  </main>;
+  <TeamFilm page="services" />
+</main>;
 }

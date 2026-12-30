@@ -6,6 +6,8 @@ import { ReviewMarquee } from '@/components/ReviewMarquee';
 import { site } from '@/lib/site';
 import './contact.css';
 import './contact-sharp.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = { title: 'Contact Us | Accounts Receivable Staffing Consultation', description: 'Talk with Accounts Receivable Specialist about managed support for invoice, cash application, aging, collections, dispute, and customer account workflows.', alternates: { canonical: '/contact-us' }, openGraph: { title: 'Contact Accounts Receivable Specialist', description: 'Design a controlled remote support role for recurring receivables work.', images: ['/brand/stealth-agents-team-bacolod.png'] } };
 const faqs = [
@@ -35,5 +37,6 @@ export default function ContactPage() {
     <section className="contact-section contact-boundary"><div className="contact-container narrow"><p className="eyebrow">Accountability stays clear</p><h2>Preparation can be delegated. Financial authority cannot.</h2><p>Remote specialists can prepare records, maintain approved fields, organize evidence, send authorized reminders, record responses, and route exceptions. They do not make accounting judgments, extend credit, approve refunds or write offs, move money, control bank accounts, provide legal or tax advice, or override controls.</p></div></section>
     <section className="contact-section"><div className="contact-container narrow"><p className="eyebrow">Common questions</p><h2>Before the consultation</h2>{faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}<Link className="button primary" href="/services">Explore all services</Link></div></section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-  </main>;
+  <TeamFilm page="contact" />
+</main>;
 }
