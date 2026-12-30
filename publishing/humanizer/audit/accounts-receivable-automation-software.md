@@ -1,0 +1,14 @@
+# Blader Humanizer audit: Accounts Receivable Automation Software
+
+Policy: plain-language-humanizer-2026-12-08. Skill commit a32f24407364c74c812b43c15926d638bee1e072.
+
+Before file: `publishing/humanizer/before/accounts-receivable-automation-software.md` (the saved working draft, sha256 13e39660941b2e413cc86870338fb68a47bd9fd79b770addd6557dccede51e88).
+
+## Pass 1 humanize
+I read the whole draft and the finished article section by section against the skill's tells. The draft was already plain, so I kept its short sentences and fixed the vague or inflated wording. "Adds payment notes" became "adds invoice payment tools, status updates, and reminders" for QuickBooks and "adds payment notes" stayed only where Xero says payment follow-ups. "A set of bills with no cap" became "unlimited bills". "We read each public price page" was kept as a direct source note. I added one short orientation paragraph at the end of the introduction that names small business AR automation tools and software selection, then made no other padding edits.
+
+## Pass 2 audit
+I checked the rewritten text for staged contrasts, one-line closers, forced triads, dashes, and bold labels. No em dashes remain. I avoided "not X but Y" contrasts and kept the list of three features only where the sheet FAQ supplies three items. Each body paragraph is two or three sentences, and each sentence states one fact or step. I replaced the vague sentence "Label that as a goal, not a fact" with "Treat that number as an example goal, not a promise" so the illustrative number is clearly labeled. I shortened the Chaser line and dropped price-page wording that could not be checked. I confirmed every provider claim against its first-party price page on December 29, 2026: QuickBooks Free sends two bills a month and Simple Start lists at $38 with a $19 first-three-month offer; Xero Early lists at $27 with 20 bills and AI Automate at $5, and Growing lists at $59; Zoho Books Free covers one user and one accountant with auto pay notes and Standard lists at $20 ($15 billed yearly); Wave Starter has no bill cap and Pro lists at $19 with reminders at 3, 7, and 14 days after an invoice is due; Invoice Ninja Free covers five clients and unlimited bills and Ninja Pro lists at $14; Chaser lists email, text, and auto call notes with Compact from $259 a month in the US.
+
+## Pass 3 final_fix
+I ran humanizer_gate metrics on the final Markdown: 951 prose words, 96 sentences, average sentence length 9.91 words, estimated Flesch-Kincaid grade 2.54, and zero sentences over 25 words. I confirmed the exact section headings and the two supplied sheet FAQ questions and answers are unchanged, the internal link to https://accountsreceivablespecialist.com/contact-us is present in the handoff paragraph, and every price claim above survived the rewrite. No fact, provider, number, date, citation, or link target was dropped between the before file and the final article.

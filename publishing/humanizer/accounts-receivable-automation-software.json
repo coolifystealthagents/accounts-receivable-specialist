@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/before/accounts-receivable-automation-software.md",
+  "before_sha256": "13e39660941b2e413cc86870338fb68a47bd9fd79b770addd6557dccede51e88",
+  "audit_path": "publishing/humanizer/audit/accounts-receivable-automation-software.md",
+  "final_sha256": "bf903b705b6663f9145d232734a4a36d07983d20092596e7a5bc69702e9b47fc",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "Accounts Receivable Automation Software",
+    "Introduction to Accounts Receivable Automation for Small Businesses",
+    "Benefits of AR Automation Software",
+    "Top 6 Accounts Receivable Software for Small Businesses in 2026",
+    "How to Choose the Right Software for Your Business",
+    "Tips for Implementing AR Automation Successfully",
+    "Measuring the Impact of Automation on Collections",
+    "References",
+    "Common questions answered",
+    "Is AR automation software suitable for small businesses?",
+    "What features are most important for small business AR software?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
