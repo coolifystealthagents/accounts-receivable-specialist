@@ -1,3 +1,4 @@
+import { sectionPhoto } from "../../../section-photos";
 import { OperatingNotes } from '../OperatingNotes';
 import ScopeExample from '../ScopeExample';
 import reviewGuidance from '../review-guidance.json';
@@ -155,7 +156,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     </div>
     <section className="closing service-trust-closing">
       <div className="closing-copy"><p className="eyebrow">Start with one controlled queue</p><h2>{offering ? 'Start with one receivables queue' : 'Build a role your finance team can review and trust.'}</h2><p>{offering ? 'Bring a redacted example, describe the recurring exception and identify the reviewer who owns the next decision.' : 'Bring the current workflow, owners, inputs, exceptions, and completion standard. We will help define the support boundary.'}</p><Link className="button primary" href="/contact-us">{offering ? 'Plan the first handoff' : 'Book a free consultation'}</Link></div>
-      <div className="closing-image" data-motion-image><Image src="/images/specialist-support-workflow.jpg" alt="Finance support professional reviewing workflow documents beside a laptop" fill sizes="(max-width: 900px) 100vw, 42vw" /></div>
+      <div className="closing-image" data-motion-image><Image {...sectionPhoto(slug, 0)} fill sizes="(max-width: 900px) 100vw, 42vw" /></div>
     </section>
     {!offering && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />}
   </main>;

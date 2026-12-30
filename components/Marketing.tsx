@@ -27,7 +27,7 @@ export function HomePage() {
     {design === 'conversation' && <section className="conversation-band"><div className="bubble one">Clear replies</div><div className="bubble two">Useful context</div><div className="bubble three">Thoughtful escalation</div></section>}
     <section className="section intro support-intro">
       <div className="support-intro-visual" data-motion-image>
-        <Image src="/images/specialist-support-workflow.jpg" alt="Finance team reviewing reports and workflow notes around a laptop" fill sizes="(max-width: 900px) 90vw, 46vw" />
+        <Image src="/section-images/M-PEOPLE-001.webp" alt="Assistant meeting with colleagues" fill sizes="(max-width: 900px) 90vw, 46vw" />
         <div className="control-ledger" aria-label="Receivables control ledger">
           <strong>Control ledger</strong>
           <span><b>Input</b> Approved source records</span>
@@ -48,7 +48,7 @@ export function HomePage() {
     <SelectionGuide />
     <section className="section method" aria-labelledby="home-method-title">
       <div className="method-visual" data-motion-image>
-        <Image src="/images/services-workflow-review.jpg" alt="Two finance professionals reviewing receivables reports together at a laptop" fill sizes="(max-width: 900px) 100vw, 48vw" />
+        <Image src="/section-images/M-RECORDS-004.webp" alt="Assistant reviewing business records" fill sizes="(max-width: 900px) 100vw, 48vw" />
       </div>
       <div>
         <p className="eyebrow">A useful working model</p><h2 id="home-method-title">From an open balance to the next action</h2>
@@ -64,7 +64,7 @@ export function HomePage() {
     <section className="section journal"><div className="section-heading"><p className="eyebrow">Field notes</p><h2>Field notes on collections and cash application</h2></div><Latest /></section>
     <section className="closing role-planning-closing">
       <div className="closing-copy"><p className="eyebrow">Make room for the work only you can do</p><h2>Let us map your first specialist support role.</h2><p>A focused conversation can turn scattered tasks into a clear, reviewable role brief.</p><CTA id="cta-home-closing-schedulecall">Schedule a free call</CTA></div>
-      <div className="closing-image" data-motion-image><Image src="/images/blog-receivables-analysis.jpg" alt="A finance professional reviewing a receivables report with a pen" fill sizes="(max-width: 900px) 100vw, 42vw" /></div>
+      <div className="closing-image" data-motion-image><Image src="/section-images/M-RECORDS-005.webp" alt="Assistant reviewing business records" fill sizes="(max-width: 900px) 100vw, 42vw" /></div>
     </section>
   </main>;
 }
