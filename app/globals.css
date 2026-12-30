@@ -227,7 +227,7 @@ html:root:has(link[rel="canonical"]:is([href$="accountsreceivablespecialist.com/
   .article-toc nav a{padding:.15rem .4rem;font-size:14px;line-height:1.35}
   .article-sidebar-cta{padding:.55rem .7rem}
   .article-sidebar-cta p{margin:0 0 .45rem;font-size:.74rem;line-height:1.35}
-  .article-sidebar-cta .button{min-height:40px;padding:.6rem .8rem;font-size:.78rem}
+  .article-sidebar-cta .button{min-height:44px;padding:.6rem .8rem;font-size:.78rem}
 }
 @media(max-width:900px){
   .owner-split-hero{grid-template-columns:minmax(0,1fr);gap:1.5rem;align-items:start}
