@@ -2,6 +2,7 @@ import editorial from './archive-editorial.json';
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
 import { december18BlogPosts } from './december18-blog';
+import { december30BlogPosts } from './december30-blog';
 import { december29BlogPosts } from './december29-blog';
 import { november11BlogPosts } from './november11-blog';
 import { november10BlogPosts } from './november10-blog';
@@ -60,6 +61,7 @@ import { october28BlogPosts } from './october28-blog';
 import { october28ResearchPosts } from './october28-research';
 
 const allBlogPosts: BlogPost[] = [
+  ...december30BlogPosts,
   ...december29BlogPosts,
   ...december18BlogPosts,
   ...november11BlogPosts,
