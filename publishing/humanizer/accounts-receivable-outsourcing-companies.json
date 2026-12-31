@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/before/accounts-receivable-outsourcing-companies.md",
+  "before_sha256": "eb6d4979df90051f636c81444dd62c9d1619693a7c3824055c84c2b0d15749d7",
+  "audit_path": "publishing/humanizer/audit/accounts-receivable-outsourcing-companies.md",
+  "final_sha256": "f34361663ff61090cf2aaf93e3839fb868d88667f19098a7c93d731dc2d9a713",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Accounts Receivable Outsourcing Companies",
+    "Overview of Accounts Receivable Outsourcing Companies",
+    "Criteria for Selecting a Provider",
+    "Services Typically Offered",
+    "Benefits of Partnering with Outsourcing Companies",
+    "Potential Challenges and How to Mitigate Them",
+    "Summary and Next Steps",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
